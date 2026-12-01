@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T08:01:00.626Z",
-  "dataDate": "2026-12-01",
+  "generatedAt": "2026-12-01T16:01:03.393Z",
+  "dataDate": "2026-12-02",
   "period": "month",
-  "candidateCount": 730,
+  "candidateCount": 737,
   "repositories": [
     {
       "rank": 1,
@@ -24,16 +24,16 @@
         "oci",
         "windows"
       ],
-      "stars": 14883,
-      "forks": 724,
+      "stars": 15010,
+      "forks": 734,
       "categories": [
         "infra",
         "devtools"
       ],
-      "gain": 14883,
-      "daysCovered": 28.7,
+      "gain": 15010,
+      "daysCovered": 29,
       "startStars": 0,
-      "todayRank": 3,
+      "todayRank": 5,
       "introduction": "Kiri 是以 Rust 編寫的輕量容器執行環境，支援 macOS、Linux 及須配合 WSL 2 的 Windows。它透過 Docker Engine API 運作，兼容現有 docker CLI、Compose 和 buildx，首次啟動會建立 kiri Docker context。容器在小型 Linux VM 或 Linux 核心上執行，閒置 60 秒後休眠；另提供本地域名、單節點 k3s 叢集及 Linux 機器等功能，USB 裝置支援仍屬 beta。"
     },
     {
@@ -47,13 +47,13 @@
       "language": "Rust",
       "license": "GPL-3.0",
       "topics": [],
-      "stars": 14639,
-      "forks": 2706,
+      "stars": 14663,
+      "forks": 2710,
       "categories": [
         "other"
       ],
-      "gain": 14639,
-      "daysCovered": 7.4,
+      "gain": 14663,
+      "daysCovered": 7.8,
       "startStars": 0,
       "todayRank": null
     },
@@ -68,13 +68,13 @@
       "language": null,
       "license": "MIT",
       "topics": [],
-      "stars": 12973,
-      "forks": 896,
+      "stars": 13368,
+      "forks": 922,
       "categories": [
         "ai"
       ],
-      "gain": 12973,
-      "daysCovered": 27.6,
+      "gain": 13368,
+      "daysCovered": 28,
       "startStars": 0,
       "todayRank": 1,
       "introduction": "agent_skills 是 AI agent 技能集，每項以 SKILL.md 提供指示。socratic-tutor 把 LLM 變成導師，以蘇格拉底式提問、分級地圖及間隔複習授課，也可貼入聊天機械人。"
@@ -111,14 +111,14 @@
         "rust",
         "typescript"
       ],
-      "stars": 12242,
-      "forks": 1018,
+      "stars": 12461,
+      "forks": 1032,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 12242,
-      "daysCovered": 14.8,
+      "gain": 12461,
+      "daysCovered": 15.2,
       "startStars": 0,
       "todayRank": 2,
       "introduction": "Rust Anything 把現有程式碼逐件遷移到 Rust：記錄原程式在指定或生成輸入下的回傳值、錯誤與輸出，再重播比對，全部吻合並通過 gate 才算完成。它支援 TypeScript、Python、Java 等語言，部分語言只在測試樣本上驗證；記錄時會執行原程式的真實程式碼，宜在副本及測試資料庫上進行。"
@@ -141,17 +141,17 @@
         "nvidia",
         "rust"
       ],
-      "stars": 11087,
-      "forks": 3285,
+      "stars": 11339,
+      "forks": 3337,
       "categories": [
         "games",
         "desktop"
       ],
-      "gain": 11087,
-      "daysCovered": 5.4,
+      "gain": 11339,
+      "daysCovered": 5.7,
       "startStars": 0,
-      "todayRank": 8,
-      "introduction": "VIctory on NVIDIA 是 VIctory 的分支，利用玩家自備的遊戲檔案，在 Windows 上原生執行一款 Xbox Series 作品，並針對 NVIDIA RTX 顯示卡調校。它整合多項渲染修正，以 DLSS 取代遊戲原有升頻，並提供 DLSS 或 FSR 3 幀生成、F1 設定選單及 F3 效能面板。程式不含遊戲與 NVIDIA 檔案，首次啟動需自行下載，並要求 Windows 10 或 11、32 GB 記憶體及 SSD。"
+      "todayRank": 10,
+      "introduction": "VIctory on NVIDIA 是以 Rust 開發、為 NVIDIA RTX 顯示卡調校的 Xbox Series 相容層，把 victory.exe 放進遊戲 Xbox Series 1.0.2.1 版本的資料夾便可運行。它提供 DLSS 影像放大與幀生成，RTX 40/50 走 DLSS，RTX 20/30 則用 FSR 3，另有 F1 設定選單和 F3 效能面板。電腦須用 Windows 10 或 11、32GB 記憶體及 SSD，程式不含遊戲檔案。"
     },
     {
       "rank": 6,
@@ -182,16 +182,16 @@
         "widgets",
         "windows"
       ],
-      "stars": 9607,
-      "forks": 1002,
+      "stars": 9855,
+      "forks": 1025,
       "categories": [
         "desktop",
         "mobile"
       ],
-      "gain": 9607,
-      "daysCovered": 23.6,
+      "gain": 9855,
+      "daysCovered": 24,
       "startStars": 0,
-      "todayRank": 7,
+      "todayRank": 4,
       "introduction": "PhoneBox 以全螢幕 Android app 配合桌面代理程式，把舊手機變成電腦桌面面板，經 USB 或配對 Wi-Fi 連接 Windows、Linux 及 macOS。使用者可在瀏覽器編輯器以 141 個小工具、30 個範本編排多頁版面，顯示系統監控、AI 編程進度、音樂與觸控操作，無需 root、帳戶或雲端服務。手機須為 Android 5 以上，app 不經應用商店，Windows 代理程式暫未簽署。"
     },
     {
@@ -205,13 +205,13 @@
       "language": "Swift",
       "license": "GPL-3.0",
       "topics": [],
-      "stars": 9192,
+      "stars": 9204,
       "forks": 2792,
       "categories": [
         "mobile"
       ],
-      "gain": 9192,
-      "daysCovered": 22.1,
+      "gain": 9204,
+      "daysCovered": 22.4,
       "startStars": 0,
       "todayRank": null
     },
@@ -231,13 +231,13 @@
         "rdna2",
         "xbox"
       ],
-      "stars": 8945,
-      "forks": 1249,
+      "stars": 8955,
+      "forks": 1246,
       "categories": [
         "games"
       ],
-      "gain": 8945,
-      "daysCovered": 10.5,
+      "gain": 8955,
+      "daysCovered": 10.8,
       "startStars": 0,
       "todayRank": null
     },
@@ -252,16 +252,16 @@
       "language": "JavaScript",
       "license": null,
       "topics": [],
-      "stars": 7975,
-      "forks": 242,
+      "stars": 8034,
+      "forks": 244,
       "categories": [
         "web",
         "games"
       ],
-      "gain": 7975,
-      "daysCovered": 9.4,
+      "gain": 8034,
+      "daysCovered": 9.7,
       "startStars": 0,
-      "todayRank": 35,
+      "todayRank": 33,
       "introduction": "PortWatch VI 是一個靜態網站，追蹤社群把洩漏的 Xbox Series 版 GTA VI 重新編譯、模擬或移植至 PC 的嘗試，並以同一套階梯評分。首頁以進度條顯示最接近成功的一項，並倒數至執行檔預計推出時間；每個項目另有卡片列出里程碑、基礎工作與阻礙。偵測程式每三小時自動更新數據，另設觀察名單及假下載警告，但不會寄存或連結任何洩漏的遊戲檔案或執行檔。"
     },
     {
@@ -275,62 +275,20 @@
       "language": "Python",
       "license": "MIT",
       "topics": [],
-      "stars": 6418,
-      "forks": 1399,
+      "stars": 6479,
+      "forks": 1409,
       "categories": [
         "security",
         "desktop"
       ],
-      "gain": 6418,
-      "daysCovered": 15.9,
+      "gain": 6479,
+      "daysCovered": 16.2,
       "startStars": 0,
-      "todayRank": 44,
+      "todayRank": 49,
       "introduction": "ung220z-tool 是以 Python 编写的 ONT 凭据自查工具。它以 Telnet 读取设备配置库并解密，获取当下有效的登录凭据；另附 ontkit 适配包，涵盖中兴、烽火、华为、九联等固件，会先识别固件家族，再交由对应引擎处理。目前只有 UNG220Z 经真机验证，其余型号多为社区案例或尚未验证，并且仅限自有设备使用。"
     },
     {
       "rank": 11,
-      "id": 1453006141,
-      "fullName": "XinaTian/MROffice",
-      "owner": "XinaTian",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/225383926?v=4",
-      "url": "https://github.com/XinaTian/MROffice",
-      "description": "MR Office - the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.",
-      "language": "TypeScript",
-      "license": "AGPL-3.0",
-      "topics": [
-        "ai",
-        "ai-agent",
-        "claude-code",
-        "codex",
-        "copilot",
-        "cursor",
-        "document-editor",
-        "docx",
-        "embed",
-        "excel",
-        "mcp",
-        "mcp-server",
-        "microsoft-office-alternative",
-        "office-suite",
-        "pdf-editor",
-        "powerpoint",
-        "pptx",
-        "spreadsheet",
-        "word",
-        "xlsx"
-      ],
-      "stars": 5909,
-      "forks": 425,
-      "categories": [
-        "ai"
-      ],
-      "gain": 5909,
-      "daysCovered": 20.6,
-      "startStars": 0,
-      "todayRank": null
-    },
-    {
-      "rank": 12,
       "id": 1452175380,
       "fullName": "simplexai-labs/linger",
       "owner": "simplexai-labs",
@@ -347,20 +305,20 @@
         "proactive-agent",
         "proactive-ai"
       ],
-      "stars": 5651,
-      "forks": 515,
+      "stars": 5689,
+      "forks": 519,
       "categories": [
         "ai",
         "desktop"
       ],
-      "gain": 5651,
-      "daysCovered": 21.2,
+      "gain": 5689,
+      "daysCovered": 21.5,
       "startStars": 0,
-      "todayRank": 27,
+      "todayRank": 34,
       "introduction": "Linger 是開源個人 AI agent，以自家 PolyStrata 推論引擎把模型最常用的 experts 留在 GPU，其餘放到 RAM 或 SSD，令 125B 模型可在 12 GB GPU 配 64 GB RAM 的消費級電腦上本地運行，省去雲端費用。它會記住重要資訊並主動跟進工作，支援 agent teams、語音與桌面操作；桌面應用仍屬 Beta。"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": 1455006582,
       "fullName": "deepseek-ai/chat-demo",
       "owner": "deepseek-ai",
@@ -370,47 +328,18 @@
       "language": "TypeScript",
       "license": "MIT",
       "topics": [],
-      "stars": 5581,
-      "forks": 1349,
+      "stars": 5587,
+      "forks": 1350,
       "categories": [
         "other"
       ],
-      "gain": 5581,
-      "daysCovered": 19,
+      "gain": 5587,
+      "daysCovered": 19.3,
       "startStars": 0,
       "todayRank": null
     },
     {
-      "rank": 14,
-      "id": 1444372497,
-      "fullName": "Minireel/HGhub",
-      "owner": "Minireel",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/328980256?v=4",
-      "url": "https://github.com/Minireel/HGhub",
-      "description": "Plug-in media player",
-      "language": "Rust",
-      "license": null,
-      "topics": [
-        "android",
-        "drama",
-        "free",
-        "movie-web-app",
-        "reels",
-        "windows"
-      ],
-      "stars": 12512,
-      "forks": 9378,
-      "categories": [
-        "web",
-        "mobile"
-      ],
-      "gain": 11925,
-      "daysCovered": 26.7,
-      "startStars": 587,
-      "todayRank": null
-    },
-    {
-      "rank": 15,
+      "rank": 13,
       "id": 1442385098,
       "fullName": "expo/exact",
       "owner": "expo",
@@ -434,17 +363,68 @@
         "uikit",
         "web"
       ],
-      "stars": 5452,
-      "forks": 180,
+      "stars": 5563,
+      "forks": 185,
       "categories": [
         "ai",
         "mobile"
       ],
-      "gain": 5452,
-      "daysCovered": 29.3,
+      "gain": 5563,
+      "daysCovered": 29.6,
       "startStars": 0,
-      "todayRank": 43,
+      "todayRank": 23,
       "introduction": "Exact 是以 Rust 建構的全平台框架，同一份源碼在 Web、iOS、macOS、Android 各用原生控件與渲染。它內建代理驅動與可推進時鐘，讓代理確定性驗證成果，冷啟動約 100 毫秒，惟項目仍屬 pre-1.0。"
+    },
+    {
+      "rank": 14,
+      "id": 1444372497,
+      "fullName": "Minireel/HGhub",
+      "owner": "Minireel",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/328980256?v=4",
+      "url": "https://github.com/Minireel/HGhub",
+      "description": "Plug-in media player",
+      "language": "Rust",
+      "license": null,
+      "topics": [
+        "android",
+        "drama",
+        "free",
+        "movie-web-app",
+        "reels",
+        "windows"
+      ],
+      "stars": 12545,
+      "forks": 9393,
+      "categories": [
+        "web",
+        "mobile"
+      ],
+      "gain": 11958,
+      "daysCovered": 27,
+      "startStars": 587,
+      "todayRank": null
+    },
+    {
+      "rank": 15,
+      "id": 1455879258,
+      "fullName": "pithings/unkernel",
+      "owner": "pithings",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/263128954?v=4",
+      "url": "https://github.com/pithings/unkernel",
+      "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+      "language": "TypeScript",
+      "license": "GPL-2.0",
+      "topics": [],
+      "stars": 5336,
+      "forks": 394,
+      "categories": [
+        "desktop"
+      ],
+      "gain": 5336,
+      "daysCovered": 18.7,
+      "startStars": 0,
+      "todayRank": 19,
+      "introduction": "unkernel 將 Linux 7.x 核心編譯成單一 WebAssembly 模組，內置真實 MMU；syscall、排程、記憶體管理、ext4 與 TCP/IP 皆為編譯後的程式碼，而非模擬。用戶程式交由以 Zig 編寫並連結進核心的 aarch64 模擬器 kwemu 執行，可直接運行未修改的發行版二進位檔。它能在瀏覽器或 Node 啟動至 shell，並提供 TypeScript SDK 供嵌入，頁面要求瀏覽器支援 JSPI。"
     },
     {
       "rank": 16,
@@ -478,42 +458,20 @@
         "rust",
         "typescript"
       ],
-      "stars": 5180,
-      "forks": 393,
+      "stars": 5264,
+      "forks": 397,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 5180,
-      "daysCovered": 9.7,
+      "gain": 5264,
+      "daysCovered": 10.1,
       "startStars": 0,
-      "todayRank": 23,
+      "todayRank": 29,
       "introduction": "fast-anything 分析應用程式的執行剖面，找出最耗時的少數函數，讓編碼代理只把這些函數改寫成 Rust。每次改寫都會用真實錄製的呼叫重播驗證，結果完全一致才啟用，並可隨時切換回原版。支援 Python、JavaScript、Java 等多種語言，但只限接受純數據的頂層確定性函數，Android 則僅提供排序分析。"
     },
     {
       "rank": 17,
-      "id": 1455879258,
-      "fullName": "pithings/unkernel",
-      "owner": "pithings",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/263128954?v=4",
-      "url": "https://github.com/pithings/unkernel",
-      "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
-      "language": "TypeScript",
-      "license": "GPL-2.0",
-      "topics": [],
-      "stars": 5096,
-      "forks": 377,
-      "categories": [
-        "desktop"
-      ],
-      "gain": 5096,
-      "daysCovered": 18.4,
-      "startStars": 0,
-      "todayRank": 18,
-      "introduction": "unkernel 將 Linux 7.x 核心編譯成單一 WebAssembly 模組，內置真實 MMU；syscall、排程、記憶體管理、ext4 與 TCP/IP 皆為編譯後的程式碼，而非模擬。用戶程式交由以 Zig 編寫並連結進核心的 aarch64 模擬器 kwemu 執行，可直接運行未修改的發行版二進位檔。它能在瀏覽器或 Node 啟動至 shell，並提供 TypeScript SDK 供嵌入，頁面要求瀏覽器支援 JSPI。"
-    },
-    {
-      "rank": 18,
       "id": 1465281397,
       "fullName": "AFK-surf/xnulinux",
       "owner": "AFK-surf",
@@ -523,40 +481,61 @@
       "language": "C",
       "license": null,
       "topics": [],
-      "stars": 4890,
-      "forks": 263,
+      "stars": 4919,
+      "forks": 268,
       "categories": [
         "desktop"
       ],
-      "gain": 4890,
-      "daysCovered": 10.9,
+      "gain": 4919,
+      "daysCovered": 11.2,
       "startStars": 0,
-      "todayRank": 38,
+      "todayRank": 44,
       "introduction": "xnulinux 將 macOS 的開源核心 XNU 編譯成可載入模組 xnu.ko，載入未經修改的 arm64 Linux 核心內運行，再由 fki.ko 借用 Linux 的記憶體、計時器、檔案、網絡與 GPU，使 macOS 與 Linux 的程序在同一批 CPU 上原生執行，無需 hypervisor。主機須為支援 PAC、4K 頁的 arm64 Linux，至少 16 GB 記憶體，並自備 macOS 27 系統磁碟；部分機制仍屬臨時方案。"
     },
     {
-      "rank": 19,
-      "id": 1448068371,
-      "fullName": "JenkinWoo/sheeridVerify",
-      "owner": "JenkinWoo",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/51308528?v=4",
-      "url": "https://github.com/JenkinWoo/sheeridVerify",
-      "description": "",
-      "language": "JavaScript",
-      "license": "ISC",
-      "topics": [],
-      "stars": 4732,
-      "forks": 1968,
-      "categories": [
-        "other"
+      "rank": 18,
+      "id": 1453006141,
+      "fullName": "XinaTian/MROffice",
+      "owner": "XinaTian",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/225383926?v=4",
+      "url": "https://github.com/XinaTian/MROffice",
+      "description": "MR Office - the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.",
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "claude-code",
+        "codex",
+        "copilot",
+        "cursor",
+        "document-editor",
+        "docx",
+        "embed",
+        "excel",
+        "mcp",
+        "mcp-server",
+        "microsoft-office-alternative",
+        "office-suite",
+        "pdf-editor",
+        "powerpoint",
+        "pptx",
+        "spreadsheet",
+        "word",
+        "xlsx"
       ],
-      "gain": 4732,
-      "daysCovered": 24.9,
+      "stars": 4893,
+      "forks": 280,
+      "categories": [
+        "ai"
+      ],
+      "gain": 4893,
+      "daysCovered": 20.9,
       "startStars": 0,
       "todayRank": null
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": 1453604719,
       "fullName": "Eynnzerr/TelemetryCleaner",
       "owner": "Eynnzerr",
@@ -566,17 +545,38 @@
       "language": "Kotlin",
       "license": "MIT",
       "topics": [],
-      "stars": 4645,
-      "forks": 277,
+      "stars": 4761,
+      "forks": 282,
       "categories": [
         "mobile",
         "security"
       ],
-      "gain": 4645,
-      "daysCovered": 20.1,
+      "gain": 4761,
+      "daysCovered": 20.4,
       "startStars": 0,
-      "todayRank": 33,
+      "todayRank": 31,
       "introduction": "TelemetryCleaner 是 Android 10 以上適用的應用，用來偵測國行 Android 固件預置的運營商組件（如 SystemHelper、RegService），檢視各用戶空間的安裝狀態與權限，並執行卸載或還原。程式預設經 Shizuku 以免 Root 方式操作，亦可改用 Root；部分受系統保護的組件須開啟 Dhizuku 增強（僅主空間）或使用 Root 才能處理。"
+    },
+    {
+      "rank": 20,
+      "id": 1448068371,
+      "fullName": "JenkinWoo/sheeridVerify",
+      "owner": "JenkinWoo",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/51308528?v=4",
+      "url": "https://github.com/JenkinWoo/sheeridVerify",
+      "description": "",
+      "language": "JavaScript",
+      "license": "ISC",
+      "topics": [],
+      "stars": 4742,
+      "forks": 1968,
+      "categories": [
+        "other"
+      ],
+      "gain": 4742,
+      "daysCovered": 25.3,
+      "startStars": 0,
+      "todayRank": null
     },
     {
       "rank": 21,
@@ -600,63 +600,20 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 4358,
-      "forks": 665,
+      "stars": 4482,
+      "forks": 694,
       "categories": [
         "ai",
         "desktop"
       ],
-      "gain": 4358,
-      "daysCovered": 6,
+      "gain": 4482,
+      "daysCovered": 6.4,
       "startStars": 0,
-      "todayRank": 15,
+      "todayRank": 17,
       "introduction": "llm.asm 以純 x86-64 NASM 匯編實作多個零 libc、零依賴的項目，包括 Qwen3-0.6B 推理、可開機裸機 OS、Mini-GPT 訓練器配 Braille 文字介面，以及 Ring -1 hypervisor 與 Linux eBPF LSM 工具，體積僅數十 KB，並與 PyTorch 逐位比對驗證。需 x86-64 CPU 支援 AVX2、FMA 及 F16C，部分階段另需 AMD SVM 或 Linux 6.12。"
     },
     {
       "rank": 22,
-      "id": 1449231124,
-      "fullName": "tangerineturtle1/NX2navi",
-      "owner": "tangerineturtle1",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/178368288?v=4",
-      "url": "https://github.com/tangerineturtle1/NX2navi",
-      "description": "",
-      "language": "C",
-      "license": "MIT",
-      "topics": [],
-      "stars": 4358,
-      "forks": 360,
-      "categories": [
-        "other"
-      ],
-      "gain": 4358,
-      "daysCovered": 23.9,
-      "startStars": 0,
-      "todayRank": null
-    },
-    {
-      "rank": 23,
-      "id": 1472124387,
-      "fullName": "Reukix/Reloc",
-      "owner": "Reukix",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/120629904?v=4",
-      "url": "https://github.com/Reukix/Reloc",
-      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-      "language": "Swift",
-      "license": "AGPL-3.0",
-      "topics": [],
-      "stars": 4308,
-      "forks": 1168,
-      "categories": [
-        "mobile"
-      ],
-      "gain": 4308,
-      "daysCovered": 5.6,
-      "startStars": 0,
-      "todayRank": 13,
-      "introduction": "Reloc 是 iPhone 與 iPad 上的本機外設級定位模擬工具。它經 CoreAccessories 建立虛擬外設與 iAP2 端點，完成 MFi-v3 鑑權後串流 NMEA-0183 報文，令系統以標準外設 GPS 身份接收座標，毋須電腦、實體外設或 Wi-Fi。另備軌跡模擬與虛擬搖桿；須自簽安裝，僅支援 iOS 16 起，遠距離定位與背景長時間運行受系統機制限制。"
-    },
-    {
-      "rank": 24,
       "id": 1471624301,
       "fullName": "nexu-io/opengame",
       "owner": "nexu-io",
@@ -687,17 +644,60 @@
         "vibe-coding",
         "wechat-minigame"
       ],
-      "stars": 4285,
-      "forks": 659,
+      "stars": 4452,
+      "forks": 686,
       "categories": [
         "ai",
         "games"
       ],
-      "gain": 4285,
+      "gain": 4452,
+      "daysCovered": 6.2,
+      "startStars": 0,
+      "todayRank": 13,
+      "introduction": "OpenGame 是開源的 Super Game Agent，把 DeepSeek（DSH）、Claude Code、Codex 等本地編程代理接入 Unity 及 Unreal 開發流程，內置 25 個附完整源碼的可玩模板，可一鍵 Remix 或改換美術風格。它提供自動邏輯檢查、平衡模擬與無頭試玩，成品可發布至 WeChat Mini Games、抖音及 itch.io，亦可輸出 9:16 Playable Ads；本地執行需 Node.js 22.18 或以上。"
+    },
+    {
+      "rank": 23,
+      "id": 1472124387,
+      "fullName": "Reukix/Reloc",
+      "owner": "Reukix",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/120629904?v=4",
+      "url": "https://github.com/Reukix/Reloc",
+      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "language": "Swift",
+      "license": "AGPL-3.0",
+      "topics": [],
+      "stars": 4443,
+      "forks": 1224,
+      "categories": [
+        "mobile"
+      ],
+      "gain": 4443,
       "daysCovered": 5.9,
       "startStars": 0,
       "todayRank": 16,
-      "introduction": "OpenGame 是開源的 Super Game Agent，把 DeepSeek（DSH）、Claude Code、Codex 等本地編程代理接入 Unity 及 Unreal 開發流程，內置 25 個附完整源碼的可玩模板，可一鍵 Remix 或改換美術風格。它提供自動邏輯檢查、平衡模擬與無頭試玩，成品可發布至 WeChat Mini Games、抖音及 itch.io，亦可輸出 9:16 Playable Ads；本地執行需 Node.js 22.18 或以上。"
+      "introduction": "Reloc 是 iPhone 與 iPad 上的本機外設級定位模擬工具。它經 CoreAccessories 建立虛擬外設與 iAP2 端點，完成 MFi-v3 鑑權後串流 NMEA-0183 報文，令系統以標準外設 GPS 身份接收座標，毋須電腦、實體外設或 Wi-Fi。另備軌跡模擬與虛擬搖桿；須自簽安裝，僅支援 iOS 16 起，遠距離定位與背景長時間運行受系統機制限制。"
+    },
+    {
+      "rank": 24,
+      "id": 1449231124,
+      "fullName": "tangerineturtle1/NX2navi",
+      "owner": "tangerineturtle1",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/178368288?v=4",
+      "url": "https://github.com/tangerineturtle1/NX2navi",
+      "description": "",
+      "language": "C",
+      "license": "MIT",
+      "topics": [],
+      "stars": 4358,
+      "forks": 360,
+      "categories": [
+        "other"
+      ],
+      "gain": 4358,
+      "daysCovered": 24.2,
+      "startStars": 0,
+      "todayRank": null
     },
     {
       "rank": 25,
@@ -721,19 +721,42 @@
         "static-recompilation",
         "switch"
       ],
-      "stars": 4188,
-      "forks": 694,
+      "stars": 4197,
+      "forks": 693,
       "categories": [
         "games",
         "mobile"
       ],
-      "gain": 4188,
-      "daysCovered": 23.1,
+      "gain": 4197,
+      "daysCovered": 23.4,
       "startStars": 0,
       "todayRank": null
     },
     {
       "rank": 26,
+      "id": 1469441675,
+      "fullName": "ProjectLeonida/mandy",
+      "owner": "ProjectLeonida",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/360438810?v=4",
+      "url": "https://github.com/ProjectLeonida/mandy",
+      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [],
+      "stars": 4027,
+      "forks": 854,
+      "categories": [
+        "games",
+        "desktop"
+      ],
+      "gain": 4027,
+      "daysCovered": 7.7,
+      "startStars": 0,
+      "todayRank": 7,
+      "introduction": "Leonida 讓 Xbox Series 版 Grand Theft Auto VI 在 Windows PC 上原生運行：遊戲本身的 x86-64 程式碼直接載入執行，主機系統軟件由項目重新實作，圖形程式則翻譯成 PC 顯示卡可用。現時可在開放世界遊玩，但幀率約為主機的一半，尚未達到穩定 30 幀的目標。使用時須自備遊戲副本，本項目不含遊戲、金鑰或執行檔。"
+    },
+    {
+      "rank": 27,
       "id": 1453132706,
       "fullName": "FrigadeHQ/yogurt",
       "owner": "FrigadeHQ",
@@ -764,19 +787,19 @@
         "whisper-cpp",
         "windows"
       ],
-      "stars": 3977,
-      "forks": 368,
+      "stars": 3996,
+      "forks": 372,
       "categories": [
         "ai",
         "desktop"
       ],
-      "gain": 3977,
-      "daysCovered": 20.5,
+      "gain": 3996,
+      "daysCovered": 20.8,
       "startStars": 0,
       "todayRank": null
     },
     {
-      "rank": 27,
+      "rank": 28,
       "id": 1443650212,
       "fullName": "shanselman/gputaskman",
       "owner": "shanselman",
@@ -786,38 +809,15 @@
       "language": "Python",
       "license": "MIT",
       "topics": [],
-      "stars": 3956,
-      "forks": 201,
+      "stars": 3964,
+      "forks": 202,
       "categories": [
         "ai"
       ],
-      "gain": 3956,
-      "daysCovered": 28.3,
+      "gain": 3964,
+      "daysCovered": 28.6,
       "startStars": 0,
       "todayRank": null
-    },
-    {
-      "rank": 28,
-      "id": 1469441675,
-      "fullName": "ProjectLeonida/mandy",
-      "owner": "ProjectLeonida",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/360438810?v=4",
-      "url": "https://github.com/ProjectLeonida/mandy",
-      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
-      "language": "Python",
-      "license": "GPL-3.0",
-      "topics": [],
-      "stars": 3922,
-      "forks": 838,
-      "categories": [
-        "games",
-        "desktop"
-      ],
-      "gain": 3922,
-      "daysCovered": 7.3,
-      "startStars": 0,
-      "todayRank": 10,
-      "introduction": "Leonida 讓 Xbox Series 版 Grand Theft Auto VI 在 Windows PC 上原生運行：遊戲本身的 x86-64 程式碼直接載入執行，主機系統軟件由項目重新實作，圖形程式則翻譯成 PC 顯示卡可用。現時可在開放世界遊玩，但幀率約為主機的一半，尚未達到穩定 30 幀的目標。使用時須自備遊戲副本，本項目不含遊戲、金鑰或執行檔。"
     },
     {
       "rank": 29,
@@ -840,14 +840,14 @@
         "ui-theme",
         "webgl2"
       ],
-      "stars": 3643,
-      "forks": 165,
+      "stars": 3761,
+      "forks": 168,
       "categories": [
         "devtools",
         "desktop"
       ],
-      "gain": 3643,
-      "daysCovered": 14.2,
+      "gain": 3761,
+      "daysCovered": 14.5,
       "startStars": 0,
       "todayRank": null
     },
@@ -862,15 +862,15 @@
       "language": "Rust",
       "license": "MIT",
       "topics": [],
-      "stars": 3634,
-      "forks": 468,
+      "stars": 3658,
+      "forks": 472,
       "categories": [
         "creative"
       ],
-      "gain": 3634,
-      "daysCovered": 25.5,
+      "gain": 3658,
+      "daysCovered": 25.9,
       "startStars": 0,
-      "todayRank": 46,
+      "todayRank": 48,
       "introduction": "Chimera 是瀏覽器上的物理建模語音合成器，聲音由模擬氣道即時合成而非取樣，引擎以 Rust 撰寫並編譯為 WebAssembly，於 AudioWorklet 運行。用戶可拖動舌頭、嘴唇與下顎調節發音，朗讀英文、土耳其文或 IPA，或以多語歌詞歌唱，另有 beatbox 與動物叫聲。插件屬早期階段，Windows 版尚未發布；網頁版須於 localhost 或 HTTPS 開啟。"
     },
     {
@@ -890,17 +890,17 @@
         "telemetry",
         "ui-enhancement"
       ],
-      "stars": 3434,
-      "forks": 156,
+      "stars": 3607,
+      "forks": 161,
       "categories": [
         "ai",
         "web"
       ],
-      "gain": 3434,
-      "daysCovered": 14.4,
+      "gain": 3607,
+      "daysCovered": 14.8,
       "startStars": 0,
-      "todayRank": 30,
-      "introduction": "Agy Powertools 是 Antigravity 2.0 的原生介面增強外掛，透過本機調試介面掛載，以唯讀方式解析本地 SQLite 與 JSONL 會話記錄，不會改動客戶端安裝檔案。它提供中文介面、上下文與快取監控、用量統計看板、緊湊排版與階段匯報，並支援會話分支與訊息編輯、多帳號切換、免 TUN 獨立代理及 SSH／WSL2 遠端使用；其中多帳號切換與代理預設關閉。"
+      "todayRank": 28,
+      "introduction": "Agy Powertools 是 Antigravity 2.0 的原生界面增強插件，透過本機調試接口掛載，以唯讀方式解析本地 SQLite 及 JSONL 會話記錄，不改動安裝檔案。它提供 13 種界面語言、上下文與用量統計、緊湊排版、會話分支與原位編輯，並可選配多賬號切換、免 TUN 代理、多設備同步及 SSH／WSL2 支援；部分功能默認關閉。"
     },
     {
       "rank": 32,
@@ -928,13 +928,13 @@
         "privacy-tools",
         "python"
       ],
-      "stars": 3395,
-      "forks": 344,
+      "stars": 3480,
+      "forks": 350,
       "categories": [
         "security"
       ],
-      "gain": 3395,
-      "daysCovered": 4.6,
+      "gain": 3480,
+      "daysCovered": 4.9,
       "startStars": 0,
       "todayRank": 11,
       "introduction": "f*ck_data_brokers.py 是免費、無額外依賴的單一 Python 檔案，在本機執行，資料留在自己電腦。它取得美國登記名冊上六百多間 data broker 的名單，按你所在地的私隱法例代寫刪除及拒售信件，經你的電郵寄出，並解讀回覆、催促未回應者，必要時指示向哪個監管機構投訴；亦可作為 MCP server 供 AI 助理操作。名單源自美國，其他地區須自行加入，亦不代為通過 CAPTCHA。"
@@ -950,13 +950,13 @@
       "language": "Rust",
       "license": "GPL-3.0",
       "topics": [],
-      "stars": 3391,
-      "forks": 1008,
+      "stars": 3394,
+      "forks": 1004,
       "categories": [
         "games"
       ],
-      "gain": 3391,
-      "daysCovered": 6.6,
+      "gain": 3394,
+      "daysCovered": 6.9,
       "startStars": 0,
       "todayRank": null
     },
@@ -971,16 +971,16 @@
       "language": "TypeScript",
       "license": "MIT",
       "topics": [],
-      "stars": 3365,
-      "forks": 539,
+      "stars": 3391,
+      "forks": 544,
       "categories": [
-        "data"
+        "ai",
+        "learning"
       ],
-      "gain": 3365,
-      "daysCovered": 19,
+      "gain": 3391,
+      "daysCovered": 19.3,
       "startStars": 0,
-      "todayRank": 47,
-      "introduction": "資源雷達（freebie-radar）是自託管的多興趣資訊聚合與推送工作台，從開發者社區、GitHub、Reddit 及 Telegram 頻道等來源採集福利、好價與新聞，先以統一屏蔽詞初篩，再由 AI 按內容形態、分類及獲取方式定級分流，經多條 Telegram 路由推送。它內建 SQLite，無需外部資料庫，亦可選擇搭配 FlareSolverr 採集受 Cloudflare 保護的站點。"
+      "todayRank": null
     },
     {
       "rank": 35,
@@ -1001,14 +1001,14 @@
         "user-mode-linux",
         "virtualization"
       ],
-      "stars": 3260,
-      "forks": 352,
+      "stars": 3271,
+      "forks": 355,
       "categories": [
         "mobile",
         "desktop"
       ],
-      "gain": 3260,
-      "daysCovered": 23.7,
+      "gain": 3271,
+      "daysCovered": 24.1,
       "startStars": 0,
       "todayRank": null
     },
@@ -1023,13 +1023,13 @@
       "language": "C++",
       "license": null,
       "topics": [],
-      "stars": 3226,
+      "stars": 3232,
       "forks": 77,
       "categories": [
         "other"
       ],
-      "gain": 3226,
-      "daysCovered": 20.1,
+      "gain": 3232,
+      "daysCovered": 20.5,
       "startStars": 0,
       "todayRank": null
     },
@@ -1057,16 +1057,16 @@
         "swiftui",
         "system-customization"
       ],
-      "stars": 3163,
-      "forks": 524,
+      "stars": 3182,
+      "forks": 527,
       "categories": [
         "mobile",
         "security"
       ],
-      "gain": 3163,
-      "daysCovered": 21.2,
+      "gain": 3182,
+      "daysCovered": 21.6,
       "startStars": 0,
-      "todayRank": 29,
+      "todayRank": 35,
       "introduction": "Erosion-CN 是 iOS／iPadOS 的系統配置與 MobileGestalt 研究工具箱，提供中英雙語介面，可解鎖國行 Apple 智能、FaceTime 音頻及境外 eSIM。它採原位覆寫方式寫入並讀回校驗，配合雙重 SHA-256 備份與一鍵還原，避免重啟後失效或白蘋果。完整支援 iOS 27.0 至 27.2.1 及 27.3 beta 1，惟 27.3 beta 2 起漏洞已封堵，並須以具 App Group 權限的工具簽名安裝。"
     },
     {
@@ -1091,14 +1091,14 @@
         "model-provider",
         "openai-compatible"
       ],
-      "stars": 91724,
-      "forks": 2608,
+      "stars": 92084,
+      "forks": 2615,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 36283,
-      "daysCovered": 29.7,
+      "gain": 36568,
+      "daysCovered": 30,
       "startStars": 55441,
       "todayRank": 24,
       "introduction": "dsh-our-free-model 是 dsh 插件，安裝後毋須登入、註冊或填 API Key，即可使用上游免費車道提供的模型。模型清單每次刷新都向上游重新拉取，可用性按本機網絡出口實測，思考強度以真實輸出預算下發，另外提供 OpenAI 兼容的本機轉發端口。插件純掛載、零依賴、無構建步驟，獨立本機服務仍在開發中。"
@@ -1131,14 +1131,14 @@
         "youtube-shorts-generator",
         "yt-dlp"
       ],
-      "stars": 3162,
-      "forks": 218,
+      "stars": 3181,
+      "forks": 221,
       "categories": [
         "ai",
         "creative"
       ],
-      "gain": 3162,
-      "daysCovered": 11.9,
+      "gain": 3181,
+      "daysCovered": 12.3,
       "startStars": 0,
       "todayRank": null
     },
@@ -1153,13 +1153,13 @@
       "language": "Python",
       "license": "MIT",
       "topics": [],
-      "stars": 3158,
-      "forks": 400,
+      "stars": 3163,
+      "forks": 402,
       "categories": [
         "ai"
       ],
-      "gain": 3158,
-      "daysCovered": 18.3,
+      "gain": 3163,
+      "daysCovered": 18.7,
       "startStars": 0,
       "todayRank": null
     },
@@ -1181,35 +1181,52 @@
         "plex",
         "self-hosted"
       ],
-      "stars": 3140,
-      "forks": 215,
+      "stars": 3147,
+      "forks": 216,
       "categories": [
         "infra"
       ],
-      "gain": 3140,
-      "daysCovered": 21.3,
+      "gain": 3147,
+      "daysCovered": 21.7,
       "startStars": 0,
       "todayRank": null
     },
     {
       "rank": 42,
-      "id": 1455374283,
-      "fullName": "Noniv/abyssal-garden",
-      "owner": "Noniv",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/80125277?v=4",
-      "url": "https://github.com/Noniv/abyssal-garden",
-      "description": "A dreamy underwater world you can swim through in your browser: swaying kelp forests, sunbeams, a sunken ship and manta rays. Everything is generated by code with WebGPU (no images, models or sound files), all in a single 97 KB HTML file.",
-      "language": "JavaScript",
-      "license": "MIT",
-      "topics": [],
-      "stars": 3130,
-      "forks": 465,
-      "categories": [
-        "other"
+      "id": 1368596582,
+      "fullName": "google/elephant-goldfish-model",
+      "owner": "google",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4",
+      "url": "https://github.com/google/elephant-goldfish-model",
+      "description": "Open-source plugin for designing and reviewing software with agents",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "antigravity",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "codex",
+        "codex-plugin",
+        "coding-agents",
+        "context-engineering",
+        "developer-tools",
+        "gemini",
+        "llm",
+        "multi-agent",
+        "prompt-engineering",
+        "spec-driven-development"
       ],
-      "gain": 3130,
-      "daysCovered": 18.8,
-      "startStars": 0,
+      "stars": 24349,
+      "forks": 1802,
+      "categories": [
+        "ai"
+      ],
+      "gain": 15794,
+      "daysCovered": 30,
+      "startStars": 8523,
       "todayRank": null
     },
     {
@@ -1244,54 +1261,37 @@
         "touhou",
         "typescript"
       ],
-      "stars": 485238,
-      "forks": 117632,
+      "stars": 485731,
+      "forks": 117703,
       "categories": [
         "ai",
         "security"
       ],
-      "gain": 67786,
-      "daysCovered": 29.7,
+      "gain": 68139,
+      "daysCovered": 30,
       "startStars": 417452,
-      "todayRank": 31,
+      "todayRank": 32,
       "introduction": "REA 是一個供 AI agent 使用的 MCP 逆向工程工具，可分析原生二進制、JavaScript 與 Electron 應用、.NET 組件、網站及 Android 應用等目標，亦可透過 CLI 在終端操作。分析在本機進行，結論會附上證據與限制；深度原生分析須配合 Hopper、Ghidra、IDA 或 Kuna，靜態 JavaScript 分析則無需原生引擎。"
     },
     {
       "rank": 44,
-      "id": 1368596582,
-      "fullName": "google/elephant-goldfish-model",
-      "owner": "google",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4",
-      "url": "https://github.com/google/elephant-goldfish-model",
-      "description": "Open-source plugin for designing and reviewing software with agents",
-      "language": "Python",
-      "license": "Apache-2.0",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "antigravity",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-skills",
-        "codex",
-        "codex-plugin",
-        "coding-agents",
-        "context-engineering",
-        "developer-tools",
-        "gemini",
-        "llm",
-        "multi-agent",
-        "prompt-engineering",
-        "spec-driven-development"
-      ],
-      "stars": 24274,
-      "forks": 1798,
+      "id": 1455374283,
+      "fullName": "Noniv/abyssal-garden",
+      "owner": "Noniv",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/80125277?v=4",
+      "url": "https://github.com/Noniv/abyssal-garden",
+      "description": "A dreamy underwater world you can swim through in your browser: swaying kelp forests, sunbeams, a sunken ship and manta rays. Everything is generated by code with WebGPU (no images, models or sound files), all in a single 97 KB HTML file.",
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [],
+      "stars": 3138,
+      "forks": 464,
       "categories": [
-        "ai"
+        "other"
       ],
-      "gain": 15751,
-      "daysCovered": 29.7,
-      "startStars": 8523,
+      "gain": 3138,
+      "daysCovered": 19.1,
+      "startStars": 0,
       "todayRank": null
     },
     {
@@ -1326,48 +1326,20 @@
         "worktrees",
         "yc-backed"
       ],
-      "stars": 148113,
-      "forks": 9493,
+      "stars": 148978,
+      "forks": 9544,
       "categories": [
         "ai",
         "mobile"
       ],
-      "gain": 35948,
-      "daysCovered": 29.7,
+      "gain": 36738,
+      "daysCovered": 30,
       "startStars": 112165,
       "todayRank": 26,
       "introduction": "Orca 是開源的 agent IDE，可用自家的 Claude Code 或 Codex 訂閱運行多個 bot，並接受 Slack、GitHub 等平台派發的任務。它支援任何 CLI agent，以平行 worktree 隔離各項工作，另可配合手機應用及遠端主機，離開電腦仍能跟進進度。"
     },
     {
       "rank": 46,
-      "id": 1460417668,
-      "fullName": "sybil-solutions/inference-optimisation-skill",
-      "owner": "sybil-solutions",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/284200730?v=4",
-      "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
-      "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
-      "language": "Python",
-      "license": "MIT",
-      "topics": [
-        "agent-skill",
-        "benchmarking",
-        "claude-code",
-        "inference",
-        "llm",
-        "speculative-decoding"
-      ],
-      "stars": 3009,
-      "forks": 282,
-      "categories": [
-        "ai"
-      ],
-      "gain": 3009,
-      "daysCovered": 14.6,
-      "startStars": 0,
-      "todayRank": null
-    },
-    {
-      "rank": 47,
       "id": 1468649172,
       "fullName": "DeadInternetStudios/100x-engineer-skill",
       "owner": "DeadInternetStudios",
@@ -1384,17 +1356,38 @@
         "cursor",
         "formal-verification"
       ],
-      "stars": 3007,
-      "forks": 347,
+      "stars": 3136,
+      "forks": 354,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 3007,
-      "daysCovered": 7.9,
+      "gain": 3136,
+      "daysCovered": 8.2,
       "startStars": 0,
-      "todayRank": 20,
-      "introduction": "100x engineer skill 是供 Claude Code、Cursor 及 Codex 使用的開源技能，會把任務規劃建構、拆成小區塊逐一形式驗證並核對銜接，再由第二個 AI 模型審閱，最後產出含截圖與測試結果的報告。每次執行需數小時且頗耗方案額度，不適合單行修正。"
+      "todayRank": 18,
+      "introduction": "100x 是可配合 Claude Code、Cursor、Codex 及 Pi 的開源技能，把工作切成小區塊，逐塊作形式驗證，再檢查區塊之間的接縫，並由第二個 AI 模型審閱程式碼與截圖，最後輸出附截圖及測試證據的報告。須用 Node.js 22 或以上，每次執行需時數小時，並不適合單行修正等小事。"
+    },
+    {
+      "rank": 47,
+      "id": 1474889702,
+      "fullName": "QuixiAI/nvdriver",
+      "owner": "QuixiAI",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/155425657?v=4",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "description": "",
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [],
+      "stars": 3094,
+      "forks": 325,
+      "categories": [
+        "other"
+      ],
+      "gain": 3094,
+      "daysCovered": 3.8,
+      "startStars": 0,
+      "todayRank": null
     },
     {
       "rank": 48,
@@ -1428,16 +1421,16 @@
         "plugin",
         "token-optimization"
       ],
-      "stars": 2993,
-      "forks": 147,
+      "stars": 3072,
+      "forks": 153,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 2993,
-      "daysCovered": 12.1,
+      "gain": 3072,
+      "daysCovered": 12.5,
       "startStars": 0,
-      "todayRank": 32,
+      "todayRank": 27,
       "introduction": "agy-fast 是 Google Antigravity（CLI、Desktop 2.0 及 IDE）的零依賴本地 MCP 插件，把高頻搜尋、多語言符號大綱、跨檔案原子編輯與建置測試檢查整合成批量本地呼叫，並在每次工作階段注入一次工作區快照，以減少 LLM 回合、可計費配額與上傳流量。它不改動客戶端程式，也不繞過 Antigravity 的安全審查；運行需 Node.js 20 或以上。"
     },
     {
@@ -1468,13 +1461,13 @@
         "sherlock",
         "tools"
       ],
-      "stars": 119801,
-      "forks": 13642,
+      "stars": 119947,
+      "forks": 13651,
       "categories": [
         "security"
       ],
-      "gain": 24405,
-      "daysCovered": 29,
+      "gain": 24551,
+      "daysCovered": 29.3,
       "startStars": 95396,
       "todayRank": null
     },
@@ -1510,16 +1503,16 @@
         "speculative-decoding",
         "ternary"
       ],
-      "stars": 2968,
-      "forks": 308,
+      "stars": 3030,
+      "forks": 317,
       "categories": [
         "ai",
         "infra"
       ],
-      "gain": 2968,
-      "daysCovered": 17.8,
+      "gain": 3030,
+      "daysCovered": 18.1,
       "startStars": 0,
-      "todayRank": 39,
+      "todayRank": 46,
       "introduction": "openset-llm 是針對普通 CPU 的 LLM 推理引擎，可在只有 8 GB 記憶體的 x86-64 機器上運行 27B 模型，無需 GPU；配備 AVX-512 的處理器速度最快，只有 AVX2 亦能運行。它結合自研核心與解碼加速，並以 OpenAI 相容 API 提供服務。現階段僅支援 Linux 或 WSL2，內置聊天頁面屬實驗性質。"
     }
   ]
