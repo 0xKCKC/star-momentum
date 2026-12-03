@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T00:01:05.669Z",
+  "generatedAt": "2026-12-03T08:01:00.315Z",
   "dataDate": "2026-12-03",
   "period": "week",
-  "candidateCount": 661,
+  "candidateCount": 659,
   "repositories": [
     {
       "rank": 1,
@@ -16,15 +16,15 @@
       "language": "Rust",
       "license": "MIT",
       "topics": [],
-      "stars": 5626,
-      "forks": 731,
+      "stars": 5871,
+      "forks": 764,
       "categories": [
         "other"
       ],
-      "gain": 5626,
-      "daysCovered": 5.1,
+      "gain": 5871,
+      "daysCovered": 5.5,
       "startStars": 0,
-      "todayRank": 8,
+      "todayRank": 10,
       "introduction": "nvdriver 是開源的 Linux 核心驅動，以 Rust 的 no_std 模式開發，可替代 NVIDIA 專有驅動並配合未修改的用戶空間程式運作。它解除原廠軟件限制，支援 P2P、BAR1、NVENC、V100 超頻，涵蓋多代 GPU，但目前僅 V100 經實機驗證。"
     },
     {
@@ -59,17 +59,17 @@
         "vibe-coding",
         "wechat-minigame"
       ],
-      "stars": 4926,
-      "forks": 742,
+      "stars": 5061,
+      "forks": 768,
       "categories": [
         "ai",
         "games"
       ],
-      "gain": 4562,
+      "gain": 4489,
       "daysCovered": 7,
       "startStars": 0,
       "todayRank": 20,
-      "introduction": "OpenGame 是開源的 Super Game Agent，把 DeepSeek（DSH）、Claude Code、Codex 等本地編程代理接入 Unity 及 Unreal 開發流程，內置 25 個附完整源碼的可玩模板，可一鍵 Remix 或改換美術風格。它提供自動邏輯檢查、平衡模擬與無頭試玩，成品可發布至 WeChat Mini Games、抖音及 itch.io，亦可輸出 9:16 Playable Ads；本地執行需 Node.js 22.18 或以上。"
+      "introduction": "OpenGame 是開源的 Super Game Agent，可將 DeepSeek（DSH）、Claude Code、Codex 等本機編碼代理變成遊戲工作室，按一句指令產出 3D 遊戲或迷你遊戲。內置 25 個附完整原始碼的可玩模板，支援一鍵 Remix 及改換美術風格，並可發佈至 TapTap、微信、抖音等 8 個平台，或輸出 9:16 Playable Ads 至 9 個廣告網絡。項目以 BYOA、BYOK 模式運作，本機安裝需 Git LFS 及 Node.js 22.18 或以上。"
     },
     {
       "rank": 3,
@@ -82,15 +82,16 @@
       "language": "Swift",
       "license": "AGPL-3.0",
       "topics": [],
-      "stars": 4626,
-      "forks": 1301,
+      "stars": 4680,
+      "forks": 1331,
       "categories": [
-        "mobile"
+        "mobile",
+        "security"
       ],
-      "gain": 4453,
+      "gain": 4308,
       "daysCovered": 7,
       "startStars": 0,
-      "todayRank": 45,
+      "todayRank": 47,
       "introduction": "Reloc 是運行於 iPhone 與 iPad 本機的虛擬外設定位模擬工具。它透過系統 CoreAccessories 建立虛擬外設與 iAP2 端點，完成 MFi-v3 鑑權後以 NMEA-0183 報文注入座標，令系統視之為標準外設 GPS，無需電腦、實體外設、配對檔案或 VPN，並提供定格定位、軌跡模擬與虛擬搖桿漫遊。僅支援 iOS/iPadOS 16.0 以上，並須具備有效 MFi-v3 憑證；項目已停止更新維護，只供開發調試。"
     },
     {
@@ -119,15 +120,15 @@
         "privacy-tools",
         "python"
       ],
-      "stars": 4088,
-      "forks": 394,
+      "stars": 4191,
+      "forks": 405,
       "categories": [
         "security"
       ],
-      "gain": 4088,
-      "daysCovered": 6.3,
+      "gain": 4191,
+      "daysCovered": 6.6,
       "startStars": 0,
-      "todayRank": 17,
+      "todayRank": 18,
       "introduction": "f*ck_data_brokers.py 是單一 Python 檔案的開源工具，取得六百多間已登記 data broker 名單（源自美國登記冊），按用戶所在地法例撰寫刪除及拒絕接收信件，可經自己的電郵信箱發送或生成網頁逐封寄出，並解讀回覆、起草回應。它亦可作為 MCP server 供 AI 助理操作。使用只需 Python 3.8 以上及一個電郵地址，不會提交身份證明或點擊對方連結。"
     },
     {
@@ -152,16 +153,16 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 4969,
-      "forks": 755,
+      "stars": 5226,
+      "forks": 806,
       "categories": [
         "ai",
         "desktop"
       ],
-      "gain": 4265,
-      "daysCovered": 6.7,
+      "gain": 4522,
+      "daysCovered": 7,
       "startStars": 704,
-      "todayRank": 5,
+      "todayRank": 3,
       "introduction": "llm.asm 以純 x86-64 NASM 匯編實作多個零 libc、零依賴的項目，包括 Qwen3-0.6B 推理、可開機裸機 OS、Mini-GPT 訓練器配 Braille 文字介面，以及 Ring -1 hypervisor 與 Linux eBPF LSM 工具，體積僅數十 KB，並與 PyTorch 逐位比對驗證。需 x86-64 CPU 支援 AVX2、FMA 及 F16C，部分階段另需 AMD SVM 或 Linux 6.12。"
     },
     {
@@ -175,20 +176,52 @@
       "language": "Rust",
       "license": "GPL-3.0",
       "topics": [],
-      "stars": 3251,
-      "forks": 496,
+      "stars": 3312,
+      "forks": 504,
       "categories": [
         "games",
         "desktop"
       ],
-      "gain": 3251,
-      "daysCovered": 6.1,
+      "gain": 3312,
+      "daysCovered": 6.4,
       "startStars": 0,
-      "todayRank": 18,
+      "todayRank": 24,
       "introduction": "foxhound 是開源兼容層的分支，讓玩家以自備的 Xbox Series 遊戲檔案在 Windows 原生運行該遊戲，將主機的 Direct3D 12 及 GPU 著色器轉譯為 PC 的 Direct3D 12/DXIL，並連接記憶體、檔案、音效與輸入 API。它針對 NVIDIA RTX 顯示卡調校，以 DLSS Super Resolution 和 Frame Generation 取代遊戲本身的升頻。目前僅在一個遊戲上測試，尚未穩定達到 30fps，光線追蹤亦未啟用。"
     },
     {
       "rank": 7,
+      "id": 1481116531,
+      "fullName": "wrong-nebula/forma",
+      "owner": "wrong-nebula",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/263823322?v=4",
+      "url": "https://github.com/wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents - 3D B-rep modeling engine, CLI, and MCP server",
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "stars": 2076,
+      "forks": 168,
+      "categories": [
+        "creative",
+        "ai"
+      ],
+      "gain": 2076,
+      "daysCovered": 1,
+      "startStars": 0,
+      "todayRank": 8,
+      "introduction": "Forma 是純 Rust 的無頭三維建模引擎，約1.7MB，經 CLI、WASM 及 MCP 伺服器供 AI agents 操作。它以聲明式 Forma-Pipe"
+    },
+    {
+      "rank": 8,
       "id": 1471167766,
       "fullName": "baidu/Unlimited-SVG",
       "owner": "baidu",
@@ -198,48 +231,17 @@
       "language": "Python",
       "license": "MIT",
       "topics": [],
-      "stars": 2027,
-      "forks": 147,
+      "stars": 2256,
+      "forks": 168,
       "categories": [
         "ai",
         "creative"
       ],
-      "gain": 1807,
+      "gain": 1929,
       "daysCovered": 7,
       "startStars": 0,
-      "todayRank": 19,
+      "todayRank": 23,
       "introduction": "Unlimited-SVG 是百度開發的多模態模型，能把任何圖像重繪為結構化、可編輯的 SVG。它建基於 DeepSeek-OCR：輸入端以 DeepEncoder 將 2048×2048 圖像壓縮成 1024 個視覺 token，同時保留細小文字、纖幼線條及精確座標；解碼端採用 MoE 架構，每個 token 只激活約 0.5B 參數，令逾萬 token 的長序列仍可實時生成。現時的推理須在 x86-64 Linux 上配合支援 BF16 的 NVIDIA GPU 運行。"
-    },
-    {
-      "rank": 8,
-      "id": 1473475459,
-      "fullName": "sol1560/Captae",
-      "owner": "sol1560",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/128750819?v=4",
-      "url": "https://github.com/sol1560/Captae",
-      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "language": "Rust",
-      "license": "AGPL-3.0",
-      "topics": [
-        "browser-extension",
-        "downloader",
-        "mcp",
-        "media-library",
-        "rust",
-        "tauri",
-        "video-downloader",
-        "yt-dlp"
-      ],
-      "stars": 1771,
-      "forks": 225,
-      "categories": [
-        "ai",
-        "web"
-      ],
-      "gain": 1771,
-      "daysCovered": 6.3,
-      "startStars": 0,
-      "todayRank": null
     },
     {
       "rank": 9,
@@ -263,15 +265,15 @@
         "whpx",
         "windows"
       ],
-      "stars": 1764,
-      "forks": 160,
+      "stars": 1879,
+      "forks": 171,
       "categories": [
         "desktop"
       ],
-      "gain": 1764,
-      "daysCovered": 4.6,
+      "gain": 1879,
+      "daysCovered": 4.9,
       "startStars": 0,
-      "todayRank": 23,
+      "todayRank": 21,
       "introduction": "Reims-Go 是 Windows 上的 macOS 虛擬機桌面應用，透過 Vulkan 把 Metal 圖形交由 Windows 獨立顯卡加速，並在同一介面完成環境安裝、下載 macOS、建立虛擬機及日常操作。仍處早期迭代，需支援 Vulkan 的獨立顯卡，且 macOS 只准在 Apple 硬件上虛擬化。"
     },
     {
@@ -300,16 +302,16 @@
         "tui",
         "uploader"
       ],
-      "stars": 1763,
-      "forks": 36,
+      "stars": 1843,
+      "forks": 39,
       "categories": [
         "desktop",
         "devtools"
       ],
-      "gain": 1763,
-      "daysCovered": 6.3,
+      "gain": 1843,
+      "daysCovered": 6.6,
       "startStars": 0,
-      "todayRank": 47,
+      "todayRank": 41,
       "introduction": "tdl-next 是 tdl 的 Rust 重寫版，在終端機處理 Telegram 媒體的下載、上傳、轉發、匯出與串流，提供指令列與全螢幕 TUI 兩種介面，背後由同一引擎驅動。它以 SQLite 逐塊記錄進度，進程被中止後只補抓未寫入的區塊；每個資料中心各有專屬媒體連線池，亦可透過 --serve 在本機串流而無需先下載。自行編譯需 Rust 1.96 或以上。"
     },
     {
@@ -323,19 +325,50 @@
       "language": "TypeScript",
       "license": "GPL-2.0",
       "topics": [],
-      "stars": 5816,
-      "forks": 450,
+      "stars": 5923,
+      "forks": 462,
       "categories": [
         "desktop"
       ],
-      "gain": 3993,
-      "daysCovered": 6.7,
+      "gain": 4100,
+      "daysCovered": 7,
       "startStars": 1823,
       "todayRank": 15,
       "introduction": "unkernel 將 Linux 7.x 核心編譯成單一 WebAssembly 模組，內置真實 MMU；syscall、排程、記憶體管理、ext4 與 TCP/IP 皆為編譯後的程式碼，而非模擬。用戶程式交由以 Zig 編寫並連結進核心的 aarch64 模擬器 kwemu 執行，可直接運行未修改的發行版二進位檔。它能在瀏覽器或 Node 啟動至 shell，並提供 TypeScript SDK 供嵌入，頁面要求瀏覽器支援 JSPI。"
     },
     {
       "rank": 12,
+      "id": 1473475459,
+      "fullName": "sol1560/Captae",
+      "owner": "sol1560",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/128750819?v=4",
+      "url": "https://github.com/sol1560/Captae",
+      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "language": "Rust",
+      "license": "AGPL-3.0",
+      "topics": [
+        "browser-extension",
+        "downloader",
+        "mcp",
+        "media-library",
+        "rust",
+        "tauri",
+        "video-downloader",
+        "yt-dlp"
+      ],
+      "stars": 1799,
+      "forks": 226,
+      "categories": [
+        "ai",
+        "web"
+      ],
+      "gain": 1799,
+      "daysCovered": 6.6,
+      "startStars": 0,
+      "todayRank": null
+    },
+    {
+      "rank": 13,
       "id": 1475098914,
       "fullName": "lobomfz/VIctory-xmem",
       "owner": "lobomfz",
@@ -345,19 +378,41 @@
       "language": "Rust",
       "license": "GPL-3.0",
       "topics": [],
-      "stars": 1532,
-      "forks": 340,
+      "stars": 1621,
+      "forks": 366,
       "categories": [
         "other"
       ],
-      "gain": 1532,
-      "daysCovered": 4.9,
+      "gain": 1621,
+      "daysCovered": 5.2,
       "startStars": 0,
       "todayRank": 14,
       "introduction": "VIctory xmem 是在 Linux 的 AMD 顯示卡上運行 VIctory 的方案，透過修補版 RADV 將遊戲記憶體直接映射到 GPU，如主機共享記憶體般避免每幀複製。此項目只提供原始碼，setup.sh 會自動建置所需元件；首次執行 play 需數分鐘預先準備管線快取。"
     },
     {
-      "rank": 13,
+      "rank": 14,
+      "id": 1480450111,
+      "fullName": "mxhm11cr/WSM",
+      "owner": "mxhm11cr",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/100222176?v=4",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "language": "C++",
+      "license": null,
+      "topics": [],
+      "stars": 1288,
+      "forks": 92,
+      "categories": [
+        "desktop"
+      ],
+      "gain": 1288,
+      "daysCovered": 1,
+      "startStars": 0,
+      "todayRank": 12,
+      "introduction": "WSM 讓 macOS 應用程式在 Windows 桌面運行，構思類似 WSL。它在背景管理虛擬化的 macOS 執行環境，把應用程式以獨立視窗配合工作列圖示呈現，並提供捷徑、剪貼板共用和 Windows 磁碟存取，閒置時可暫停。安裝時須連網由 Apple 下載 macOS，應用程式相容性因程式而異，部分整合仍在改進。"
+    },
+    {
+      "rank": 15,
       "id": 1472898329,
       "fullName": "DoubleGhosty/cool_fox",
       "owner": "DoubleGhosty",
@@ -367,100 +422,36 @@
       "language": "Rust",
       "license": "GPL-3.0",
       "topics": [],
-      "stars": 1281,
-      "forks": 524,
+      "stars": 1288,
+      "forks": 525,
       "categories": [
         "games"
       ],
-      "gain": 1281,
-      "daysCovered": 6.6,
-      "startStars": 0,
-      "todayRank": null
-    },
-    {
-      "rank": 14,
-      "id": 1478103803,
-      "fullName": "Wangdev0/ebti",
-      "owner": "Wangdev0",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/289119674?v=4",
-      "url": "https://github.com/Wangdev0/ebti",
-      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-      "language": "TypeScript",
-      "license": "MIT",
-      "topics": [
-        "blockchain",
-        "cli",
-        "cryptocurrency",
-        "defi",
-        "ethereum",
-        "market-data",
-        "open-source",
-        "solana",
-        "trading",
-        "typescript"
-      ],
-      "stars": 1160,
-      "forks": 132,
-      "categories": [
-        "devtools"
-      ],
-      "gain": 1160,
-      "daysCovered": 2.3,
-      "startStars": 0,
-      "todayRank": null
-    },
-    {
-      "rank": 15,
-      "id": 1474216799,
-      "fullName": "gokayfem/glsl-studies",
-      "owner": "gokayfem",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/88277926?v=4",
-      "url": "https://github.com/gokayfem/glsl-studies",
-      "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
-      "language": "GLSL",
-      "license": "MIT",
-      "topics": [
-        "computer-graphics",
-        "fragment-shader",
-        "glsl",
-        "procedural-generation",
-        "procedural-materials",
-        "raymarching",
-        "shaders",
-        "signed-distance-functions",
-        "volume-rendering",
-        "webgl2"
-      ],
-      "stars": 1121,
-      "forks": 111,
-      "categories": [
-        "games",
-        "creative"
-      ],
-      "gain": 1121,
-      "daysCovered": 5.6,
+      "gain": 1288,
+      "daysCovered": 7,
       "startStars": 0,
       "todayRank": null
     },
     {
       "rank": 16,
-      "id": 1473898691,
-      "fullName": "ZiZc3/VI-Patch",
-      "owner": "ZiZc3",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/60833584?v=4",
-      "url": "https://github.com/ZiZc3/VI-Patch",
-      "description": "VI patches for PS5",
-      "language": "C",
-      "license": null,
+      "id": 1466035287,
+      "fullName": "xikhar/papercraft",
+      "owner": "xikhar",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/215908419?v=4",
+      "url": "https://github.com/xikhar/papercraft",
+      "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+      "language": "JavaScript",
+      "license": "MIT",
       "topics": [],
-      "stars": 1109,
-      "forks": 42,
+      "stars": 2651,
+      "forks": 238,
       "categories": [
+        "ai",
         "games"
       ],
-      "gain": 1109,
-      "daysCovered": 5.9,
-      "startStars": 0,
+      "gain": 1912,
+      "daysCovered": 7,
+      "startStars": 739,
       "todayRank": null
     },
     {
@@ -495,40 +486,49 @@
         "sqlite",
         "typescript"
       ],
-      "stars": 29929,
-      "forks": 10747,
+      "stars": 30286,
+      "forks": 10890,
       "categories": [
         "ai",
         "security"
       ],
-      "gain": 8708,
-      "daysCovered": 6.7,
+      "gain": 9065,
+      "daysCovered": 7,
       "startStars": 21221,
-      "todayRank": 4,
+      "todayRank": 7,
       "introduction": "ARTEX 是一套自託管的自主滲透測試平台。規劃器把目標拆成多個 intent，由 worker 用真實工具執行，結果寫入資產圖與探索圖兩張相連圖譜，每項發現都綁定真實的請求與回應作為證據。所有操作受範圍規則、人工審批與預算限制，並以單一 Go 執行檔配合內嵌介面運行，可接自家或本地 LLM。"
     },
     {
       "rank": 18,
-      "id": 1474496243,
-      "fullName": "eikkapine/jaxe",
-      "owner": "eikkapine",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/76841562?v=4",
-      "url": "https://github.com/eikkapine/jaxe",
-      "description": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
-      "language": "Rust",
-      "license": "GPL-3.0",
-      "topics": [],
-      "stars": 1013,
-      "forks": 156,
-      "categories": [
-        "games",
-        "desktop"
+      "id": 1478103803,
+      "fullName": "Wangdev0/ebti",
+      "owner": "Wangdev0",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/289119674?v=4",
+      "url": "https://github.com/Wangdev0/ebti",
+      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "blockchain",
+        "cli",
+        "cryptocurrency",
+        "defi",
+        "ethereum",
+        "market-data",
+        "open-source",
+        "solana",
+        "trading",
+        "typescript"
       ],
-      "gain": 1013,
-      "daysCovered": 5.4,
+      "stars": 1159,
+      "forks": 132,
+      "categories": [
+        "devtools"
+      ],
+      "gain": 1159,
+      "daysCovered": 2.7,
       "startStars": 0,
-      "todayRank": 37,
-      "introduction": "jaxe 是一個 Xbox Series 相容層，以 Rust 開發，為該平台提供相容支援，並專門就 frame pacing（即畫面更新節奏）作出調校，重點在於維持穩定一致的幀率節奏。項目以 GPL-3.0 授權釋出，目前說明僅交代定位與授權，未見更詳細的技術內容。"
+      "todayRank": null
     },
     {
       "rank": 19,
@@ -562,92 +562,94 @@
         "worktrees",
         "yc-backed"
       ],
-      "stars": 151587,
-      "forks": 9742,
+      "stars": 152725,
+      "forks": 9816,
       "categories": [
         "ai",
-        "devtools"
+        "mobile"
       ],
-      "gain": 12620,
-      "daysCovered": 6.7,
+      "gain": 13758,
+      "daysCovered": 7,
       "startStars": 138967,
-      "todayRank": 27,
+      "todayRank": 22,
       "introduction": "Orca 是開源的 agent IDE，可用自家的 Claude Code 或 Codex 訂閱運行多個 bot，並接受 Slack、GitHub 等平台派發的任務。它支援任何 CLI agent，以平行 worktree 隔離各項工作，另可配合手機應用及遠端主機，離開電腦仍能跟進進度。"
     },
     {
       "rank": 20,
-      "id": 1477246405,
-      "fullName": "EchoStretch/kstuff-ng",
-      "owner": "EchoStretch",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/98502641?v=4",
-      "url": "https://github.com/EchoStretch/kstuff-ng",
-      "description": "",
-      "language": "C",
-      "license": "GPL-3.0",
-      "topics": [],
-      "stars": 969,
-      "forks": 39,
-      "categories": [
-        "other"
+      "id": 1474216799,
+      "fullName": "gokayfem/glsl-studies",
+      "owner": "gokayfem",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/88277926?v=4",
+      "url": "https://github.com/gokayfem/glsl-studies",
+      "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+      "language": "GLSL",
+      "license": "MIT",
+      "topics": [
+        "computer-graphics",
+        "fragment-shader",
+        "glsl",
+        "procedural-generation",
+        "procedural-materials",
+        "raymarching",
+        "shaders",
+        "signed-distance-functions",
+        "volume-rendering",
+        "webgl2"
       ],
-      "gain": 969,
-      "daysCovered": 2.9,
+      "stars": 1132,
+      "forks": 112,
+      "categories": [
+        "games",
+        "creative"
+      ],
+      "gain": 1132,
+      "daysCovered": 5.9,
       "startStars": 0,
       "todayRank": null
     },
     {
       "rank": 21,
-      "id": 1473835621,
-      "fullName": "dazacode/vilauncher",
-      "owner": "dazacode",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/94872614?v=4",
-      "url": "https://github.com/dazacode/vilauncher",
-      "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
-      "language": "Rust",
-      "license": "GPL-3.0",
-      "topics": [
-        "game-tools",
-        "gta",
-        "launcher",
-        "rockstar",
-        "rockstar-games",
-        "rockstargames",
-        "rust",
-        "tauri",
-        "windows"
-      ],
-      "stars": 925,
-      "forks": 95,
+      "id": 1473898691,
+      "fullName": "ZiZc3/VI-Patch",
+      "owner": "ZiZc3",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/60833584?v=4",
+      "url": "https://github.com/ZiZc3/VI-Patch",
+      "description": "VI patches for PS5",
+      "language": "C",
+      "license": null,
+      "topics": [],
+      "stars": 1119,
+      "forks": 43,
       "categories": [
-        "desktop",
         "games"
       ],
-      "gain": 925,
-      "daysCovered": 6,
+      "gain": 1119,
+      "daysCovered": 6.2,
       "startStars": 0,
       "todayRank": null
     },
     {
       "rank": 22,
-      "id": 1466035287,
-      "fullName": "xikhar/papercraft",
-      "owner": "xikhar",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/215908419?v=4",
-      "url": "https://github.com/xikhar/papercraft",
-      "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
-      "language": "JavaScript",
-      "license": "MIT",
+      "id": 1474496243,
+      "fullName": "eikkapine/jaxe",
+      "owner": "eikkapine",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/76841562?v=4",
+      "url": "https://github.com/eikkapine/jaxe",
+      "description": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
+      "language": "Rust",
+      "license": "GPL-3.0",
       "topics": [],
-      "stars": 2594,
-      "forks": 235,
+      "stars": 1041,
+      "forks": 158,
       "categories": [
-        "ai",
-        "games"
+        "games",
+        "desktop"
       ],
-      "gain": 1855,
-      "daysCovered": 6.7,
-      "startStars": 739,
-      "todayRank": null
+      "gain": 1041,
+      "daysCovered": 5.8,
+      "startStars": 0,
+      "todayRank": 50,
+      "introduction": "jaxe 是一個 Xbox Series 相容層，以 Rust 開發，為該平台提供相容支援，並專門就 frame pacing（即畫面更新節奏）作出調校，重點在於維持穩定一致的幀率節奏。項目以 GPL-3.0 授權釋出，目前說明僅交代定位與授權，未見更詳細的技術內容。"
     },
     {
       "rank": 23,
@@ -671,20 +673,41 @@
         "model-provider",
         "openai-compatible"
       ],
-      "stars": 92941,
-      "forks": 2646,
+      "stars": 93237,
+      "forks": 2660,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 5415,
-      "daysCovered": 6.7,
+      "gain": 5711,
+      "daysCovered": 7,
       "startStars": 87526,
-      "todayRank": 31,
+      "todayRank": 19,
       "introduction": "dsh-our-free-model 是 DeepSeek Harness 的模型 provider 插件：安裝後，模型選擇器會多出免費車道，毋須帳號或 API Key，模型清單會隨上游刷新；此外亦可接入自備 Key 的模型，並串成降級鏈。它以純掛載方式運行，不改內核；免費額度由上游提供，可能限流或下線。"
     },
     {
       "rank": 24,
+      "id": 1477246405,
+      "fullName": "EchoStretch/kstuff-ng",
+      "owner": "EchoStretch",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/98502641?v=4",
+      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "description": "",
+      "language": "C",
+      "license": "GPL-3.0",
+      "topics": [],
+      "stars": 995,
+      "forks": 40,
+      "categories": [
+        "other"
+      ],
+      "gain": 995,
+      "daysCovered": 3.3,
+      "startStars": 0,
+      "todayRank": null
+    },
+    {
+      "rank": 25,
       "id": 1449548089,
       "fullName": "ersinkoc/phonebox",
       "owner": "ersinkoc",
@@ -712,20 +735,20 @@
         "widgets",
         "windows"
       ],
-      "stars": 10734,
-      "forks": 1099,
+      "stars": 10946,
+      "forks": 1101,
       "categories": [
         "desktop",
         "mobile"
       ],
-      "gain": 4081,
-      "daysCovered": 6.7,
+      "gain": 4293,
+      "daysCovered": 7,
       "startStars": 6653,
-      "todayRank": 3,
-      "introduction": "PhoneBox 以全螢幕 Android app 配合桌面代理程式，把舊手機變成電腦桌面面板，經 USB 或配對 Wi-Fi 連接 Windows、Linux 及 macOS。使用者可在瀏覽器編輯器以 141 個小工具、30 個範本編排多頁版面，顯示系統監控、AI 編程進度、音樂與觸控操作，無需 root、帳戶或雲端服務。手機須為 Android 5 以上，app 不經應用商店，Windows 代理程式暫未簽署。"
+      "todayRank": 5,
+      "introduction": "PhoneBox 讓舊 Android 手機化身電腦桌面面板，由手機應用配合桌面代理程式，經 USB 或 Wi-Fi 連接，顯示系統狀態、AI 編程工作階段和音樂資訊，並可作觸控操作。用戶可在瀏覽器以視覺化編輯器，用 148 個小工具及 30 個範本自訂多頁版面，無需 root、帳戶或雲端服務。手機須 Android 5 或以上，應用只經專案發布取得；Windows 代理程式尚未簽署，或會觸發系統警告。"
     },
     {
-      "rank": 25,
+      "rank": 26,
       "id": 1479234983,
       "fullName": "paipiange/uncensored-nsfw-ai-zh",
       "owner": "paipiange",
@@ -735,20 +758,20 @@
       "language": "HTML",
       "license": "MIT",
       "topics": [],
-      "stars": 812,
-      "forks": 178,
+      "stars": 986,
+      "forks": 211,
       "categories": [
         "learning",
         "web"
       ],
-      "gain": 812,
-      "daysCovered": 1.5,
+      "gain": 986,
+      "daysCovered": 1.8,
       "startStars": 0,
       "todayRank": 13,
       "introduction": "paipiange/uncensored-nsfw-ai-zh 是面向成年開發者的無審查 NSFW AI 工具導航，收錄 54 款圖像、影片及語言模型工具，並附 8 款開源模型的顯存門檻與參數教程。它以零依賴純靜態頁面運作，支援八種語言即時切換（含阿拉伯語 RTL）及雙語混合檢索，媒體檔全量離線鏡像，Fork 後可直接部署至 GitHub Pages 或 Cloudflare Pages，本地預覽則須經 HTTP 服務開啟。"
     },
     {
-      "rank": 26,
+      "rank": 27,
       "id": 1209966933,
       "fullName": "morluto/rea",
       "owner": "morluto",
@@ -779,20 +802,52 @@
         "touhou",
         "typescript"
       ],
-      "stars": 487298,
-      "forks": 117951,
+      "stars": 487722,
+      "forks": 118024,
       "categories": [
         "ai",
         "security"
       ],
-      "gain": 8416,
-      "daysCovered": 6.7,
+      "gain": 8840,
+      "daysCovered": 7,
       "startStars": 478882,
-      "todayRank": 32,
+      "todayRank": 35,
       "introduction": "REA 是一個供 AI agent 使用的 MCP 逆向工程工具，可分析原生二進制、JavaScript 與 Electron 應用、.NET 組件、網站及 Android 應用等目標，亦可透過 CLI 在終端操作。分析在本機進行，結論會附上證據與限制；深度原生分析須配合 Hopper、Ghidra、IDA 或 Kuna，靜態 JavaScript 分析則無需原生引擎。"
     },
     {
-      "rank": 27,
+      "rank": 28,
+      "id": 1473835621,
+      "fullName": "dazacode/vilauncher",
+      "owner": "dazacode",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/94872614?v=4",
+      "url": "https://github.com/dazacode/vilauncher",
+      "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "topics": [
+        "game-tools",
+        "gta",
+        "launcher",
+        "rockstar",
+        "rockstar-games",
+        "rockstargames",
+        "rust",
+        "tauri",
+        "windows"
+      ],
+      "stars": 933,
+      "forks": 96,
+      "categories": [
+        "desktop",
+        "games"
+      ],
+      "gain": 933,
+      "daysCovered": 6.3,
+      "startStars": 0,
+      "todayRank": null
+    },
+    {
+      "rank": 29,
       "id": 1467035512,
       "fullName": "4lwayz/portwatch-vi",
       "owner": "4lwayz",
@@ -802,80 +857,15 @@
       "language": "JavaScript",
       "license": null,
       "topics": [],
-      "stars": 8176,
-      "forks": 246,
+      "stars": 8231,
+      "forks": 248,
       "categories": [
         "other"
       ],
-      "gain": 3595,
-      "daysCovered": 6.7,
+      "gain": 3650,
+      "daysCovered": 7,
       "startStars": 4581,
       "todayRank": null
-    },
-    {
-      "rank": 28,
-      "id": 1476982138,
-      "fullName": "wespreadjam/openaeo",
-      "owner": "wespreadjam",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/227276087?v=4",
-      "url": "https://github.com/wespreadjam/openaeo",
-      "description": "",
-      "language": "Python",
-      "license": "MIT",
-      "topics": [],
-      "stars": 758,
-      "forks": 82,
-      "categories": [
-        "other"
-      ],
-      "gain": 758,
-      "daysCovered": 3.2,
-      "startStars": 0,
-      "todayRank": null
-    },
-    {
-      "rank": 29,
-      "id": 1459971684,
-      "fullName": "erkamyaman/rust-anything",
-      "owner": "erkamyaman",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/88717125?v=4",
-      "url": "https://github.com/erkamyaman/rust-anything",
-      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-      "language": "Rust",
-      "license": "Apache-2.0",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "cli",
-        "code-migration",
-        "codex",
-        "ffi",
-        "golang",
-        "java",
-        "javascript",
-        "mcp",
-        "migration",
-        "napi",
-        "performance",
-        "porting",
-        "pyo3",
-        "python",
-        "rewrite",
-        "ruby",
-        "rust",
-        "typescript"
-      ],
-      "stars": 13112,
-      "forks": 1090,
-      "categories": [
-        "ai",
-        "devtools"
-      ],
-      "gain": 3358,
-      "daysCovered": 6.7,
-      "startStars": 9754,
-      "todayRank": 7,
-      "introduction": "rust-anything 是逐步把現有專案改寫成 Rust 的命令列工具。它執行原程式，記錄每次呼叫的返回值、錯誤與輸出，再以 replay、diff、gate 比對移植版本，以行為一致為完成標準，亦核對 HTTP、SMTP 等副作用，支援 TypeScript、Python、Go、Ruby、Java、C、C#、PHP 等。Kotlin、PowerShell、Swift 僅在專案樣本上驗證，錄製時須使用副本並指向測試資料庫。"
     },
     {
       "rank": 30,
@@ -908,71 +898,20 @@
         "web-search",
         "webscraping"
       ],
-      "stars": 215387,
-      "forks": 11483,
+      "stars": 215705,
+      "forks": 11502,
       "categories": [
         "data",
         "ai"
       ],
-      "gain": 5026,
-      "daysCovered": 6.7,
+      "gain": 5344,
+      "daysCovered": 7,
       "startStars": 210361,
-      "todayRank": 48,
+      "todayRank": 43,
       "introduction": "Firecrawl 是為 AI agent 接通網絡及原始資料的知識基礎設施，讓 agent 搜尋、讀取和操作網頁，或經 Alexandria 向資料供應商取得公司文件、法院紀錄、論文等原始資料。它提供本機單一執行檔、雲端服務及自架完整伺服器三種用法，並附有多種語言的 SDK；本機版須先安裝 Rust 與 C 編譯器，Alexandria 則只在雲端提供。"
     },
     {
       "rank": 31,
-      "id": 1469441675,
-      "fullName": "ProjectLeonida/mandy",
-      "owner": "ProjectLeonida",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/360438810?v=4",
-      "url": "https://github.com/ProjectLeonida/mandy",
-      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
-      "language": "Python",
-      "license": "GPL-3.0",
-      "topics": [],
-      "stars": 5179,
-      "forks": 1125,
-      "categories": [
-        "games",
-        "desktop"
-      ],
-      "gain": 2789,
-      "daysCovered": 6.7,
-      "startStars": 2390,
-      "todayRank": 1,
-      "introduction": "Leonida 讓 Xbox Series 版 Grand Theft Auto VI 在 Windows PC 上原生運行：遊戲本身的 x86-64 程式碼直接載入執行，主機系統軟件由項目重新實作，圖形程式則翻譯成 PC 顯示卡可用。現時可在開放世界遊玩，但幀率約為主機的一半，尚未達到穩定 30 幀的目標。使用時須自備遊戲副本，本項目不含遊戲、金鑰或執行檔。"
-    },
-    {
-      "rank": 32,
-      "id": 1477542128,
-      "fullName": "antfu/img-auto-parallax",
-      "owner": "antfu",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/11247099?v=4",
-      "url": "https://github.com/antfu/img-auto-parallax",
-      "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
-      "language": "TypeScript",
-      "license": "MIT",
-      "topics": [
-        "depth-estimation",
-        "photo-gallery",
-        "vgpu",
-        "webcomponents",
-        "webgl",
-        "webgpu"
-      ],
-      "stars": 751,
-      "forks": 26,
-      "categories": [
-        "creative"
-      ],
-      "gain": 751,
-      "daysCovered": 2.7,
-      "startStars": 0,
-      "todayRank": null
-    },
-    {
-      "rank": 33,
       "id": 1140843380,
       "fullName": "mvanhorn/last30days-skill",
       "owner": "mvanhorn",
@@ -1003,20 +942,141 @@
         "twitter",
         "youtube"
       ],
-      "stars": 79562,
-      "forks": 7268,
+      "stars": 79810,
+      "forks": 7323,
       "categories": [
         "ai",
         "data"
       ],
-      "gain": 4222,
-      "daysCovered": 6.7,
+      "gain": 4470,
+      "daysCovered": 7,
       "startStars": 75340,
-      "todayRank": 38,
+      "todayRank": 37,
       "introduction": "last30days 是一個 AI agent 技能，可並行搜尋 Reddit、X、YouTube、TikTok、Hacker News、Polymarket、GitHub 等多個平台近三十日的內容，按真實用戶的讚好、觀看次數與市場賠率評分，再由 AI 綜合整理成一份簡報。Reddit、Hacker News、Polymarket 等部分來源毋須設定即可使用，其餘平台須自備 API 金鑰或瀏覽器登入狀態，部分更要明確開啟。"
     },
     {
+      "rank": 32,
+      "id": 1459971684,
+      "fullName": "erkamyaman/rust-anything",
+      "owner": "erkamyaman",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/88717125?v=4",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "cli",
+        "code-migration",
+        "codex",
+        "ffi",
+        "golang",
+        "java",
+        "javascript",
+        "mcp",
+        "migration",
+        "napi",
+        "performance",
+        "porting",
+        "pyo3",
+        "python",
+        "rewrite",
+        "ruby",
+        "rust",
+        "typescript"
+      ],
+      "stars": 13249,
+      "forks": 1101,
+      "categories": [
+        "ai",
+        "devtools"
+      ],
+      "gain": 3495,
+      "daysCovered": 7,
+      "startStars": 9754,
+      "todayRank": 9,
+      "introduction": "rust-anything 是逐步把現有專案改寫成 Rust 的命令列工具。它執行原程式，記錄每次呼叫的返回值、錯誤與輸出，再以 replay、diff、gate 比對移植版本，以行為一致為完成標準，亦核對 HTTP、SMTP 等副作用，支援 TypeScript、Python、Go、Ruby、Java、C、C#、PHP 等。Kotlin、PowerShell、Swift 僅在專案樣本上驗證，錄製時須使用副本並指向測試資料庫。"
+    },
+    {
+      "rank": 33,
+      "id": 1469441675,
+      "fullName": "ProjectLeonida/mandy",
+      "owner": "ProjectLeonida",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/360438810?v=4",
+      "url": "https://github.com/ProjectLeonida/mandy",
+      "description": "A port interface for running Xbox games on PC",
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [],
+      "stars": 5251,
+      "forks": 1151,
+      "categories": [
+        "games",
+        "desktop"
+      ],
+      "gain": 2861,
+      "daysCovered": 7,
+      "startStars": 2390,
+      "todayRank": 1,
+      "introduction": "ProjectLeonida/mandy讓PC運行Grand Theft Auto VI的Xbox Series版，須自備遊戲副本，原生執行遊戲程式碼並轉譯圖形至PC。現時可玩，惟幀率約主機一半，穩定30幀未達。"
+    },
+    {
       "rank": 34,
+      "id": 1477542128,
+      "fullName": "antfu/img-auto-parallax",
+      "owner": "antfu",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/11247099?v=4",
+      "url": "https://github.com/antfu/img-auto-parallax",
+      "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "depth-estimation",
+        "photo-gallery",
+        "vgpu",
+        "webcomponents",
+        "webgl",
+        "webgpu"
+      ],
+      "stars": 792,
+      "forks": 29,
+      "categories": [
+        "web",
+        "creative"
+      ],
+      "gain": 792,
+      "daysCovered": 3,
+      "startStars": 0,
+      "todayRank": 46,
+      "introduction": "img-auto-parallax 是一個可直接替代 img 的 WebComponent，在裝置上為照片加入景深與視差效果，並由 Vercel 的 vgpu 驅動。它會即時估算深度，但此功能需要 WebGPU；沒有 WebGPU 時，可透過 src-depth 提供預先編譯的深度圖，以 WebGL 顯示基本圖層。頁面必須以 HTTPS 提供，iOS Safari 亦需用戶手勢授權使用陀螺儀。"
+    },
+    {
+      "rank": 35,
+      "id": 834369920,
+      "fullName": "jingyaogong/minimind",
+      "owner": "jingyaogong",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/62287848?v=4",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [
+        "artificial-intelligence",
+        "large-language-model"
+      ],
+      "stars": 75038,
+      "forks": 9941,
+      "categories": [
+        "ai"
+      ],
+      "gain": 3771,
+      "daysCovered": 7,
+      "startStars": 71267,
+      "todayRank": null
+    },
+    {
+      "rank": 36,
       "id": 1473781940,
       "fullName": "sherwinvishesh/clara",
       "owner": "sherwinvishesh",
@@ -1041,88 +1101,19 @@
         "project-management",
         "typescript"
       ],
-      "stars": 748,
-      "forks": 150,
+      "stars": 782,
+      "forks": 151,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 748,
-      "daysCovered": 6,
+      "gain": 782,
+      "daysCovered": 6.3,
       "startStars": 0,
-      "todayRank": null
-    },
-    {
-      "rank": 35,
-      "id": 1480450111,
-      "fullName": "mxhm11cr/WSM",
-      "owner": "mxhm11cr",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/100222176?v=4",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "language": "C++",
-      "license": null,
-      "topics": [],
-      "stars": 746,
-      "forks": 55,
-      "categories": [
-        "desktop"
-      ],
-      "gain": 746,
-      "daysCovered": 1,
-      "startStars": 0,
-      "todayRank": 9,
-      "introduction": "WSM 讓 macOS 應用程式在 Windows 桌面運行，構思類似 WSL。它在背景管理虛擬化的 macOS 執行環境，把應用程式以獨立視窗配合工作列圖示呈現，並提供捷徑、剪貼板共用和 Windows 磁碟存取，閒置時可暫停。安裝時須連網由 Apple 下載 macOS，應用程式相容性因程式而異，部分整合仍在改進。"
-    },
-    {
-      "rank": 36,
-      "id": 834369920,
-      "fullName": "jingyaogong/minimind",
-      "owner": "jingyaogong",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/62287848?v=4",
-      "url": "https://github.com/jingyaogong/minimind",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "language": "Python",
-      "license": "Apache-2.0",
-      "topics": [
-        "artificial-intelligence",
-        "large-language-model"
-      ],
-      "stars": 74792,
-      "forks": 9910,
-      "categories": [
-        "ai"
-      ],
-      "gain": 3525,
-      "daysCovered": 6.7,
-      "startStars": 71267,
       "todayRank": null
     },
     {
       "rank": 37,
-      "id": 1453604719,
-      "fullName": "Eynnzerr/TelemetryCleaner",
-      "owner": "Eynnzerr",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/73703990?v=4",
-      "url": "https://github.com/Eynnzerr/TelemetryCleaner",
-      "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
-      "language": "Kotlin",
-      "license": "MIT",
-      "topics": [],
-      "stars": 5105,
-      "forks": 314,
-      "categories": [
-        "mobile",
-        "security"
-      ],
-      "gain": 1957,
-      "daysCovered": 6.7,
-      "startStars": 3148,
-      "todayRank": 26,
-      "introduction": "TelemetryCleaner 是 Android 10 以上適用的應用，用來偵測國行 Android 固件預置的運營商組件（如 SystemHelper、RegService），檢視各用戶空間的安裝狀態與權限，並執行卸載或還原。程式預設經 Shizuku 以免 Root 方式操作，亦可改用 Root；部分受系統保護的組件須開啟 Dhizuku 增強（僅主空間）或使用 Root 才能處理。"
-    },
-    {
-      "rank": 38,
       "id": 1097346685,
       "fullName": "pbakaus/impeccable",
       "owner": "pbakaus",
@@ -1138,20 +1129,20 @@
         "design",
         "slop"
       ],
-      "stars": 120964,
-      "forks": 7286,
+      "stars": 121138,
+      "forks": 7306,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 3856,
-      "daysCovered": 6.7,
+      "gain": 4030,
+      "daysCovered": 7,
       "startStars": 117108,
-      "todayRank": 41,
+      "todayRank": 44,
       "introduction": "Impeccable 是為 coding agent 而設的設計詞彙與檢查工具，提供 polish、bolder、critique、audit 等 24 個指令，讓代理按明確方向修改介面，並以 62 條確定性規則偵測 AI 生成的典型設計問題。它可經 agent hook、CLI 或 Chrome 擴充功能運行，主要針對既有頁面或元件迭代。live mode 只編輯本地 checkout，不應注入已部署網站或削弱 production CSP。"
     },
     {
-      "rank": 39,
+      "rank": 38,
       "id": 1444573070,
       "fullName": "janestreet/agent_skills",
       "owner": "janestreet",
@@ -1161,16 +1152,37 @@
       "language": null,
       "license": "MIT",
       "topics": [],
-      "stars": 14153,
-      "forks": 962,
+      "stars": 14638,
+      "forks": 988,
       "categories": [
         "ai"
       ],
-      "gain": 2283,
-      "daysCovered": 6.7,
+      "gain": 2768,
+      "daysCovered": 7,
       "startStars": 11870,
-      "todayRank": 16,
+      "todayRank": 6,
       "introduction": "agent_skills 是 AI agent 技能集，每項以 SKILL.md 提供指示。socratic-tutor 把 LLM 變成導師，以蘇格拉底式提問、分級地圖及間隔複習授課，也可貼入聊天機械人。"
+    },
+    {
+      "rank": 39,
+      "id": 1476982138,
+      "fullName": "wespreadjam/openaeo",
+      "owner": "wespreadjam",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/227276087?v=4",
+      "url": "https://github.com/wespreadjam/openaeo",
+      "description": "",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "stars": 769,
+      "forks": 83,
+      "categories": [
+        "other"
+      ],
+      "gain": 769,
+      "daysCovered": 3.5,
+      "startStars": 0,
+      "todayRank": null
     },
     {
       "rank": 40,
@@ -1192,45 +1204,38 @@
         "subagent-driven-development",
         "superpowers"
       ],
-      "stars": 331417,
-      "forks": 29659,
+      "stars": 331713,
+      "forks": 29679,
       "categories": [
         "ai"
       ],
-      "gain": 4525,
-      "daysCovered": 6.7,
+      "gain": 4821,
+      "daysCovered": 7,
       "startStars": 326892,
       "todayRank": null
     },
     {
       "rank": 41,
-      "id": 1472887718,
-      "fullName": "HSgod/ps5-fpsunlocker-gta6",
-      "owner": "HSgod",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/59364907?v=4",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
-      "description": "Unlock FPS, enable FrameGen and fix Weather on Vice City for jailbroken PS5, better than ever before [.elf]",
-      "language": "C",
-      "license": "GPL-3.0",
-      "topics": [
-        "fix",
-        "fpsunlocker",
-        "gta6",
-        "gta6-weather",
-        "gtavi",
-        "ps5",
-        "ps5-payload",
-        "weather"
-      ],
-      "stars": 694,
-      "forks": 39,
+      "id": 1453604719,
+      "fullName": "Eynnzerr/TelemetryCleaner",
+      "owner": "Eynnzerr",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/73703990?v=4",
+      "url": "https://github.com/Eynnzerr/TelemetryCleaner",
+      "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+      "language": "Kotlin",
+      "license": "MIT",
+      "topics": [],
+      "stars": 5176,
+      "forks": 321,
       "categories": [
-        "games"
+        "mobile",
+        "security"
       ],
-      "gain": 694,
-      "daysCovered": 6.6,
-      "startStars": 0,
-      "todayRank": null
+      "gain": 2028,
+      "daysCovered": 7,
+      "startStars": 3148,
+      "todayRank": 28,
+      "introduction": "TelemetryCleaner 可偵測國行 Android 固件預置的 SystemHelper、RegService 等運營商組件，查看各空間的安裝狀態與權限，並管理卸載與恢復。它預設透過 Shizuku 以 ADB 或無線調試代理 Binder 調用系統包管理服務，避開部分 ROM 對 pm 指令的攔截，已 Root 的裝置亦可改用 Root 權限。惟 vivo 的 com.vivo.devicereg 等受系統保護組件在純 Shizuku 下無法卸載，須配合 Dhizuku 增強或 Root。"
     },
     {
       "rank": 42,
@@ -1252,18 +1257,89 @@
         "mcp",
         "productivity"
       ],
-      "stars": 315308,
-      "forks": 46210,
+      "stars": 315497,
+      "forks": 46241,
       "categories": [
         "ai"
       ],
-      "gain": 4416,
-      "daysCovered": 6.7,
+      "gain": 4605,
+      "daysCovered": 7,
       "startStars": 310892,
       "todayRank": null
     },
     {
       "rank": 43,
+      "id": 1206390571,
+      "fullName": "debpalash/VoiceStudio",
+      "owner": "debpalash",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/4178343?v=4",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative - voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "language": "Python",
+      "license": "AGPL-3.0",
+      "topics": [
+        "ai",
+        "audiobook",
+        "cuda",
+        "dubbing",
+        "elevenlabs-alternative",
+        "huggingface",
+        "local-first",
+        "mlx",
+        "omnivoice-studio",
+        "speech-to-text",
+        "text-to-speech",
+        "transcription",
+        "translate",
+        "tts",
+        "voice-ai",
+        "voice-cloning",
+        "voice-generation",
+        "voicestudio",
+        "workflow"
+      ],
+      "stars": 121962,
+      "forks": 13635,
+      "categories": [
+        "ai"
+      ],
+      "gain": 3371,
+      "daysCovered": 7,
+      "startStars": 118591,
+      "todayRank": null
+    },
+    {
+      "rank": 44,
+      "id": 1472887718,
+      "fullName": "HSgod/ps5-fpsunlocker-gta6",
+      "owner": "HSgod",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/59364907?v=4",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
+      "description": "Unlock FPS, enable FrameGen and fix Weather on Vice City for jailbroken PS5, better than ever before [.elf]",
+      "language": "C",
+      "license": "GPL-3.0",
+      "topics": [
+        "fix",
+        "fpsunlocker",
+        "gta6",
+        "gta6-weather",
+        "gtavi",
+        "ps5",
+        "ps5-payload",
+        "weather"
+      ],
+      "stars": 697,
+      "forks": 39,
+      "categories": [
+        "games"
+      ],
+      "gain": 697,
+      "daysCovered": 7,
+      "startStars": 0,
+      "todayRank": null
+    },
+    {
+      "rank": 45,
       "id": 1463683138,
       "fullName": "INK-Q/agy-fast",
       "owner": "INK-Q",
@@ -1294,167 +1370,43 @@
         "plugin",
         "token-optimization"
       ],
-      "stars": 3294,
-      "forks": 156,
+      "stars": 3349,
+      "forks": 160,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 1708,
-      "daysCovered": 6.7,
+      "gain": 1763,
+      "daysCovered": 7,
       "startStars": 1586,
-      "todayRank": null
-    },
-    {
-      "rank": 44,
-      "id": 1478410117,
-      "fullName": "stonemillkeystone33/nsp-box-emulator-x64",
-      "owner": "stonemillkeystone33",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357019859?v=4",
-      "url": "https://github.com/stonemillkeystone33/nsp-box-emulator-x64",
-      "description": "NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator",
-      "language": "Python",
-      "license": "MIT",
-      "topics": [
-        "box",
-        "download",
-        "emulator",
-        "free",
-        "nsp",
-        "nsp-box",
-        "nsp-box-download",
-        "nsp-box-emulator",
-        "nsp-box-free",
-        "nsp-box-portable",
-        "nsp-box-pro",
-        "nsp-box-setup",
-        "portable",
-        "pro",
-        "setup",
-        "windows",
-        "x64"
-      ],
-      "stars": 652,
-      "forks": 11,
-      "categories": [
-        "games",
-        "desktop"
-      ],
-      "gain": 652,
-      "daysCovered": 2.1,
-      "startStars": 0,
-      "todayRank": null
-    },
-    {
-      "rank": 45,
-      "id": 1481116531,
-      "fullName": "wrong-nebula/forma",
-      "owner": "wrong-nebula",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/263823322?v=4",
-      "url": "https://github.com/wrong-nebula/forma",
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents - 3D B-rep modeling engine, CLI, and MCP server",
-      "language": "Rust",
-      "license": "MIT",
-      "topics": [
-        "3d",
-        "3mf",
-        "ai-agents",
-        "cad",
-        "gltf",
-        "mcp",
-        "rust",
-        "step"
-      ],
-      "stars": 646,
-      "forks": 49,
-      "categories": [
-        "creative",
-        "ai"
-      ],
-      "gain": 646,
-      "daysCovered": 1,
-      "startStars": 0,
-      "todayRank": 10,
-      "introduction": "Forma 是純 Rust 的無頭三維建模引擎，約1.7MB，經 CLI、WASM 及 MCP 伺服器供 AI agents 操作。它以聲明式 Forma-Pipe"
+      "todayRank": 49,
+      "introduction": "agy-fast 是 Google Antigravity 的零依賴本地 MCP 插件，把高頻搜尋、符號大綱、多檔案編輯與建置測試整合成批次呼叫，並在每次工作階段注入 workspace 快照，以減少延遲、token 配額與上傳流量。它不改動客戶端程式，亦不繞過內建安全審查。"
     },
     {
       "rank": 46,
-      "id": 1206390571,
-      "fullName": "debpalash/VoiceStudio",
-      "owner": "debpalash",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/4178343?v=4",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative - voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "id": 1458720005,
+      "fullName": "Hut-hzf/ung220z-tool",
+      "owner": "Hut-hzf",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/192405006?v=4",
+      "url": "https://github.com/Hut-hzf/ung220z-tool",
+      "description": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
       "language": "Python",
-      "license": "AGPL-3.0",
-      "topics": [
-        "ai",
-        "audiobook",
-        "cuda",
-        "dubbing",
-        "elevenlabs-alternative",
-        "huggingface",
-        "local-first",
-        "mlx",
-        "omnivoice-studio",
-        "speech-to-text",
-        "text-to-speech",
-        "transcription",
-        "translate",
-        "tts",
-        "voice-ai",
-        "voice-cloning",
-        "voice-generation",
-        "voicestudio",
-        "workflow"
-      ],
-      "stars": 121828,
-      "forks": 13611,
+      "license": "MIT",
+      "topics": [],
+      "stars": 6903,
+      "forks": 1504,
       "categories": [
-        "ai"
+        "security",
+        "desktop"
       ],
-      "gain": 3237,
-      "daysCovered": 6.7,
-      "startStars": 118591,
-      "todayRank": null
+      "gain": 1840,
+      "daysCovered": 7,
+      "startStars": 5063,
+      "todayRank": 17,
+      "introduction": "ung220z-tool 是光貓憑據自查工具，主腳本針對九聯 UNG220Z，經 Telnet 讀取配置庫並解密，取得當下仍有效的管理憑據，避開 TR-069 定期輪換的 Web 密碼。另附適配包 ontkit，涵蓋中興、烽火、華為、九聯，先識別固件家族再分派引擎；僅 UNG220Z 經真機驗證，其餘多未驗證，且只限用於自己的設備。"
     },
     {
       "rank": 47,
-      "id": 1477497151,
-      "fullName": "oatraven/pro-tools-audio-x64",
-      "owner": "oatraven",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357053326?v=4",
-      "url": "https://github.com/oatraven/pro-tools-audio-x64",
-      "description": "Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools",
-      "language": "Python",
-      "license": "MIT",
-      "topics": [
-        "pro",
-        "pro-tools",
-        "pro-tools-2026",
-        "pro-tools-audio",
-        "pro-tools-audio-suite",
-        "pro-tools-audio-x64",
-        "pro-tools-full",
-        "pro-tools-portable",
-        "pro-tools-setup",
-        "pro-tools-vst3",
-        "pro-tools-windows",
-        "pro-tools-windows-download"
-      ],
-      "stars": 644,
-      "forks": 17,
-      "categories": [
-        "desktop",
-        "creative"
-      ],
-      "gain": 644,
-      "daysCovered": 2.7,
-      "startStars": 0,
-      "todayRank": null
-    },
-    {
-      "rank": 48,
       "id": 1106996539,
       "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
       "owner": "nextlevelbuilder",
@@ -1484,40 +1436,78 @@
         "uikit",
         "windsurf-ai"
       ],
-      "stars": 157607,
-      "forks": 16610,
+      "stars": 157827,
+      "forks": 16629,
       "categories": [
         "ai",
-        "creative"
+        "web"
       ],
-      "gain": 3251,
-      "daysCovered": 6.7,
+      "gain": 3471,
+      "daysCovered": 7,
       "startStars": 154356,
-      "todayRank": 43,
-      "introduction": "UI UX Pro Max 是一項為 AI 編程助手提供設計智能的技能，讓助手在處理介面工作時自動套用專業的 UI/UX 規範。v2.0 的 Design System Generator 會按項目需求推理，在數秒內生成完整的設計系統，並以內建的 BM25 搜尋引擎，從 194 條行業規則、80 種 UI 風格、194 組配色及 22 個技術棧中給出建議。執行搜尋腳本須先安裝 Python 3.x。"
+      "todayRank": null
+    },
+    {
+      "rank": 48,
+      "id": 1428347546,
+      "fullName": "l0ng-ai/openidea",
+      "owner": "l0ng-ai",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/24760907?v=4",
+      "url": "https://github.com/l0ng-ai/openidea",
+      "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA - style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "topics": [
+        "code-editor",
+        "cross-platform",
+        "dap",
+        "database-client",
+        "debugger",
+        "desktop-app",
+        "developer-tools",
+        "git",
+        "http-client",
+        "ide",
+        "intellij",
+        "lsp",
+        "rust",
+        "tauri",
+        "terminal"
+      ],
+      "stars": 12127,
+      "forks": 1150,
+      "categories": [
+        "desktop",
+        "devtools"
+      ],
+      "gain": 1861,
+      "daysCovered": 7,
+      "startStars": 10266,
+      "todayRank": 2,
+      "introduction": "OpenIDEA 是以 Rust 核心重寫的桌面 IDE，沿用 IntelliJ IDEA 的鍵盤配置、工具視窗與全域搜尋方式，整合編輯器、程式碼分析、除錯器、Git、終端機、資料庫及 HTTP 客戶端，支援 60 多種語言，可於 macOS、Windows 及 Linux 運行。插件以沙箱化 WebAssembly 元件執行，插件 API 仍在預覽階段。"
     },
     {
       "rank": 49,
-      "id": 1458720005,
-      "fullName": "Hut-hzf/ung220z-tool",
-      "owner": "Hut-hzf",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/192405006?v=4",
-      "url": "https://github.com/Hut-hzf/ung220z-tool",
-      "description": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
-      "language": "Python",
-      "license": "MIT",
+      "id": 1477388943,
+      "fullName": "finiteloop/truss",
+      "owner": "finiteloop",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/58667?v=4",
+      "url": "https://github.com/finiteloop/truss",
+      "description": "Truss is a programming language designed for agent-written software",
+      "language": "Rust",
+      "license": "Apache-2.0",
       "topics": [],
-      "stars": 6657,
-      "forks": 1453,
+      "stars": 657,
+      "forks": 44,
       "categories": [
-        "security",
-        "desktop"
+        "devtools",
+        "ai"
       ],
-      "gain": 1594,
-      "daysCovered": 6.7,
-      "startStars": 5063,
-      "todayRank": 33,
-      "introduction": "ung220z-tool 是光貓憑據自查工具，主腳本針對九聯 UNG220Z，經 Telnet 讀取配置庫並解密，取得當下仍有效的管理憑據，避開 TR-069 定期輪換的 Web 密碼。另附適配包 ontkit，涵蓋中興、烽火、華為、九聯，先識別固件家族再分派引擎；僅 UNG220Z 經真機驗證，其餘多未驗證，且只限用於自己的設備。"
+      "gain": 657,
+      "daysCovered": 3.1,
+      "startStars": 0,
+      "todayRank": 38,
+      "introduction": "Truss 是針對 AI agent 撰寫軟件而設計的程式語言。它以 contract 定義資料結構與函數的形式驗證行為，由 provider 實作並附上 proof，編譯器依賴 contract 的保證來驗證程式正確性，藉此把形式驗證擴展至大型程式碼庫。目前僅屬原型。"
     },
     {
       "rank": 50,
@@ -1534,13 +1524,13 @@
         "reconstruction",
         "slam"
       ],
-      "stars": 637,
-      "forks": 25,
+      "stars": 651,
+      "forks": 26,
       "categories": [
         "creative"
       ],
-      "gain": 637,
-      "daysCovered": 6.6,
+      "gain": 651,
+      "daysCovered": 6.9,
       "startStars": 0,
       "todayRank": null
     }
