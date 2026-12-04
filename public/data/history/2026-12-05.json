@@ -1,0 +1,6196 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-04T16:01:00.527Z",
+  "dataDate": "2026-12-05",
+  "status": "live",
+  "source": "github-live",
+  "methodologyVersion": "1.2.0",
+  "stats": {
+    "candidateCount": 855,
+    "rankedCount": 50,
+    "historyDays": 9
+  },
+  "trend": {
+    "text": "今日榜前列可見三組共同主題。其一，把既有程式碼遷向 Rust 的工具同時冒起，fast-anything 與 rust-anything 都以錄製真實呼叫再重播比對，驗證移植前後行為一致。其二，Google Antigravity 外掛生態，agy-fast 與 agy-powertools 分別從批次呼叫與介面增強切入，obsidian-prism 則提供主題與用量顯示，三者同日上榜。其三，多個項目把 AI 編碼代理包裝成具體工作流程，例如 OpenGame 以指令產出遊戲，100x-engineer-skill 與 mobile-agent-testers 則加入形式驗證與平行模擬器測試。",
+    "writtenAt": "2026-12-04T16:01:00.527Z",
+    "source": "deepseek"
+  },
+  "deepseekUsage": {
+    "calls": 8,
+    "promptTokens": 19722,
+    "completionTokens": 10692
+  },
+  "githubTrending": {
+    "checkedAt": "2026-12-04T16:01:00.527Z",
+    "trackedSince": "2026-11-27",
+    "size": 10,
+    "unlisted": 49
+  },
+  "repositories": [
+    {
+      "id": 1466635339,
+      "nodeId": "R_kgDOV2sUSw",
+      "name": "fast-anything",
+      "fullName": "EL4CTEO/fast-anything",
+      "owner": "EL4CTEO",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/215285446?v=4",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+      "language": "Rust",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "developer-tools",
+        "ffi",
+        "mcp",
+        "mcp-server",
+        "napi-rs",
+        "nodejs",
+        "optimization",
+        "performance",
+        "profiler",
+        "pyo3",
+        "python",
+        "rewrite-it-in-rust",
+        "ruby",
+        "rust",
+        "typescript"
+      ],
+      "stars": 6342,
+      "forks": 494,
+      "openIssues": 2,
+      "createdAt": "2026-11-21T14:40:27Z",
+      "updatedAt": "2026-12-04T15:59:58Z",
+      "pushedAt": "2026-12-04T13:18:47Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "fork": false,
+      "rank": 1,
+      "previousRank": 1,
+      "rankChange": 0,
+      "score": 96.3,
+      "categories": [
+        "ai",
+        "devtools"
+      ],
+      "signals": {
+        "stars24h": 543,
+        "forks24h": 44,
+        "starVelocity": 445.7995602811484,
+        "relativeGrowth": 5.586916889002514,
+        "acceleration7d": 2.5546035035037233,
+        "forkRatio7d": 0.09184726522187822,
+        "ageDays": 13.055943599537038,
+        "hoursSincePush": 2.7037575,
+        "starsPerDay": 485.7557748813258
+      },
+      "scoreBreakdown": {
+        "starMomentum": 33.97540983606557,
+        "relativeGrowth": 19.55503512880562,
+        "acceleration": 9.414519906323186,
+        "forkMomentum": 9.531615925058547,
+        "developmentActivity": 14.879780884325747,
+        "freshness": 8.969102030686958
+      },
+      "research": {
+        "summary": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+        "whyNow": "過去 24 小時增加 543 個 stars，同時增加 44 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "6,342 stars，494 forks",
+          "主要語言：Rust",
+          "授權：Apache-2.0",
+          "分類：AI、開發工具",
+          "近期加星帳戶抽樣：100 個中 1 個可疑",
+          "Hacker News：215 分、175 則評論（12 日前）",
+          "本榜紀錄：2026-11-23 首次上榜，累計 13 日（連續 13 日），最高第 1 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-04T00:01:23.559Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 1,
+          "freshHollow": 0,
+          "sharedHollow": 1,
+          "maxPerMinute": 3,
+          "flagged": false
+        },
+        "hackerNews": {
+          "points": 215,
+          "comments": 175,
+          "postedAt": "2026-11-22T04:10:09Z",
+          "url": "https://news.ycombinator.com/item?id=50596155"
+        },
+        "introduction": {
+          "text": "fast-anything 是開發工具，先剖析應用程式，按耗時與可移植性排列函數，只將少數熱點函數交由編碼代理移植成 Rust，其餘保持原狀。移植後以錄製的真實呼叫重播，驗證結果一致，並保留部分呼叫以免移植專門迎合測試；全部通過才可逐個函數啟用，亦可停用還原。支援 Python、JavaScript/TypeScript、Ruby、Java、Go、PHP、C/C++、C#、R 及 PowerShell，Android 僅作方法排行。",
+          "writtenAt": "2026-12-04T00:01:23.559Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-23",
+          "days": 13,
+          "streak": 13,
+          "bestRank": 1,
+          "recent": [
+            null,
+            6,
+            11,
+            26,
+            28,
+            35,
+            45,
+            17,
+            16,
+            23,
+            20,
+            16,
+            1,
+            1
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1449548089,
+      "nodeId": "R_kgDOVmZZOQ",
+      "name": "phonebox",
+      "fullName": "ersinkoc/phonebox",
+      "owner": "ersinkoc",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/408479?v=4",
+      "url": "https://github.com/ersinkoc/phonebox",
+      "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+      "language": "JavaScript",
+      "topics": [
+        "android",
+        "claude-code",
+        "codex",
+        "dashboard",
+        "desk-panel",
+        "dotnet",
+        "home-assistant",
+        "linux",
+        "macos",
+        "old-phone",
+        "smart-stack",
+        "stream-deck",
+        "system-monitor",
+        "tailscale",
+        "webhooks",
+        "widgets",
+        "windows"
+      ],
+      "stars": 11823,
+      "forks": 1180,
+      "openIssues": 15,
+      "createdAt": "2026-11-07T16:45:16Z",
+      "updatedAt": "2026-12-04T16:00:04Z",
+      "pushedAt": "2026-12-04T15:52:09Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "rank": 2,
+      "previousRank": 2,
+      "rankChange": 0,
+      "score": 93.9,
+      "categories": [
+        "desktop",
+        "mobile"
+      ],
+      "signals": {
+        "stars24h": 658,
+        "forks24h": 59,
+        "starVelocity": 661.2745090422989,
+        "relativeGrowth": 6.07518152370862,
+        "acceleration7d": 1.1003724301071542,
+        "forkRatio7d": 0.07620601258447914,
+        "ageDays": 26.969265358796296,
+        "hoursSincePush": 0.1476463888888889,
+        "starsPerDay": 438.3879146394253
+      },
+      "scoreBreakdown": {
+        "starMomentum": 34.42622950819672,
+        "relativeGrowth": 19.625292740046838,
+        "acceleration": 7.224824355971897,
+        "forkMomentum": 9.672131147540984,
+        "developmentActivity": 14.993410091340488,
+        "freshness": 7.987207625313308
+      },
+      "research": {
+        "summary": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+        "whyNow": "過去 24 小時增加 658 個 stars，同時增加 59 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想改善 macOS、Windows 或 Linux 使用體驗的用戶",
+        "evidence": [
+          "11,823 stars，1,180 forks",
+          "主要語言：JavaScript",
+          "授權：MIT",
+          "分類：桌面與系統、手機應用",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "Hacker News：2 分、0 則評論（13 日前）",
+          "本榜紀錄：2026-11-17 首次上榜，累計 19 日（連續 19 日），最高第 1 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-02T00:01:24.727Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 4,
+          "flagged": false
+        },
+        "hackerNews": {
+          "points": 2,
+          "comments": 0,
+          "postedAt": "2026-11-21T10:29:11Z",
+          "url": "https://news.ycombinator.com/item?id=50587831"
+        },
+        "introduction": {
+          "text": "PhoneBox 讓舊 Android 手機化身電腦桌面面板，由手機應用配合桌面代理程式，經 USB 或 Wi-Fi 連接，顯示系統狀態、AI 編程工作階段和音樂資訊，並可作觸控操作。用戶可在瀏覽器以視覺化編輯器，用 148 個小工具及 30 個範本自訂多頁版面，無需 root、帳戶或雲端服務。手機須 Android 5 或以上，應用只經專案發布取得；Windows 代理程式尚未簽署，或會觸發系統警告。",
+          "writtenAt": "2026-12-03T08:01:00.315Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-17",
+          "days": 19,
+          "streak": 19,
+          "bestRank": 1,
+          "recent": [
+            5,
+            22,
+            3,
+            2,
+            1,
+            1,
+            2,
+            1,
+            1,
+            7,
+            4,
+            5,
+            2,
+            2
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1410961834,
+      "nodeId": "R_kgDOVBmRqg",
+      "name": "ARTEX",
+      "fullName": "BaaRai/ARTEX",
+      "owner": "BaaRai",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/130491490?v=4",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "stars": 32003,
+      "forks": 11397,
+      "openIssues": 115,
+      "createdAt": "2026-10-08T21:14:39Z",
+      "updatedAt": "2026-12-04T15:57:59Z",
+      "pushedAt": "2026-12-04T12:09:13Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "fork": false,
+      "rank": 3,
+      "previousRank": 4,
+      "rankChange": 1,
+      "score": 92.7,
+      "categories": [
+        "ai",
+        "security"
+      ],
+      "signals": {
+        "stars24h": 1288,
+        "forks24h": 380,
+        "starVelocity": 1336.8740533121581,
+        "relativeGrowth": 7.470085703506817,
+        "acceleration7d": 1.019100967412787,
+        "forkRatio7d": 0.3153122901276025,
+        "ageDays": 56.78219359953704,
+        "hoursSincePush": 3.8632019444444445,
+        "starsPerDay": 563.6097862950636
+      },
+      "scoreBreakdown": {
+        "starMomentum": 34.91803278688525,
+        "relativeGrowth": 19.789227166276348,
+        "acceleration": 6.920374707259953,
+        "forkMomentum": 10,
+        "developmentActivity": 14.82852330387152,
+        "freshness": 6.230148360070064
+      },
+      "research": {
+        "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "whyNow": "過去 24 小時增加 1,288 個 stars，同時增加 380 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "32,003 stars，11,397 forks",
+          "主要語言：Go",
+          "授權：AGPL-3.0",
+          "分類：AI、安全",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "本榜紀錄：2026-11-21 首次上榜，累計 15 日（連續 15 日），最高第 1 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "熱門度不等於適合生產環境，採用前仍要檢查文件、測試和安全紀錄。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-04T08:01:03.145Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 3,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "ARTEX 是一套自建、由 LLM 驅動的滲透測試平台：planner 把目標拆成 intent，worker 以真實工具執行，結果寫入互相連結的資產圖與探索圖，每項發現均以實際請求與回應作為證據。系統另設人手審批、範圍規則與 token／回合預算，以單一 Go 程式內嵌 Next.js 介面，可接駁多家 LLM 端點或本地 Ollama。",
+          "writtenAt": "2026-12-04T08:01:03.145Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-21",
+          "days": 15,
+          "streak": 15,
+          "bestRank": 1,
+          "recent": [
+            33,
+            27,
+            27,
+            37,
+            36,
+            4,
+            1,
+            3,
+            3,
+            4,
+            5,
+            7,
+            4,
+            3
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1428347546,
+      "nodeId": "R_kgDOVSLamg",
+      "name": "openidea",
+      "fullName": "l0ng-ai/openidea",
+      "owner": "l0ng-ai",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/24760907?v=4",
+      "url": "https://github.com/l0ng-ai/openidea",
+      "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA - style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+      "language": "TypeScript",
+      "topics": [
+        "code-editor",
+        "cross-platform",
+        "dap",
+        "database-client",
+        "debugger",
+        "desktop-app",
+        "developer-tools",
+        "git",
+        "http-client",
+        "ide",
+        "intellij",
+        "lsp",
+        "rust",
+        "tauri",
+        "terminal"
+      ],
+      "stars": 12663,
+      "forks": 1200,
+      "openIssues": 317,
+      "createdAt": "2026-10-21T12:23:14Z",
+      "updatedAt": "2026-12-04T15:52:10Z",
+      "pushedAt": "2026-12-04T16:00:30Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "fork": false,
+      "rank": 4,
+      "previousRank": 3,
+      "rankChange": -1,
+      "score": 92.7,
+      "categories": [
+        "desktop",
+        "devtools"
+      ],
+      "signals": {
+        "stars24h": 402,
+        "forks24h": 37,
+        "starVelocity": 448.19971507987657,
+        "relativeGrowth": 3.9790096382872457,
+        "acceleration7d": 1.3666557469612326,
+        "forkRatio7d": 0.08303249097472923,
+        "ageDays": 44.15123295138889,
+        "hoursSincePush": 0.008479722222222222,
+        "starsPerDay": 286.8096574775643
+      },
+      "scoreBreakdown": {
+        "starMomentum": 34.01639344262295,
+        "relativeGrowth": 19.20374707259953,
+        "acceleration": 8.13817330210773,
+        "forkMomentum": 9.408665105386417,
+        "developmentActivity": 14.999621445749082,
+        "freshness": 6.921677487440276
+      },
+      "research": {
+        "summary": "The IDE you know, rebuilt in Rust. IntelliJ IDEA - style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+        "whyNow": "過去 24 小時增加 402 個 stars，同時增加 37 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想改善 macOS、Windows 或 Linux 使用體驗的用戶",
+        "evidence": [
+          "12,663 stars，1,200 forks",
+          "主要語言：TypeScript",
+          "授權：Apache-2.0",
+          "分類：桌面與系統、開發工具",
+          "近期加星帳戶抽樣：61 個中 0 個可疑",
+          "本榜紀錄：2026-11-01 首次上榜，累計 28 日（連續 5 日），最高第 1 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "熱門度不等於適合生產環境，採用前仍要檢查文件、測試和安全紀錄。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "ready",
+          "judgedAt": "2026-12-03T16:01:11.352Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 61,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 3,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "OpenIDEA 以 Rust 核心重建成原生桌面應用，把 IntelliJ IDEA 的快捷鍵配置、工具視窗和全域搜尋體驗帶到 macOS、Windows 及 Linux。它整合編輯器、程式碼分析、除錯器、Git、終端機、資料庫與 HTTP 客戶端，支援 60 多種語言；插件以沙箱式 WebAssembly 組件運行，可加入動作、補全、主題和語言支援，但插件 API 目前仍屬預覽階段。",
+          "writtenAt": "2026-12-03T16:01:11.352Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-01",
+          "days": 28,
+          "streak": 5,
+          "bestRank": 1,
+          "recent": [
+            null,
+            25,
+            31,
+            39,
+            null,
+            40,
+            null,
+            null,
+            null,
+            9,
+            6,
+            2,
+            3,
+            4
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1463683138,
+      "nodeId": "R_kgDOVz4IQg",
+      "name": "agy-fast",
+      "fullName": "INK-Q/agy-fast",
+      "owner": "INK-Q",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/55076202?v=4",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "ai-coding",
+        "antigravity",
+        "antigravity-cli",
+        "antigravity-ide",
+        "antigravity-plugins",
+        "coding-agent",
+        "context-optimization",
+        "developer-productivity",
+        "developer-tools",
+        "gemini",
+        "google-antigravity",
+        "latency-optimization",
+        "mcp",
+        "mcp-plugin",
+        "mcp-server",
+        "model-context-protocol",
+        "performance",
+        "plugin",
+        "token-optimization"
+      ],
+      "stars": 3950,
+      "forks": 198,
+      "openIssues": 29,
+      "createdAt": "2026-11-19T04:58:46Z",
+      "updatedAt": "2026-12-04T15:59:49Z",
+      "pushedAt": "2026-12-01T10:05:33Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "rank": 5,
+      "previousRank": 5,
+      "rankChange": 0,
+      "score": 92,
+      "categories": [
+        "ai",
+        "devtools"
+      ],
+      "signals": {
+        "stars24h": 451,
+        "forks24h": 28,
+        "starVelocity": 368.9246345934886,
+        "relativeGrowth": 5.85152532949706,
+        "acceleration7d": 1.7632960726229525,
+        "forkRatio7d": 0.04512372634643377,
+        "ageDays": 15.459890358796295,
+        "hoursSincePush": 77.92431305555556,
+        "starsPerDay": 255.49987149504898
+      },
+      "scoreBreakdown": {
+        "starMomentum": 33.60655737704918,
+        "relativeGrowth": 19.601873536299767,
+        "acceleration": 8.864168618266978,
+        "forkMomentum": 9.285714285714286,
+        "developmentActivity": 11.89517199066371,
+        "freshness": 8.791212766474153
+      },
+      "research": {
+        "summary": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+        "whyNow": "過去 24 小時增加 451 個 stars，同時增加 28 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "3,950 stars，198 forks",
+          "主要語言：TypeScript",
+          "授權：MIT",
+          "分類：AI、開發工具",
+          "近期加星帳戶抽樣：90 個中 0 個可疑",
+          "本榜紀錄：2026-11-23 首次上榜，累計 13 日（連續 13 日），最高第 2 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-03T08:01:00.315Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 90,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 3,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "agy-fast 是 Google Antigravity 的零依賴本地 MCP 插件，把高頻搜尋、符號大綱、多檔案編輯與建置測試整合成批次呼叫，並在每次工作階段注入 workspace 快照，以減少延遲、token 配額與上傳流量。它不改動客戶端程式，亦不繞過內建安全審查。",
+          "writtenAt": "2026-12-03T08:01:00.315Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-23",
+          "days": 13,
+          "streak": 13,
+          "bestRank": 2,
+          "recent": [
+            null,
+            20,
+            36,
+            29,
+            35,
+            42,
+            27,
+            2,
+            12,
+            32,
+            22,
+            49,
+            5,
+            5
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1460598165,
+      "nodeId": "R_kgDOVw71lQ",
+      "name": "agy-powertools",
+      "fullName": "WhiteBr1ck/agy-powertools",
+      "owner": "WhiteBr1ck",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/187858878?v=4",
+      "url": "https://github.com/WhiteBr1ck/agy-powertools",
+      "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+      "language": "JavaScript",
+      "topics": [
+        "antigravity",
+        "antigravity-plugin",
+        "codex",
+        "telemetry",
+        "ui-enhancement"
+      ],
+      "stars": 4620,
+      "forks": 224,
+      "openIssues": 45,
+      "createdAt": "2026-11-16T21:35:31Z",
+      "updatedAt": "2026-12-04T16:00:41Z",
+      "pushedAt": "2026-12-04T13:15:14Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "rank": 6,
+      "previousRank": 11,
+      "rankChange": 5,
+      "score": 91.9,
+      "categories": [
+        "ai",
+        "web"
+      ],
+      "signals": {
+        "stars24h": 358,
+        "forks24h": 28,
+        "starVelocity": 357.1497312839614,
+        "relativeGrowth": 5.240315904252618,
+        "acceleration7d": 0.8746415543808206,
+        "forkRatio7d": 0.051791415395530324,
+        "ageDays": 17.767702858796298,
+        "hoursSincePush": 2.7629241666666666,
+        "starsPerDay": 260.0223583609046
+      },
+      "scoreBreakdown": {
+        "starMomentum": 33.5655737704918,
+        "relativeGrowth": 19.484777517564403,
+        "acceleration": 6.0889929742388755,
+        "forkMomentum": 9.285714285714286,
+        "developmentActivity": 14.877160915498454,
+        "freshness": 8.623757568429633
+      },
+      "research": {
+        "summary": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+        "whyNow": "過去 24 小時增加 358 個 stars，同時增加 28 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "4,620 stars，224 forks",
+          "主要語言：JavaScript",
+          "授權：MIT",
+          "分類：AI、Web",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "本榜紀錄：2026-11-28 首次上榜，累計 8 日（連續 8 日），最高第 6 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-01T16:01:03.393Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 3,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "Agy Powertools 是 Antigravity 2.0 的原生界面增強插件，透過本機調試接口掛載，以唯讀方式解析本地 SQLite 及 JSONL 會話記錄，不改動安裝檔案。它提供 13 種界面語言、上下文與用量統計、緊湊排版、會話分支與原位編輯，並可選配多賬號切換、免 TUN 代理、多設備同步及 SSH／WSL2 支援；部分功能默認關閉。",
+          "writtenAt": "2026-12-01T16:01:03.393Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-28",
+          "days": 8,
+          "streak": 8,
+          "bestRank": 6,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            41,
+            18,
+            17,
+            30,
+            30,
+            32,
+            11,
+            6
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1481116531,
+      "nodeId": "R_kgDOWEgLcw",
+      "name": "forma",
+      "fullName": "wrong-nebula/forma",
+      "owner": "wrong-nebula",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/263823322?v=4",
+      "url": "https://github.com/wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents - 3D B-rep modeling engine, CLI, and MCP server",
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "stars": 7069,
+      "forks": 574,
+      "openIssues": 65,
+      "createdAt": "2026-12-02T18:09:07Z",
+      "updatedAt": "2026-12-04T16:00:46Z",
+      "pushedAt": "2026-12-04T12:39:15Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "fork": false,
+      "rank": 7,
+      "previousRank": 6,
+      "rankChange": -1,
+      "score": 91.8,
+      "categories": [
+        "creative",
+        "ai"
+      ],
+      "signals": {
+        "stars24h": 3745,
+        "forks24h": 304,
+        "starVelocity": 3744.7431086324736,
+        "relativeGrowth": 44.460714547740125,
+        "acceleration7d": null,
+        "forkRatio7d": null,
+        "ageDays": 1.9110361921296297,
+        "hoursSincePush": 3.362646388888889,
+        "starsPerDay": 3699.0403578502687
+      },
+      "scoreBreakdown": {
+        "starMomentum": 35,
+        "relativeGrowth": 20,
+        "acceleration": 2.11943793911007,
+        "forkMomentum": 9.976580796252927,
+        "developmentActivity": 14.850630539873167,
+        "freshness": 9.842008355361365
+      },
+      "research": {
+        "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents - 3D B-rep modeling engine, CLI, and MCP server",
+        "whyNow": "過去 24 小時增加 3,745 個 stars，同時增加 304 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "處理圖片、影片、音樂或設計工作的創作者",
+        "evidence": [
+          "7,069 stars，574 forks",
+          "主要語言：Rust",
+          "授權：GPL-3.0",
+          "分類：設計與多媒體、AI",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "Hacker News：3 分、0 則評論（26 小時前）",
+          "本榜紀錄：2026-12-03 首次上榜，累計 3 日（連續 3 日），最高第 6 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-03T00:01:05.669Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 5,
+          "flagged": false
+        },
+        "hackerNews": {
+          "points": 3,
+          "comments": 0,
+          "postedAt": "2026-12-03T13:58:48Z",
+          "url": "https://news.ycombinator.com/item?id=50745757"
+        },
+        "introduction": {
+          "text": "Forma 是純 Rust 的無頭三維建模引擎，約1.7MB，經 CLI、WASM 及 MCP 伺服器供 AI agents 操作。它以聲明式 Forma-Pipe",
+          "writtenAt": "2026-12-03T00:01:05.669Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-12-03",
+          "days": 3,
+          "streak": 3,
+          "bestRank": 6,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            8,
+            6,
+            7
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1480450111,
+      "nodeId": "R_kgDOWD3gPw",
+      "name": "WSM",
+      "fullName": "mxhm11cr/WSM",
+      "owner": "mxhm11cr",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/100222176?v=4",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "language": "C++",
+      "topics": [],
+      "stars": 2962,
+      "forks": 182,
+      "openIssues": 39,
+      "createdAt": "2026-12-02T08:36:55Z",
+      "updatedAt": "2026-12-04T16:00:48Z",
+      "pushedAt": "2026-12-04T15:47:57Z",
+      "license": null,
+      "archived": false,
+      "fork": false,
+      "rank": 8,
+      "previousRank": 9,
+      "rankChange": 1,
+      "score": 91.5,
+      "categories": [
+        "desktop"
+      ],
+      "signals": {
+        "stars24h": 1255,
+        "forks24h": 67,
+        "starVelocity": 1255.4976895355019,
+        "relativeGrowth": 22.971973495184727,
+        "acceleration7d": null,
+        "forkRatio7d": null,
+        "ageDays": 2.3083973032407408,
+        "hoursSincePush": 0.21764638888888888,
+        "starsPerDay": 1283.141336130341
+      },
+      "scoreBreakdown": {
+        "starMomentum": 34.83606557377049,
+        "relativeGrowth": 19.953161592505854,
+        "acceleration": 2.11943793911007,
+        "forkMomentum": 9.783372365339579,
+        "developmentActivity": 14.990286789593355,
+        "freshness": 9.809471993148675
+      },
+      "research": {
+        "summary": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+        "whyNow": "過去 24 小時增加 1,255 個 stars，同時增加 67 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想改善 macOS、Windows 或 Linux 使用體驗的用戶",
+        "evidence": [
+          "2,962 stars，182 forks",
+          "主要語言：C++",
+          "授權：未標示",
+          "分類：桌面與系統",
+          "近期加星帳戶抽樣：100 個中 1 個可疑",
+          "Hacker News：3 分、0 則評論（2 日前）",
+          "本榜紀錄：2026-12-03 首次上榜，累計 3 日（連續 3 日），最高第 8 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "GitHub 未標示開源授權，正式採用前要先確認使用條款。",
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "ready",
+          "judgedAt": "2026-12-03T00:01:05.669Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 1,
+          "freshHollow": 0,
+          "sharedHollow": 1,
+          "maxPerMinute": 5,
+          "flagged": false
+        },
+        "hackerNews": {
+          "points": 3,
+          "comments": 0,
+          "postedAt": "2026-12-02T11:14:43Z",
+          "url": "https://news.ycombinator.com/item?id=50727711"
+        },
+        "introduction": {
+          "text": "WSM 讓 macOS 應用程式在 Windows 桌面運行，構思類似 WSL。它在背景管理虛擬化的 macOS 執行環境，把應用程式以獨立視窗配合工作列圖示呈現，並提供捷徑、剪貼板共用和 Windows 磁碟存取，閒置時可暫停。安裝時須連網由 Apple 下載 macOS，應用程式相容性因程式而異，部分整合仍在改進。",
+          "writtenAt": "2026-12-03T00:01:05.669Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-12-03",
+          "days": 3,
+          "streak": 3,
+          "bestRank": 8,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            12,
+            9,
+            8
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1459971684,
+      "nodeId": "R_kgDOVwVmZA",
+      "name": "rust-anything",
+      "fullName": "erkamyaman/rust-anything",
+      "owner": "erkamyaman",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/88717125?v=4",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+      "language": "Rust",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "cli",
+        "code-migration",
+        "codex",
+        "ffi",
+        "golang",
+        "java",
+        "javascript",
+        "mcp",
+        "migration",
+        "napi",
+        "performance",
+        "porting",
+        "pyo3",
+        "python",
+        "rewrite",
+        "ruby",
+        "rust",
+        "typescript"
+      ],
+      "stars": 13715,
+      "forks": 1154,
+      "openIssues": 84,
+      "createdAt": "2026-11-16T12:10:36Z",
+      "updatedAt": "2026-12-04T15:59:01Z",
+      "pushedAt": "2026-12-04T15:59:02Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "fork": false,
+      "rank": 9,
+      "previousRank": 10,
+      "rankChange": 1,
+      "score": 91.4,
+      "categories": [
+        "ai",
+        "devtools"
+      ],
+      "signals": {
+        "stars24h": 349,
+        "forks24h": 40,
+        "starVelocity": 395.69975436363876,
+        "relativeGrowth": 3.3757666184526727,
+        "acceleration7d": 0.7589860473164193,
+        "forkRatio7d": 0.09334625322997417,
+        "ageDays": 18.160006099537036,
+        "hoursSincePush": 0.032924166666666664,
+        "starsPerDay": 755.2310238678634
+      },
+      "scoreBreakdown": {
+        "starMomentum": 33.77049180327869,
+        "relativeGrowth": 19.039812646370024,
+        "acceleration": 5.550351288056206,
+        "forkMomentum": 9.49063231850117,
+        "developmentActivity": 14.99853024314183,
+        "freshness": 8.595610868326215
+      },
+      "research": {
+        "summary": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+        "whyNow": "過去 24 小時增加 349 個 stars，同時增加 40 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "13,715 stars，1,154 forks",
+          "主要語言：Rust",
+          "授權：Apache-2.0",
+          "分類：AI、開發工具",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "Hacker News：4 分、0 則評論（10 小時前）",
+          "本榜紀錄：2026-11-19 首次上榜，累計 17 日（連續 17 日），最高第 2 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-03T00:01:05.669Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 4,
+          "flagged": false
+        },
+        "hackerNews": {
+          "points": 4,
+          "comments": 0,
+          "postedAt": "2026-12-04T06:12:34Z",
+          "url": "https://news.ycombinator.com/item?id=50757061"
+        },
+        "introduction": {
+          "text": "rust-anything 是逐步把現有專案改寫成 Rust 的命令列工具。它執行原程式，記錄每次呼叫的返回值、錯誤與輸出，再以 replay、diff、gate 比對移植版本，以行為一致為完成標準，亦核對 HTTP、SMTP 等副作用，支援 TypeScript、Python、Go、Ruby、Java、C、C#、PHP 等。Kotlin、PowerShell、Swift 僅在專案樣本上驗證，錄製時須使用副本並指向測試資料庫。",
+          "writtenAt": "2026-12-03T00:01:05.669Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-19",
+          "days": 17,
+          "streak": 17,
+          "bestRank": 2,
+          "recent": [
+            12,
+            8,
+            15,
+            10,
+            10,
+            2,
+            3,
+            4,
+            4,
+            2,
+            3,
+            9,
+            10,
+            9
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1465281397,
+      "nodeId": "R_kgDOV1ZrdQ",
+      "name": "xnulinux",
+      "fullName": "AFK-surf/xnulinux",
+      "owner": "AFK-surf",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/221804798?v=4",
+      "url": "https://github.com/AFK-surf/xnulinux",
+      "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+      "language": "C",
+      "topics": [],
+      "stars": 5593,
+      "forks": 320,
+      "openIssues": 56,
+      "createdAt": "2026-11-20T10:18:31Z",
+      "updatedAt": "2026-12-04T15:53:19Z",
+      "pushedAt": "2026-12-03T19:51:38Z",
+      "license": null,
+      "archived": false,
+      "fork": false,
+      "rank": 10,
+      "previousRank": 8,
+      "rankChange": -2,
+      "score": 91.2,
+      "categories": [
+        "desktop"
+      ],
+      "signals": {
+        "stars24h": 227,
+        "forks24h": 16,
+        "starVelocity": 219.07482714727226,
+        "relativeGrowth": 2.92281690307749,
+        "acceleration7d": 1.3422078621238673,
+        "forkRatio7d": 0.07637795275590552,
+        "ageDays": 14.237841747685184,
+        "hoursSincePush": 20.1562575,
+        "starsPerDay": 392.82639174644015
+      },
+      "scoreBreakdown": {
+        "starMomentum": 32.37704918032787,
+        "relativeGrowth": 18.852459016393443,
+        "acceleration": 8.091334894613583,
+        "forkMomentum": 8.834894613583138,
+        "developmentActivity": 14.126625350790336,
+        "freshness": 8.881197591010812
+      },
+      "research": {
+        "summary": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+        "whyNow": "過去 24 小時增加 227 個 stars，同時增加 16 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想改善 macOS、Windows 或 Linux 使用體驗的用戶",
+        "evidence": [
+          "5,593 stars，320 forks",
+          "主要語言：C",
+          "授權：未標示",
+          "分類：桌面與系統",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "Hacker News：631 分、270 則評論（12 日前）",
+          "本榜紀錄：2026-11-25 首次上榜，累計 8 日（連續 3 日），最高第 4 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "GitHub 未標示開源授權，正式採用前要先確認使用條款。",
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-03T00:01:05.669Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 2,
+          "flagged": false
+        },
+        "hackerNews": {
+          "points": 631,
+          "comments": 270,
+          "postedAt": "2026-11-23T03:49:24Z",
+          "url": "https://news.ycombinator.com/item?id=50607261"
+        },
+        "introduction": {
+          "text": "xnulinux 將 Apple 開源的 XNU 內核編譯成可載入模組 xnu.ko，載入未經修改的 arm64 Linux 核心，使 macOS 用戶空間與 Linux 程式在同一批 CPU 上原生運行，無需 hypervisor；Linux 則透過 fki.ko 提供記憶體、計時器、檔案、網絡及 GPU。它要求 arm64 Linux、PAC 及 4K 頁面，並須自備 macOS 27 安裝磁碟，部分環節仍屬臨時方案。",
+          "writtenAt": "2026-12-03T00:01:05.669Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-25",
+          "days": 8,
+          "streak": 3,
+          "bestRank": 4,
+          "recent": [
+            null,
+            null,
+            null,
+            13,
+            21,
+            31,
+            null,
+            37,
+            null,
+            38,
+            null,
+            4,
+            8,
+            10
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1482299968,
+      "nodeId": "R_kgDOWFoaQA",
+      "name": "g1-multiline-research",
+      "fullName": "RX-003/g1-multiline-research",
+      "owner": "RX-003",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/81676535?v=4",
+      "url": "https://github.com/RX-003/g1-multiline-research",
+      "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+      "language": "Python",
+      "topics": [],
+      "stars": 692,
+      "forks": 355,
+      "openIssues": 2,
+      "createdAt": "2026-12-03T15:07:52Z",
+      "updatedAt": "2026-12-04T15:58:11Z",
+      "pushedAt": "2026-12-04T09:36:43Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "rank": 11,
+      "previousRank": 16,
+      "rankChange": 5,
+      "score": 91.2,
+      "categories": [
+        "learning"
+      ],
+      "signals": {
+        "stars24h": 667,
+        "forks24h": 342,
+        "starVelocity": 667.3711690783799,
+        "relativeGrowth": 24.923433023799753,
+        "acceleration7d": null,
+        "forkRatio7d": null,
+        "ageDays": 1.036904247685185,
+        "hoursSincePush": 6.4048686111111115,
+        "starsPerDay": 667.3711690783799
+      },
+      "scoreBreakdown": {
+        "starMomentum": 34.467213114754095,
+        "relativeGrowth": 19.97658079625293,
+        "acceleration": 2.11943793911007,
+        "forkMomentum": 9.988290398126464,
+        "developmentActivity": 14.716776361557843,
+        "freshness": 9.91396356279531
+      },
+      "research": {
+        "summary": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+        "whyNow": "過去 24 小時增加 667 個 stars，同時增加 342 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想系統學習或查找參考資料的人",
+        "evidence": [
+          "692 stars，355 forks",
+          "主要語言：Python",
+          "授權：MIT",
+          "分類：學習資源",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "本榜紀錄：2026-12-04 首次上榜，累計 2 日（連續 2 日），最高第 11 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-04T16:01:00.527Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 2,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "RX-003/g1-multiline-research 是圍繞 Google Play 多商品訂閱（基礎項加附加項）的鏈路研究，記錄由低價組合起步、以 item 級換購換成高階項、再移除基礎項令權益生效的流程，並整理操作手冊與踩坑清單。項目另附 Windows 控制台工具及環境自檢腳本，強調 Play 顯示有高階訂閱不代表權益已開通，須以 Google One 應用首頁的「當前方案」為準。內容屬特定時間點的實測記錄，平台策略或有變化。",
+          "writtenAt": "2026-12-04T16:01:00.527Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-12-04",
+          "days": 2,
+          "streak": 2,
+          "bestRank": 11,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            16,
+            11
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1471422729,
+      "nodeId": "R_kgDOV7QhCQ",
+      "name": "llm.asm",
+      "fullName": "alesha-pro/llm.asm",
+      "owner": "alesha-pro",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/68546545?v=4",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "language": "Assembly",
+      "topics": [
+        "assembly",
+        "avx2",
+        "bare-metal",
+        "llm",
+        "machine-learning",
+        "nasm",
+        "osdev",
+        "qwen",
+        "transformer",
+        "x86-64"
+      ],
+      "stars": 5732,
+      "forks": 854,
+      "openIssues": 39,
+      "createdAt": "2026-11-25T07:28:51Z",
+      "updatedAt": "2026-12-04T15:58:52Z",
+      "pushedAt": "2026-12-03T15:43:10Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "rank": 12,
+      "previousRank": 7,
+      "rankChange": -5,
+      "score": 91,
+      "categories": [
+        "ai",
+        "desktop"
+      ],
+      "signals": {
+        "stars24h": 379,
+        "forks24h": 36,
+        "starVelocity": 395.8497216548336,
+        "relativeGrowth": 5.217136854560792,
+        "acceleration7d": 0.6497227874660001,
+        "forkRatio7d": 0.14497657470067674,
+        "ageDays": 9.35566582175926,
+        "hoursSincePush": 24.29736861111111,
+        "starsPerDay": 612.6768643946864
+      },
+      "scoreBreakdown": {
+        "starMomentum": 33.81147540983606,
+        "relativeGrowth": 19.46135831381733,
+        "acceleration": 5.187353629976581,
+        "forkMomentum": 9.36182669789227,
+        "developmentActivity": 13.953586947177232,
+        "freshness": 9.249978351526224
+      },
+      "research": {
+        "summary": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+        "whyNow": "過去 24 小時增加 379 個 stars，同時增加 36 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "5,732 stars，854 forks",
+          "主要語言：Assembly",
+          "授權：MIT",
+          "分類：AI、桌面與系統",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "Hacker News：240 分、61 則評論（9 日前）",
+          "本榜紀錄：2026-11-27 首次上榜，累計 9 日（連續 9 日），最高第 3 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "code",
+          "judgedAt": "2026-12-03T08:01:00.315Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 3,
+          "flagged": false
+        },
+        "hackerNews": {
+          "points": 240,
+          "comments": 61,
+          "postedAt": "2026-11-25T22:15:34Z",
+          "url": "https://news.ycombinator.com/item?id=50648365"
+        },
+        "introduction": {
+          "text": "llm.asm 以純 x86-64 NASM 組合語言由零寫成，核心是約 33 KB 的靜態執行檔，可運行 Qwen3-0.6B，並延伸出可開機的裸機作業系統、Mini-GPT 訓練器與裸機 GPU 引擎，完全不依賴 libc 或第三方函式庫。速度來自手寫 INT8 AVX2 核心、KV-cache 及平行 GQA，部分基準測試勝過 llama.cpp。前提是 x86-64 處理器須支援 AVX2、FMA 與 F16C，模型權重需先用 Python 離線轉換，開機 ISO 亦要自行建置。",
+          "writtenAt": "2026-12-03T16:01:11.352Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-27",
+          "days": 9,
+          "streak": 9,
+          "bestRank": 3,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            21,
+            11,
+            7,
+            11,
+            15,
+            25,
+            3,
+            7,
+            12
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1471624301,
+      "nodeId": "R_kgDOV7c0bQ",
+      "name": "opengame",
+      "fullName": "nexu-io/opengame",
+      "owner": "nexu-io",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/263625318?v=4",
+      "url": "https://github.com/nexu-io/opengame",
+      "description": "The Super Game Agent - ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-game-generator",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "game-development",
+        "game-engine",
+        "indie-game",
+        "local-first",
+        "mcp",
+        "mini-games",
+        "playable-ads",
+        "threejs",
+        "unity",
+        "unreal-engine",
+        "vibe-coding",
+        "wechat-minigame"
+      ],
+      "stars": 5413,
+      "forks": 830,
+      "openIssues": 116,
+      "createdAt": "2026-11-25T10:35:45Z",
+      "updatedAt": "2026-12-04T15:55:09Z",
+      "pushedAt": "2026-12-04T15:53:25Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "fork": false,
+      "rank": 13,
+      "previousRank": 14,
+      "rankChange": 1,
+      "score": 91,
+      "categories": [
+        "ai",
+        "games"
+      ],
+      "signals": {
+        "stars24h": 264,
+        "forks24h": 46,
+        "starVelocity": 301.1998152463004,
+        "relativeGrowth": 4.084464253173874,
+        "acceleration7d": 0.47610004672897427,
+        "forkRatio7d": 0.14720090934924693,
+        "ageDays": 9.225874155092592,
+        "hoursSincePush": 0.1265352777777778,
+        "starsPerDay": 586.7194705893617
+      },
+      "scoreBreakdown": {
+        "starMomentum": 33.23770491803279,
+        "relativeGrowth": 19.250585480093676,
+        "acceleration": 4.730679156908665,
+        "forkMomentum": 9.549180327868852,
+        "developmentActivity": 14.994352167204783,
+        "freshness": 9.259988514923446
+      },
+      "research": {
+        "summary": "The Super Game Agent - ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+        "whyNow": "過去 24 小時增加 264 個 stars，同時增加 46 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "5,413 stars，830 forks",
+          "主要語言：TypeScript",
+          "授權：Apache-2.0",
+          "分類：AI、遊戲",
+          "近期加星帳戶抽樣：91 個中 0 個可疑",
+          "本榜紀錄：2026-11-28 首次上榜，累計 8 日（連續 8 日），最高第 8 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-03T08:01:00.315Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 91,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 2,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "OpenGame 是開源的 Super Game Agent，可將 DeepSeek（DSH）、Claude Code、Codex 等本機編碼代理變成遊戲工作室，按一句指令產出 3D 遊戲或迷你遊戲。內置 25 個附完整原始碼的可玩模板，支援一鍵 Remix 及改換美術風格，並可發佈至 TapTap、微信、抖音等 8 個平台，或輸出 9:16 Playable Ads 至 9 個廣告網絡。項目以 BYOA、BYOK 模式運作，本機安裝需 Git LFS 及 Node.js 22.18 或以上。",
+          "writtenAt": "2026-12-03T08:01:00.315Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-28",
+          "days": 8,
+          "streak": 8,
+          "bestRank": 8,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            8,
+            10,
+            9,
+            16,
+            13,
+            20,
+            14,
+            13
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1453604719,
+      "nodeId": "R_kgDOVqQ_bw",
+      "name": "TelemetryCleaner",
+      "fullName": "Eynnzerr/TelemetryCleaner",
+      "owner": "Eynnzerr",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/73703990?v=4",
+      "url": "https://github.com/Eynnzerr/TelemetryCleaner",
+      "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+      "language": "Kotlin",
+      "topics": [],
+      "stars": 5648,
+      "forks": 366,
+      "openIssues": 4,
+      "createdAt": "2026-11-11T06:25:10Z",
+      "updatedAt": "2026-12-04T15:59:20Z",
+      "pushedAt": "2026-12-02T06:15:18Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "rank": 14,
+      "previousRank": 17,
+      "rankChange": 3,
+      "score": 90.8,
+      "categories": [
+        "mobile",
+        "security"
+      ],
+      "signals": {
+        "stars24h": 354,
+        "forks24h": 34,
+        "starVelocity": 327.449725988638,
+        "relativeGrowth": 4.347486474733151,
+        "acceleration7d": 1.272394330789076,
+        "forkRatio7d": 0.06744298884036877,
+        "ageDays": 23.399890358796295,
+        "hoursSincePush": 57.76181305555556,
+        "starsPerDay": 241.3686523055374
+      },
+      "scoreBreakdown": {
+        "starMomentum": 33.36065573770492,
+        "relativeGrowth": 19.320843091334893,
+        "acceleration": 7.927400468384075,
+        "forkMomentum": 9.33255269320843,
+        "developmentActivity": 12.630822326112604,
+        "freshness": 8.228354098612149
+      },
+      "research": {
+        "summary": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+        "whyNow": "過去 24 小時增加 354 個 stars，同時增加 34 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "使用或開發 iOS、Android 應用的人",
+        "evidence": [
+          "5,648 stars，366 forks",
+          "主要語言：Kotlin",
+          "授權：MIT",
+          "分類：手機應用、安全",
+          "近期加星帳戶抽樣：100 個中 1 個可疑",
+          "本榜紀錄：2026-11-16 首次上榜，累計 17 日（連續 10 日），最高第 3 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "ready",
+          "judgedAt": "2026-12-02T16:01:08.969Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 1,
+          "freshHollow": 0,
+          "sharedHollow": 1,
+          "maxPerMinute": 3,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "TelemetryCleaner 可偵測國行 Android 固件預置的 SystemHelper、RegService 等運營商組件，查看各空間的安裝狀態與權限，並管理卸載與恢復。它預設透過 Shizuku 以 ADB 或無線調試代理 Binder 調用系統包管理服務，避開部分 ROM 對 pm 指令的攔截，已 Root 的裝置亦可改用 Root 權限。惟 vivo 的 com.vivo.devicereg 等受系統保護組件在純 Shizuku 下無法卸載，須配合 Dhizuku 增強或 Root。",
+          "writtenAt": "2026-12-03T08:01:00.315Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-16",
+          "days": 17,
+          "streak": 10,
+          "bestRank": 3,
+          "recent": [
+            8,
+            18,
+            38,
+            null,
+            43,
+            3,
+            43,
+            20,
+            8,
+            33,
+            7,
+            28,
+            17,
+            14
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1460834967,
+      "nodeId": "R_kgDOVxKSlw",
+      "name": "obsidian-prism",
+      "fullName": "RMvdesi/obsidian-prism",
+      "owner": "RMvdesi",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/42763205?v=4",
+      "url": "https://github.com/RMvdesi/obsidian-prism",
+      "description": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
+      "language": "JavaScript",
+      "topics": [
+        "antigravity",
+        "desktop-customization",
+        "developer-tools",
+        "gplv3",
+        "optical-ui",
+        "spring-animation",
+        "theme",
+        "ui-theme",
+        "webgl2"
+      ],
+      "stars": 4481,
+      "forks": 214,
+      "openIssues": 91,
+      "createdAt": "2026-11-17T02:50:21Z",
+      "updatedAt": "2026-12-04T15:58:36Z",
+      "pushedAt": "2026-12-04T15:42:41Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "fork": false,
+      "rank": 15,
+      "previousRank": 34,
+      "rankChange": 19,
+      "score": 90.7,
+      "categories": [
+        "desktop"
+      ],
+      "signals": {
+        "stars24h": 235,
+        "forks24h": 13,
+        "starVelocity": 243.0748272071832,
+        "relativeGrowth": 3.621132297656791,
+        "acceleration7d": 0.9931485046739839,
+        "forkRatio7d": 0.0571256764882742,
+        "ageDays": 17.549068599537037,
+        "hoursSincePush": 0.30542416666666666,
+        "starsPerDay": 255.34118660395535
+      },
+      "scoreBreakdown": {
+        "starMomentum": 32.540983606557376,
+        "relativeGrowth": 19.11007025761124,
+        "acceleration": 6.779859484777518,
+        "forkMomentum": 8.600702576112413,
+        "developmentActivity": 14.986371187796488,
+        "freshness": 8.639483964183043
+      },
+      "research": {
+        "summary": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
+        "whyNow": "過去 24 小時增加 235 個 stars，同時增加 13 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想改善 macOS、Windows 或 Linux 使用體驗的用戶",
+        "evidence": [
+          "4,481 stars，214 forks",
+          "主要語言：JavaScript",
+          "授權：GPL-3.0",
+          "分類：桌面與系統",
+          "近期加星帳戶抽樣：45 個中 0 個可疑",
+          "本榜紀錄：2026-11-28 首次上榜，累計 5 日（連續 2 日），最高第 15 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-04T08:01:03.145Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 45,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 2,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "Obsidian Prism 是為 Google Antigravity 桌面客戶端而設的開源光學介面套件，以按需載入的外掛架構運作，提供四套深淺主題、週期表模型選擇器、512K 上下文用量顯示及思維鏈翻譯。影片桌布與 Chat Mode 仍屬 Beta，預設關閉。",
+          "writtenAt": "2026-12-04T08:01:03.145Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-28",
+          "days": 5,
+          "streak": 2,
+          "bestRank": 15,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            32,
+            34,
+            null,
+            null,
+            41,
+            null,
+            34,
+            15
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1474889702,
+      "nodeId": "R_kgDOV-kH5g",
+      "name": "nvdriver",
+      "fullName": "nvdriver/nvdriver",
+      "owner": "nvdriver",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/364642596?v=4",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "description": "",
+      "language": "Rust",
+      "topics": [],
+      "stars": 6558,
+      "forks": 852,
+      "openIssues": 149,
+      "createdAt": "2026-11-27T20:42:34Z",
+      "updatedAt": "2026-12-04T15:59:58Z",
+      "pushedAt": "2026-12-04T06:35:25Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "rank": 16,
+      "previousRank": 12,
+      "rankChange": -4,
+      "score": 90.6,
+      "categories": [
+        "other"
+      ],
+      "signals": {
+        "stars24h": 515,
+        "forks24h": 66,
+        "starVelocity": 885.5247417400092,
+        "relativeGrowth": 10.914121204103548,
+        "acceleration7d": null,
+        "forkRatio7d": null,
+        "ageDays": 6.80447369212963,
+        "hoursSincePush": 9.426535277777777,
+        "starsPerDay": 963.7776993076316
+      },
+      "scoreBreakdown": {
+        "starMomentum": 34.75409836065574,
+        "relativeGrowth": 19.882903981264636,
+        "acceleration": 2.11943793911007,
+        "forkMomentum": 9.759953161592506,
+        "developmentActivity": 14.585020904189811,
+        "freshness": 9.44873760263758
+      },
+      "research": {
+        "summary": "nvdriver/nvdriver 是一個以 Rust 建立的公開 GitHub 項目。",
+        "whyNow": "過去 24 小時增加 515 個 stars，同時增加 66 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "正在尋找新開源工具和技術方向的開發者",
+        "evidence": [
+          "6,558 stars，852 forks",
+          "主要語言：Rust",
+          "授權：MIT",
+          "分類：其他",
+          "近期加星帳戶抽樣：78 個中 0 個可疑",
+          "本榜紀錄：2026-12-02 首次上榜，累計 4 日（連續 4 日），最高第 8 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-02T00:01:24.727Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 78,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 2,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "nvdriver 是開源的 Linux 核心驅動，以 Rust 的 no_std 模式開發，可替代 NVIDIA 專有驅動並配合未修改的用戶空間程式運作。它解除原廠軟件限制，支援 P2P、BAR1、NVENC、V100 超頻，涵蓋多代 GPU，但目前僅 V100 經實機驗證。",
+          "writtenAt": "2026-12-02T00:01:24.727Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-12-02",
+          "days": 4,
+          "streak": 4,
+          "bestRank": 8,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            8,
+            10,
+            12,
+            16
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1468649172,
+      "nodeId": "R_kgDOV4nO1A",
+      "name": "100x-engineer-skill",
+      "fullName": "DeadInternetStudios/100x-engineer-skill",
+      "owner": "DeadInternetStudios",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/132347856?v=4",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "cursor",
+        "formal-verification"
+      ],
+      "stars": 4195,
+      "forks": 408,
+      "openIssues": 0,
+      "createdAt": "2026-11-23T11:06:07Z",
+      "updatedAt": "2026-12-04T15:58:31Z",
+      "pushedAt": "2026-12-04T06:03:29Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "rank": 17,
+      "previousRank": 15,
+      "rankChange": -2,
+      "score": 90.4,
+      "categories": [
+        "ai",
+        "devtools"
+      ],
+      "signals": {
+        "stars24h": 328,
+        "forks24h": 16,
+        "starVelocity": 342.0747596813052,
+        "relativeGrowth": 5.265805394059834,
+        "acceleration7d": 0.5745581388574271,
+        "forkRatio7d": 0.09553450608930988,
+        "ageDays": 11.20478619212963,
+        "hoursSincePush": 9.9587575,
+        "starsPerDay": 374.3935786072041
+      },
+      "scoreBreakdown": {
+        "starMomentum": 33.483606557377044,
+        "relativeGrowth": 19.508196721311474,
+        "acceleration": 4.941451990632318,
+        "forkMomentum": 8.834894613583138,
+        "developmentActivity": 14.561936595784806,
+        "freshness": 9.108534896894094
+      },
+      "research": {
+        "summary": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+        "whyNow": "過去 24 小時增加 328 個 stars，同時增加 16 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "4,195 stars，408 forks",
+          "主要語言：JavaScript",
+          "授權：MIT",
+          "分類：AI、開發工具",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "本榜紀錄：2026-11-28 首次上榜，累計 8 日（連續 8 日），最高第 6 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-01T16:01:03.393Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 2,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "100x 是可配合 Claude Code、Cursor、Codex 及 Pi 的開源技能，把工作切成小區塊，逐塊作形式驗證，再檢查區塊之間的接縫，並由第二個 AI 模型審閱程式碼與截圖，最後輸出附截圖及測試證據的報告。須用 Node.js 22 或以上，每次執行需時數小時，並不適合單行修正等小事。",
+          "writtenAt": "2026-12-01T16:01:03.393Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-28",
+          "days": 8,
+          "streak": 8,
+          "bestRank": 6,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            6,
+            9,
+            15,
+            20,
+            21,
+            25,
+            15,
+            17
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1460452633,
+      "nodeId": "R_kgDOVwy9GQ",
+      "name": "mobile-agent-testers",
+      "fullName": "pierridotite/mobile-agent-testers",
+      "owner": "pierridotite",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/132000863?v=4",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
+      "language": "Python",
+      "topics": [
+        "accessibility-testing",
+        "ai-agents",
+        "ai-testing",
+        "android",
+        "android-emulator",
+        "claude",
+        "claude-code",
+        "e2e-testing",
+        "exploratory-testing",
+        "expo",
+        "flutter",
+        "github-actions",
+        "ios",
+        "ios-simulator",
+        "llm",
+        "mobile-testing",
+        "qa",
+        "react-native",
+        "test-automation",
+        "ui-testing"
+      ],
+      "stars": 3498,
+      "forks": 377,
+      "openIssues": 10,
+      "createdAt": "2026-11-16T19:11:44Z",
+      "updatedAt": "2026-12-04T15:54:55Z",
+      "pushedAt": "2026-12-03T07:03:19Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "rank": 18,
+      "previousRank": 13,
+      "rankChange": -5,
+      "score": 89.7,
+      "categories": [
+        "ai",
+        "mobile"
+      ],
+      "signals": {
+        "stars24h": 164,
+        "forks24h": 19,
+        "starVelocity": 162.07487635028758,
+        "relativeGrowth": 2.730608120010967,
+        "acceleration7d": 1.3382267933388785,
+        "forkRatio7d": 0.12173913043478261,
+        "ageDays": 17.867552395833332,
+        "hoursSincePush": 32.96153527777778,
+        "starsPerDay": 195.7738767183201
+      },
+      "scoreBreakdown": {
+        "starMomentum": 31.639344262295083,
+        "relativeGrowth": 18.805620608899297,
+        "acceleration": 8.06791569086651,
+        "forkMomentum": 9.01639344262295,
+        "developmentActivity": 13.598376270345554,
+        "freshness": 8.6165849012853
+      },
+      "research": {
+        "summary": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
+        "whyNow": "過去 24 小時增加 164 個 stars，同時增加 19 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "3,498 stars，377 forks",
+          "主要語言：Python",
+          "授權：MIT",
+          "分類：AI、手機應用",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "Hacker News：1 分、0 則評論（8 日前）",
+          "本榜紀錄：2026-11-25 首次上榜，累計 7 日（連續 4 日），最高第 11 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-02T00:01:24.727Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 2,
+          "flagged": false
+        },
+        "hackerNews": {
+          "points": 1,
+          "comments": 0,
+          "postedAt": "2026-11-26T14:39:23Z",
+          "url": "https://news.ycombinator.com/item?id=50655803"
+        },
+        "introduction": {
+          "text": "mobile-agent-testers 讓多個 Claude Code 代理在 GitHub Actions 免費 runner 上平行運行，各據一個 iOS Simulator 或 Android 模擬器，毋須撰寫測試腳本。代理按裝置、語言與字體大小扮演不同人物，像新用戶般操作應用，並提交附截圖的錯誤報告。公開儲存庫的 runner 免費，只須支付模型費用；把操作路徑重播成測試的功能目前僅支援 Android，屬早期草稿。",
+          "writtenAt": "2026-12-02T00:01:24.727Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-25",
+          "days": 7,
+          "streak": 4,
+          "bestRank": 11,
+          "recent": [
+            null,
+            null,
+            null,
+            30,
+            18,
+            null,
+            null,
+            48,
+            null,
+            null,
+            38,
+            11,
+            13,
+            18
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1473500322,
+      "nodeId": "R_kgDOV9PUog",
+      "name": "f-ck_data_brokers",
+      "fullName": "gary23w/f-ck_data_brokers",
+      "owner": "gary23w",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/61893883?v=4",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "language": "Python",
+      "topics": [
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion",
+        "gdpr",
+        "lgpd",
+        "mcp",
+        "mcp-server",
+        "opt-out",
+        "personal-data",
+        "pipeda",
+        "privacy",
+        "privacy-tools",
+        "python"
+      ],
+      "stars": 4497,
+      "forks": 425,
+      "openIssues": 22,
+      "createdAt": "2026-11-26T17:53:07Z",
+      "updatedAt": "2026-12-04T15:49:28Z",
+      "pushedAt": "2026-12-04T11:36:12Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "rank": 19,
+      "previousRank": 19,
+      "rankChange": 0,
+      "score": 89.6,
+      "categories": [
+        "security"
+      ],
+      "signals": {
+        "stars24h": 229,
+        "forks24h": 15,
+        "starVelocity": 280.04984565040814,
+        "relativeGrowth": 4.164568967578534,
+        "acceleration7d": 0.3564769231070464,
+        "forkRatio7d": 0.10067788099422546,
+        "ageDays": 7.922147303240741,
+        "hoursSincePush": 4.413479722222222,
+        "starsPerDay": 567.6491269179502
+      },
+      "scoreBreakdown": {
+        "starMomentum": 32.950819672131146,
+        "relativeGrowth": 19.274004683840747,
+        "acceleration": 4.46135831381733,
+        "forkMomentum": 8.758782201405152,
+        "developmentActivity": 14.804258039849906,
+        "freshness": 9.361141131345047
+      },
+      "research": {
+        "summary": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+        "whyNow": "過去 24 小時增加 229 個 stars，同時增加 15 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "負責程式安全、審計或防禦工作的工程師",
+        "evidence": [
+          "4,497 stars，425 forks",
+          "主要語言：Python",
+          "授權：MIT",
+          "分類：安全",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "Hacker News：262 分、60 則評論（8 日前）",
+          "本榜紀錄：2026-11-27 首次上榜，累計 9 日（連續 9 日），最高第 7 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-02T00:01:24.727Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 3,
+          "flagged": false
+        },
+        "hackerNews": {
+          "points": 262,
+          "comments": 60,
+          "postedAt": "2026-11-26T18:37:21Z",
+          "url": "https://news.ycombinator.com/item?id=50658191"
+        },
+        "introduction": {
+          "text": "f*ck_data_brokers.py 是單一 Python 檔案的開源工具，取得六百多間已登記 data broker 名單（源自美國登記冊），按用戶所在地法例撰寫刪除及拒絕接收信件，可經自己的電郵信箱發送或生成網頁逐封寄出，並解讀回覆、起草回應。它亦可作為 MCP server 供 AI 助理操作。使用只需 Python 3.8 以上及一個電郵地址，不會提交身份證明或點擊對方連結。",
+          "writtenAt": "2026-12-02T00:01:24.727Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-27",
+          "days": 9,
+          "streak": 9,
+          "bestRank": 7,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            17,
+            10,
+            11,
+            7,
+            11,
+            14,
+            18,
+            19,
+            19
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1471654666,
+      "nodeId": "R_kgDOV7erCg",
+      "name": "AmericasLauncher",
+      "fullName": "isaac-btw/AmericasLauncher",
+      "owner": "isaac-btw",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/350540076?v=4",
+      "url": "https://github.com/isaac-btw/AmericasLauncher",
+      "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows - with live port progress tracking built in.",
+      "language": "C#",
+      "topics": [
+        "launcher",
+        "port",
+        "windows",
+        "xbox"
+      ],
+      "stars": 1506,
+      "forks": 120,
+      "openIssues": 12,
+      "createdAt": "2026-11-25T11:02:41Z",
+      "updatedAt": "2026-12-04T15:58:32Z",
+      "pushedAt": "2026-12-04T12:22:27Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "fork": false,
+      "rank": 20,
+      "previousRank": 18,
+      "rankChange": -2,
+      "score": 89.5,
+      "categories": [
+        "games",
+        "desktop"
+      ],
+      "signals": {
+        "stars24h": 454,
+        "forks24h": 34,
+        "starVelocity": 454.32986045454584,
+        "relativeGrowth": 11.611375931078662,
+        "acceleration7d": null,
+        "forkRatio7d": null,
+        "ageDays": 9.207170451388889,
+        "hoursSincePush": 3.6426463888888887,
+        "starsPerDay": 163.56816765272572
+      },
+      "scoreBreakdown": {
+        "starMomentum": 34.057377049180324,
+        "relativeGrowth": 19.906323185011708,
+        "acceleration": 2.11943793911007,
+        "forkMomentum": 9.33255269320843,
+        "developmentActivity": 14.838260169460156,
+        "freshness": 9.261431928087765
+      },
+      "research": {
+        "summary": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows - with live port progress tracking built in.",
+        "whyNow": "過去 24 小時增加 454 個 stars，同時增加 34 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "玩家、遊戲開發者和 mod 作者",
+        "evidence": [
+          "1,506 stars，120 forks",
+          "主要語言：C#",
+          "授權：GPL-3.0",
+          "分類：遊戲、桌面與系統",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "本榜紀錄：2026-12-04 首次上榜，累計 2 日（連續 2 日），最高第 18 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "ready",
+          "judgedAt": "2026-12-04T08:01:03.145Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 3,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "Americas Launcher 是 Windows 啟動器，會自動安裝所需工具、下載並在本機編譯多個 Xbox Series X|S（GDK）相容層，再啟動已解包的遊戲，並內建 Portwatch VI 即時移植進度追蹤。它僅供用戶合法擁有且自行解包的遊戲使用，不包含或分發遊戲、金鑰及主機 SDK 檔案；Windows 版可正常使用，Linux 版仍在開發中。",
+          "writtenAt": "2026-12-04T08:01:03.145Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-12-04",
+          "days": 2,
+          "streak": 2,
+          "bestRank": 18,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            18,
+            20
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1475098914,
+      "nodeId": "R_kgDOV-w5Ig",
+      "name": "VIctory-xmem",
+      "fullName": "lobomfz/VIctory-xmem",
+      "owner": "lobomfz",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/24996359?v=4",
+      "url": "https://github.com/lobomfz/VIctory-xmem",
+      "description": "",
+      "language": "Rust",
+      "topics": [],
+      "stars": 2019,
+      "forks": 458,
+      "openIssues": 221,
+      "createdAt": "2026-11-28T02:16:43Z",
+      "updatedAt": "2026-12-04T15:56:14Z",
+      "pushedAt": "2026-12-04T04:31:24Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "fork": false,
+      "rank": 21,
+      "previousRank": 20,
+      "rankChange": -1,
+      "score": 88.8,
+      "categories": [
+        "other"
+      ],
+      "signals": {
+        "stars24h": 298,
+        "forks24h": 69,
+        "starVelocity": 298.49945067809426,
+        "relativeGrowth": 6.602419131131641,
+        "acceleration7d": null,
+        "forkRatio7d": null,
+        "ageDays": 6.572425081018518,
+        "hoursSincePush": 11.493479722222222,
+        "starsPerDay": 307.1925469079853
+      },
+      "scoreBreakdown": {
+        "starMomentum": 33.15573770491803,
+        "relativeGrowth": 19.71896955503513,
+        "acceleration": 2.11943793911007,
+        "forkMomentum": 9.800936768149883,
+        "developmentActivity": 14.495574793821975,
+        "freshness": 9.467026667050515
+      },
+      "research": {
+        "summary": "lobomfz/VIctory-xmem 是一個以 Rust 建立的公開 GitHub 項目。",
+        "whyNow": "過去 24 小時增加 298 個 stars，同時增加 69 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "正在尋找新開源工具和技術方向的開發者",
+        "evidence": [
+          "2,019 stars，458 forks",
+          "主要語言：Rust",
+          "授權：GPL-3.0",
+          "分類：其他",
+          "近期加星帳戶抽樣：61 個中 0 個可疑",
+          "本榜紀錄：2026-12-03 首次上榜，累計 3 日（連續 3 日），最高第 14 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。",
+          "未處理 issues 相對較多，要留意支援能力和成熟度。"
+        ],
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-03T00:01:05.669Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 61,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 3,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "VIctory xmem 是在 Linux 的 AMD 顯示卡上運行 VIctory 的方案，透過修補版 RADV 將遊戲記憶體直接映射到 GPU，如主機共享記憶體般避免每幀複製。此項目只提供原始碼，setup.sh 會自動建置所需元件；首次執行 play 需數分鐘預先準備管線快取。",
+          "writtenAt": "2026-12-03T00:01:05.669Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-12-03",
+          "days": 3,
+          "streak": 3,
+          "bestRank": 14,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            14,
+            20,
+            21
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1183888342,
+      "nodeId": "R_kgDORpCz1g",
+      "name": "orca",
+      "fullName": "stablyai/orca",
+      "owner": "stablyai",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "topics": [
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot",
+        "claude-code",
+        "codex",
+        "ghostty",
+        "grok-bot",
+        "hermes-agent",
+        "mobile-app",
+        "muse",
+        "openclaw",
+        "opencode",
+        "orchestration",
+        "pi",
+        "runtime",
+        "swarm",
+        "terminal",
+        "worktrees",
+        "yc-backed"
+      ],
+      "stars": 155997,
+      "forks": 10020,
+      "openIssues": 10849,
+      "createdAt": "2026-03-17T03:28:57Z",
+      "updatedAt": "2026-12-04T16:00:36Z",
+      "pushedAt": "2026-12-04T15:57:55Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "rank": 22,
+      "previousRank": 23,
+      "rankChange": 1,
+      "score": 88.7,
+      "categories": [
+        "ai",
+        "desktop"
+      ],
+      "signals": {
+        "stars24h": 2454,
+        "forks24h": 153,
+        "starVelocity": 2409.598148502212,
+        "relativeGrowth": 6.100307124903362,
+        "acceleration7d": 1.3023386554294163,
+        "forkRatio7d": 0.06619638021946701,
+        "ageDays": 262.52226304398147,
+        "hoursSincePush": 0.05153527777777778,
+        "starsPerDay": 594.2238886378378
+      },
+      "scoreBreakdown": {
+        "starMomentum": 34.959016393442624,
+        "relativeGrowth": 19.64871194379391,
+        "acceleration": 7.9976580796252925,
+        "forkMomentum": 9.941451990632318,
+        "developmentActivity": 14.997699494385259,
+        "freshness": 1.1217607708187851
+      },
+      "research": {
+        "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "whyNow": "過去 24 小時增加 2,454 個 stars，同時增加 153 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "155,997 stars，10,020 forks",
+          "主要語言：TypeScript",
+          "授權：MIT",
+          "分類：AI、桌面與系統",
+          "本榜紀錄：2026-10-21 首次上榜，累計 43 日（連續 20 日），最高第 18 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "熱門度不等於適合生產環境，採用前仍要檢查文件、測試和安全紀錄。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-02T00:01:24.727Z",
+          "version": 2
+        },
+        "introduction": {
+          "text": "Orca是一個開源AI代理IDE，讓你以自己已有的Claude Code、Codex等CLI代理工作，並可從Slack、Linear或GitHub指派任務。代理會拆解工作、在獨立worktree中平行執行，再交回結果供審閱。它支援任何終端CLI代理，亦可連接SSH主機或雲端VM，手提電腦休眠時仍可繼續運行。",
+          "writtenAt": "2026-12-03T16:01:11.352Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-10-21",
+          "days": 43,
+          "streak": 20,
+          "bestRank": 18,
+          "recent": [
+            37,
+            28,
+            29,
+            33,
+            26,
+            22,
+            22,
+            30,
+            18,
+            26,
+            28,
+            22,
+            23,
+            22
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1385896447,
+      "nodeId": "R_kgDOUpsZ_w",
+      "name": "dsh-our-free-model",
+      "fullName": "Ebony-Vinyl/dsh-our-free-model",
+      "owner": "Ebony-Vinyl",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/245557608?v=4",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型 - - 完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key - the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "deepseek",
+        "deepseek-harness",
+        "developer-tools",
+        "dsh",
+        "dsh-plugin",
+        "free-model",
+        "llm",
+        "model-provider",
+        "openai-compatible"
+      ],
+      "stars": 94134,
+      "forks": 2680,
+      "openIssues": 139,
+      "createdAt": "2026-09-24T16:17:19Z",
+      "updatedAt": "2026-12-04T16:00:05Z",
+      "pushedAt": "2026-12-04T14:20:13Z",
+      "license": null,
+      "archived": false,
+      "fork": false,
+      "rank": 23,
+      "previousRank": 27,
+      "rankChange": 4,
+      "score": 88.6,
+      "categories": [
+        "ai",
+        "devtools"
+      ],
+      "signals": {
+        "stars24h": 673,
+        "forks24h": 15,
+        "starVelocity": 697.8745052433694,
+        "relativeGrowth": 2.2742929976827533,
+        "acceleration7d": 0.8931525880190658,
+        "forkRatio7d": 0.0315445277938065,
+        "ageDays": 70.98867508101851,
+        "hoursSincePush": 1.6798686111111112,
+        "starsPerDay": 1326.04249751902
+      },
+      "scoreBreakdown": {
+        "starMomentum": 34.50819672131148,
+        "relativeGrowth": 18.61826697892272,
+        "acceleration": 6.217798594847776,
+        "forkMomentum": 8.758782201405152,
+        "developmentActivity": 14.925193024212094,
+        "freshness": 5.5345640500802755
+      },
+      "research": {
+        "summary": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型 - - 完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key - the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+        "whyNow": "過去 24 小時增加 673 個 stars，同時增加 15 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "94,134 stars，2,680 forks",
+          "主要語言：JavaScript",
+          "授權：未標示",
+          "分類：AI、開發工具",
+          "本榜紀錄：2026-10-06 首次上榜，累計 61 日（連續 61 日），最高第 1 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "可能透過共用帳號、逆向 API 等方式繞過付費服務，或會違反服務條款並導致封號。",
+          "GitHub 未標示開源授權，正式採用前要先確認使用條款。"
+        ],
+        "categorySource": "jev",
+        "risks": [
+          "serviceAbuse"
+        ],
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-02T00:01:24.727Z",
+          "version": 2
+        },
+        "introduction": {
+          "text": "dsh-our-free-model 是 DeepSeek Harness 的模型 provider 插件：安裝後，模型選擇器會多出免費車道，毋須帳號或 API Key，模型清單會隨上游刷新；此外亦可接入自備 Key 的模型，並串成降級鏈。它以純掛載方式運行，不改內核；免費額度由上游提供，可能限流或下線。",
+          "writtenAt": "2026-12-02T00:01:24.727Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-10-06",
+          "days": 61,
+          "streak": 61,
+          "bestRank": 1,
+          "recent": [
+            13,
+            9,
+            10,
+            21,
+            15,
+            8,
+            15,
+            14,
+            10,
+            24,
+            31,
+            19,
+            27,
+            23
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1475466497,
+      "nodeId": "R_kgDOV_HVAQ",
+      "name": "Reims-Go",
+      "fullName": "Nwflower/Reims-Go",
+      "owner": "Nwflower",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/105714958?v=4",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "language": "Go",
+      "topics": [
+        "golang",
+        "gpu-acceleration",
+        "macos",
+        "qemu",
+        "reims-vgpu",
+        "virtual-machine",
+        "vulkan",
+        "wails",
+        "whpx",
+        "windows"
+      ],
+      "stars": 2247,
+      "forks": 199,
+      "openIssues": 38,
+      "createdAt": "2026-11-28T10:38:22Z",
+      "updatedAt": "2026-12-04T15:59:57Z",
+      "pushedAt": "2026-12-04T15:34:17Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "fork": false,
+      "rank": 24,
+      "previousRank": 26,
+      "rankChange": 2,
+      "score": 88.5,
+      "categories": [
+        "desktop"
+      ],
+      "signals": {
+        "stars24h": 276,
+        "forks24h": 21,
+        "starVelocity": 294.89979997652756,
+        "relativeGrowth": 6.186860367643108,
+        "acceleration7d": null,
+        "forkRatio7d": null,
+        "ageDays": 6.224057025462963,
+        "hoursSincePush": 0.4454241666666667,
+        "starsPerDay": 361.0185431796975
+      },
+      "scoreBreakdown": {
+        "starMomentum": 33.114754098360656,
+        "relativeGrowth": 19.672131147540984,
+        "acceleration": 2.11943793911007,
+        "forkMomentum": 9.0807962529274,
+        "developmentActivity": 14.980128167187853,
+        "freshness": 9.494550012712903
+      },
+      "research": {
+        "summary": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+        "whyNow": "過去 24 小時增加 276 個 stars，同時增加 21 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想改善 macOS、Windows 或 Linux 使用體驗的用戶",
+        "evidence": [
+          "2,247 stars，199 forks",
+          "主要語言：Go",
+          "授權：Apache-2.0",
+          "分類：桌面與系統",
+          "近期加星帳戶抽樣：42 個中 0 個可疑",
+          "本榜紀錄：2026-12-01 首次上榜，累計 5 日（連續 5 日），最高第 12 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "ready",
+          "judgedAt": "2026-12-04T00:01:23.559Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 42,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 3,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "Reims-Go 是 Windows 桌面應用程式，以圖形介面整合 reims-vgpu 的執行環境安裝、macOS 下載與虛擬機日常操作。它透過 Vulkan 讓 macOS 的 Metal 圖形交由 Windows 獨立顯示卡運行，並支援剪貼板、共享資料夾、拖放傳輸與 SSH。項目仍處早期開發，測試集中於 NVIDIA RTX 與 macOS Tahoe 26，須使用 64 位元 Windows 10 或 11 並開啟虛擬化。",
+          "writtenAt": "2026-12-04T00:01:23.559Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-12-01",
+          "days": 5,
+          "streak": 5,
+          "bestRank": 12,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            12,
+            15,
+            21,
+            26,
+            24
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1447586025,
+      "nodeId": "R_kgDOVkho6Q",
+      "name": "vork",
+      "fullName": "voyager-so/vork",
+      "owner": "voyager-so",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/329758707?v=4",
+      "url": "https://github.com/voyager-so/vork",
+      "description": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.",
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "3d-graphics",
+        "3d-rendering",
+        "agent-skills",
+        "ai-agents",
+        "animation",
+        "blender",
+        "claude-code",
+        "gpu",
+        "metal",
+        "motion-graphics",
+        "path-tracing",
+        "programmatic-video",
+        "ray-tracing",
+        "rendering",
+        "rust",
+        "slang",
+        "vfx",
+        "video-rendering",
+        "vulkan"
+      ],
+      "stars": 2409,
+      "forks": 198,
+      "openIssues": 10,
+      "createdAt": "2026-11-05T22:37:07Z",
+      "updatedAt": "2026-12-04T15:55:00Z",
+      "pushedAt": "2026-12-03T19:01:41Z",
+      "license": null,
+      "archived": false,
+      "fork": false,
+      "rank": 25,
+      "previousRank": 22,
+      "rankChange": -3,
+      "score": 88.3,
+      "categories": [
+        "ai",
+        "creative"
+      ],
+      "signals": {
+        "stars24h": 130,
+        "forks24h": 10,
+        "starVelocity": 121.64989930960263,
+        "relativeGrowth": 2.4657637685344302,
+        "acceleration7d": 1.5592831135316132,
+        "forkRatio7d": 0.06748466257668712,
+        "ageDays": 28.72492508101852,
+        "hoursSincePush": 20.9887575,
+        "starsPerDay": 83.86444849570283
+      },
+      "scoreBreakdown": {
+        "starMomentum": 30.737704918032787,
+        "relativeGrowth": 18.688524590163937,
+        "acceleration": 8.629976580796253,
+        "forkMomentum": 8.2903981264637,
+        "developmentActivity": 14.091667438990132,
+        "freshness": 7.87120148568499
+      },
+      "research": {
+        "summary": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.",
+        "whyNow": "過去 24 小時增加 130 個 stars，同時增加 10 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "2,409 stars，198 forks",
+          "主要語言：Rust",
+          "授權：未標示",
+          "分類：AI、設計與多媒體",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "本榜紀錄：2026-11-08 首次上榜，累計 4 日（連續 2 日），最高第 22 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "GitHub 未標示開源授權，正式採用前要先確認使用條款。",
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-04T00:01:23.559Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 2,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "vork 是為 AI agent 而設的 3D、VFX 及動態圖像引擎，以 Rust 編寫。用戶向編程 agent 描述鏡頭，agent 便以程式碼建立場景、在 GPU 渲染預覽並按畫面修正，成品由程式碼渲染。需配備較新 GPU，亦可改用 vork cloud。",
+          "writtenAt": "2026-12-04T00:01:23.559Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-08",
+          "days": 4,
+          "streak": 2,
+          "bestRank": 22,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            22,
+            25
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1482049523,
+      "nodeId": "R_kgDOWFZH8w",
+      "name": "dictator-win",
+      "fullName": "sarvarbekabdupattoyev/dictator-win",
+      "owner": "sarvarbekabdupattoyev",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/64975577?v=4",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "dictation",
+        "telegram",
+        "whisper",
+        "windows"
+      ],
+      "stars": 750,
+      "forks": 3,
+      "openIssues": 0,
+      "createdAt": "2026-12-03T11:33:09Z",
+      "updatedAt": "2026-12-04T15:46:06Z",
+      "pushedAt": "2026-12-04T12:32:42Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "fork": false,
+      "rank": 26,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 88.1,
+      "categories": [
+        "ai",
+        "desktop"
+      ],
+      "signals": {
+        "stars24h": 632,
+        "forks24h": 3,
+        "starVelocity": 632.3707853011696,
+        "relativeGrowth": 22.71542917738508,
+        "acceleration7d": null,
+        "forkRatio7d": null,
+        "ageDays": 1.1860130439814816,
+        "hoursSincePush": 3.4718130555555557,
+        "starsPerDay": 632.3707853011696
+      },
+      "scoreBreakdown": {
+        "starMomentum": 34.385245901639344,
+        "relativeGrowth": 19.929742388758783,
+        "acceleration": 2.11943793911007,
+        "forkMomentum": 6.8969555035128804,
+        "developmentActivity": 14.84580634195985,
+        "freshness": 9.901652386703923
+      },
+      "research": {
+        "summary": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+        "whyNow": "過去 24 小時增加 632 個 stars，同時增加 3 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "750 stars，3 forks",
+          "主要語言：Python",
+          "授權：Apache-2.0",
+          "分類：AI、桌面與系統",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "本榜紀錄：今日首次上榜",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "ready",
+          "judgedAt": "2026-12-04T16:01:00.527Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 5,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "Dictator for Windows 在本機運行 Hermes Agent，代用戶於 Telegram 讀寫訊息、操控電腦，並把語音聽寫輸入任何應用程式。它僅支援 Windows 10 1809+ 及 11 的 64 位元版本，提供原生與 Docker 兩種運行模式。",
+          "writtenAt": "2026-12-04T16:01:00.527Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-12-05",
+          "days": 1,
+          "streak": 1,
+          "bestRank": 26,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            26
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1458720005,
+      "nodeId": "R_kgDOVvJNBQ",
+      "name": "ung220z-tool",
+      "fullName": "Hut-hzf/ung220z-tool",
+      "owner": "Hut-hzf",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/192405006?v=4",
+      "url": "https://github.com/Hut-hzf/ung220z-tool",
+      "description": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+      "language": "Python",
+      "topics": [],
+      "stars": 7243,
+      "forks": 1565,
+      "openIssues": 43,
+      "createdAt": "2026-11-15T11:16:46Z",
+      "updatedAt": "2026-12-04T15:59:47Z",
+      "pushedAt": "2026-11-29T07:19:49Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "rank": 27,
+      "previousRank": 21,
+      "rankChange": -6,
+      "score": 87.9,
+      "categories": [
+        "security",
+        "desktop"
+      ],
+      "signals": {
+        "stars24h": 255,
+        "forks24h": 46,
+        "starVelocity": 251.24980790409225,
+        "relativeGrowth": 2.947123117323584,
+        "acceleration7d": 1.337379498280389,
+        "forkRatio7d": 0.21413575927221834,
+        "ageDays": 19.197390358796298,
+        "hoursSincePush": 128.68653527777778,
+        "starsPerDay": 377.29086425964334
+      },
+      "scoreBreakdown": {
+        "starMomentum": 32.622950819672134,
+        "relativeGrowth": 18.875878220140518,
+        "acceleration": 8.056206088992974,
+        "forkMomentum": 9.549180327868852,
+        "developmentActivity": 10.227238072713149,
+        "freshness": 8.521623207472423
+      },
+      "research": {
+        "summary": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+        "whyNow": "過去 24 小時增加 255 個 stars，同時增加 46 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "負責程式安全、審計或防禦工作的工程師",
+        "evidence": [
+          "7,243 stars，1,565 forks",
+          "主要語言：Python",
+          "授權：MIT",
+          "分類：安全、桌面與系統",
+          "近期加星帳戶抽樣：100 個中 1 個可疑",
+          "本榜紀錄：2026-11-19 首次上榜，累計 13 日（連續 3 日），最高第 4 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-03T00:01:05.669Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 1,
+          "freshHollow": 0,
+          "sharedHollow": 1,
+          "maxPerMinute": 2,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "ung220z-tool 是光貓憑據自查工具，主腳本針對九聯 UNG220Z，經 Telnet 讀取配置庫並解密，取得當下仍有效的管理憑據，避開 TR-069 定期輪換的 Web 密碼。另附適配包 ontkit，涵蓋中興、烽火、華為、九聯，先識別固件家族再分派引擎；僅 UNG220Z 經真機驗證，其餘多未驗證，且只限用於自己的設備。",
+          "writtenAt": "2026-12-03T00:01:05.669Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-19",
+          "days": 13,
+          "streak": 3,
+          "bestRank": 4,
+          "recent": [
+            40,
+            37,
+            23,
+            4,
+            17,
+            11,
+            48,
+            15,
+            null,
+            44,
+            null,
+            17,
+            21,
+            27
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1475424384,
+      "nodeId": "R_kgDOV_EwgA",
+      "name": "cpui",
+      "fullName": "DEEIX-AI/cpui",
+      "owner": "DEEIX-AI",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/282221413?v=4",
+      "url": "https://github.com/DEEIX-AI/cpui",
+      "description": "Native desktop apps in Rust, rendered on the CPU.",
+      "language": "Rust",
+      "topics": [
+        "cpui",
+        "framework",
+        "gui",
+        "icons",
+        "immediate-mode",
+        "rust",
+        "ui"
+      ],
+      "stars": 879,
+      "forks": 43,
+      "openIssues": 51,
+      "createdAt": "2026-11-28T09:44:59Z",
+      "updatedAt": "2026-12-04T15:58:46Z",
+      "pushedAt": "2026-12-04T15:17:32Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "fork": false,
+      "rank": 28,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 87.9,
+      "categories": [
+        "desktop",
+        "devtools"
+      ],
+      "signals": {
+        "stars24h": 272,
+        "forks24h": 13,
+        "starVelocity": 272.249498985297,
+        "relativeGrowth": 9.054883644047576,
+        "acceleration7d": null,
+        "forkRatio7d": null,
+        "ageDays": 6.261128784722223,
+        "hoursSincePush": 0.7245908333333333,
+        "starsPerDay": 140.39002074910957
+      },
+      "scoreBreakdown": {
+        "starMomentum": 32.82786885245902,
+        "relativeGrowth": 19.859484777517565,
+        "acceleration": 2.11943793911007,
+        "forkMomentum": 8.600702576112413,
+        "developmentActivity": 14.967687049231051,
+        "freshness": 9.491617301803144
+      },
+      "research": {
+        "summary": "Native desktop apps in Rust, rendered on the CPU.",
+        "whyNow": "過去 24 小時增加 272 個 stars，同時增加 13 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想改善 macOS、Windows 或 Linux 使用體驗的用戶",
+        "evidence": [
+          "879 stars，43 forks",
+          "主要語言：Rust",
+          "授權：Apache-2.0",
+          "分類：桌面與系統、開發工具",
+          "近期加星帳戶抽樣：100 個中 1 個可疑",
+          "本榜紀錄：今日首次上榜",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "code",
+          "judgedAt": "2026-12-04T16:01:00.527Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 1,
+          "freshHollow": 0,
+          "sharedHollow": 1,
+          "maxPerMinute": 3,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "CPUI 是 Rust 原生桌面 UI 框架，完全由 CPU 渲染，無需 GPU，800×600 閒置視窗僅佔 27 MB 記憶體。它採用即時模式，介面是應用程式狀態的函數，控件在呼叫處直接回傳結果；佈局與外觀以鏈式方法設定，內建 40 多種控件。程式編譯為機器碼，不依賴瀏覽器或腳本執行期。現時 macOS、Windows 及 Linux 版本已驗證，iOS 與 Android 支援仍屬實驗階段。",
+          "writtenAt": "2026-12-04T16:01:00.527Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-12-05",
+          "days": 1,
+          "streak": 1,
+          "bestRank": 28,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            28
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1455879258,
+      "nodeId": "R_kgDOVsb0Wg",
+      "name": "unkernel",
+      "fullName": "pithings/unkernel",
+      "owner": "pithings",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/263128954?v=4",
+      "url": "https://github.com/pithings/unkernel",
+      "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 6258,
+      "forks": 484,
+      "openIssues": 110,
+      "createdAt": "2026-11-12T22:06:00Z",
+      "updatedAt": "2026-12-04T15:51:15Z",
+      "pushedAt": "2026-12-03T12:48:34Z",
+      "license": "GPL-2.0",
+      "archived": false,
+      "fork": false,
+      "rank": 29,
+      "previousRank": 25,
+      "rankChange": -4,
+      "score": 87.8,
+      "categories": [
+        "desktop"
+      ],
+      "signals": {
+        "stars24h": 251,
+        "forks24h": 16,
+        "starVelocity": 299.9248287311752,
+        "relativeGrowth": 3.7838062451304677,
+        "acceleration7d": 0.36766296036620405,
+        "forkRatio7d": 0.08636149126946673,
+        "ageDays": 21.746533877314814,
+        "hoursSincePush": 27.20736861111111,
+        "starsPerDay": 287.76999752259906
+      },
+      "scoreBreakdown": {
+        "starMomentum": 33.196721311475414,
+        "relativeGrowth": 19.156908665105384,
+        "acceleration": 4.484777517564403,
+        "forkMomentum": 8.834894613583138,
+        "developmentActivity": 13.833260725000418,
+        "freshness": 8.3425087238099
+      },
+      "research": {
+        "summary": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+        "whyNow": "過去 24 小時增加 251 個 stars，同時增加 16 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想改善 macOS、Windows 或 Linux 使用體驗的用戶",
+        "evidence": [
+          "6,258 stars，484 forks",
+          "主要語言：TypeScript",
+          "授權：GPL-2.0",
+          "分類：桌面與系統",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "本榜紀錄：2026-11-27 首次上榜，累計 9 日（連續 9 日），最高第 12 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "ready",
+          "judgedAt": "2026-12-03T08:01:00.315Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 3,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "unkernel 把 Linux 核心編譯成 WebAssembly 模組，具備真實 MMU。核心功能以原生 wasm 運行，只有未修改的 aarch64 程式經 kwemu 模擬，Alpine、Debian 套件可直接運行。它可在瀏覽器或 Node 執行，毋須安裝或伺服器，但瀏覽器須支援 JSPI，CPU 密集運算仍較原生慢。",
+          "writtenAt": "2026-12-03T16:01:11.352Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-27",
+          "days": 9,
+          "streak": 9,
+          "bestRank": 12,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            36,
+            16,
+            12,
+            14,
+            18,
+            17,
+            15,
+            25,
+            29
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1477787589,
+      "nodeId": "R_kgDOWBU_xQ",
+      "name": "fuck_baidunetdisk",
+      "fullName": "Futureppo/fuck_baidunetdisk",
+      "owner": "Futureppo",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/180109455?v=4",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+      "description": "去你妈的限速，百度网盘不限速下载！",
+      "language": "Go",
+      "topics": [
+        "baidu",
+        "baidu-api",
+        "baidu-netdisk",
+        "baidu-pan",
+        "baidunetdisk",
+        "baidupan"
+      ],
+      "stars": 920,
+      "forks": 258,
+      "openIssues": 2,
+      "createdAt": "2026-11-30T11:52:19Z",
+      "updatedAt": "2026-12-04T15:36:27Z",
+      "pushedAt": "2026-12-03T13:04:17Z",
+      "license": null,
+      "archived": false,
+      "fork": false,
+      "rank": 30,
+      "previousRank": 24,
+      "rankChange": -6,
+      "score": 87.8,
+      "categories": [
+        "desktop",
+        "infra"
+      ],
+      "signals": {
+        "stars24h": 249,
+        "forks24h": 66,
+        "starVelocity": 248.9995417716766,
+        "relativeGrowth": 8.09995569930435,
+        "acceleration7d": null,
+        "forkRatio7d": null,
+        "ageDays": 4.172702858796296,
+        "hoursSincePush": 26.945424166666665,
+        "starsPerDay": 220.48059282740138
+      },
+      "scoreBreakdown": {
+        "starMomentum": 32.58196721311476,
+        "relativeGrowth": 19.83606557377049,
+        "acceleration": 2.11943793911007,
+        "forkMomentum": 9.759953161592506,
+        "developmentActivity": 13.844049292305492,
+        "freshness": 9.658250934705743
+      },
+      "research": {
+        "summary": "去你妈的限速，百度网盘不限速下载！",
+        "whyNow": "過去 24 小時增加 249 個 stars，同時增加 66 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想改善 macOS、Windows 或 Linux 使用體驗的用戶",
+        "evidence": [
+          "920 stars，258 forks",
+          "主要語言：Go",
+          "授權：未標示",
+          "分類：桌面與系統、雲端與基建",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "本榜紀錄：2026-12-04 首次上榜，累計 2 日（連續 2 日），最高第 24 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "可能透過共用帳號、逆向 API 等方式繞過付費服務，或會違反服務條款並導致封號。",
+          "GitHub 未標示開源授權，正式採用前要先確認使用條款。",
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "risks": [
+          "serviceAbuse"
+        ],
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-04T00:01:23.559Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 3,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "fuck_baidunetdisk 是百度網盤客戶端的加速下載工具，透過本地代理與 HTTPS 中間人憑證攔截及改寫客戶端請求，繞過下載限速；每張加速券約五分鐘後失效，須另開新券，建議每次維持300秒內。程式會安裝本地 CA、修改客戶端代理或系統 hosts、監聽本地埠並重啟客戶端，可能違反百度網盤服務條款而遭限速或封號。Windows 版已實機測試，macOS 及 Linux 版僅交叉編譯與靜態檢查，需 sudo 及佔用80、443埠。",
+          "writtenAt": "2026-12-04T00:01:23.559Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-12-04",
+          "days": 2,
+          "streak": 2,
+          "bestRank": 24,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            24,
+            30
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1451803034,
+      "nodeId": "R_kgDOVojBmg",
+      "name": "unslop-anything",
+      "fullName": "erkamyaman/unslop-anything",
+      "owner": "erkamyaman",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/88717125?v=4",
+      "url": "https://github.com/erkamyaman/unslop-anything",
+      "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+      "language": "JavaScript",
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "agent-skills-tools",
+        "agents",
+        "agentskills",
+        "ai-slop",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "expo",
+        "flutter",
+        "frontend",
+        "ionic",
+        "jetpack-compose",
+        "mobile",
+        "react-native",
+        "swiftui",
+        "ui",
+        "ux",
+        "vibe-coding"
+      ],
+      "stars": 2821,
+      "forks": 242,
+      "openIssues": 48,
+      "createdAt": "2026-11-09T19:42:33Z",
+      "updatedAt": "2026-12-04T15:53:21Z",
+      "pushedAt": "2026-12-04T15:26:41Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "rank": 31,
+      "previousRank": 31,
+      "rankChange": 0,
+      "score": 87.5,
+      "categories": [
+        "ai",
+        "mobile"
+      ],
+      "signals": {
+        "stars24h": 265,
+        "forks24h": 25,
+        "starVelocity": 333.67482559057623,
+        "relativeGrowth": 6.2546929459826215,
+        "acceleration7d": null,
+        "forkRatio7d": null,
+        "ageDays": 24.84615193287037,
+        "hoursSincePush": 0.5720908333333333,
+        "starsPerDay": 113.53870843347539
+      },
+      "scoreBreakdown": {
+        "starMomentum": 33.40163934426229,
+        "relativeGrowth": 19.695550351288055,
+        "acceleration": 2.11943793911007,
+        "forkMomentum": 9.2096018735363,
+        "developmentActivity": 14.974481960980563,
+        "freshness": 8.129779707033723
+      },
+      "research": {
+        "summary": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+        "whyNow": "過去 24 小時增加 265 個 stars，同時增加 25 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "2,821 stars，242 forks",
+          "主要語言：JavaScript",
+          "授權：MIT",
+          "分類：AI、手機應用",
+          "近期加星帳戶抽樣：86 個中 0 個可疑",
+          "本榜紀錄：2026-12-01 首次上榜，累計 5 日（連續 5 日），最高第 17 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-03T16:01:11.352Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 86,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 3,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "unslop-anything 是一個代理技能，用來找出並修復手機應用、網頁應用和網站中看似 AI 生成的 UI 與 UX。它透過內置三十七條規則的檢測器，直接讀取 SwiftUI、React Native 等程式碼，無需模型或網絡，可在 Claude Code、Cursor 等工具中使用。它會優先處理用戶真正抱怨的介面問題，再修正紫色漸變等預設風格；但只讀程式碼而不看實際畫面，未經效能剖析的項目會標示 Not profiled。",
+          "writtenAt": "2026-12-03T16:01:11.352Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-12-01",
+          "days": 5,
+          "streak": 5,
+          "bestRank": 17,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            17,
+            18,
+            27,
+            31,
+            31
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1449695486,
+      "nodeId": "R_kgDOVmiY_g",
+      "name": "rustyfiles",
+      "fullName": "gelenmedya/rustyfiles",
+      "owner": "gelenmedya",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/193025872?v=4",
+      "url": "https://github.com/gelenmedya/rustyfiles",
+      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "language": "Rust",
+      "topics": [
+        "archive-manager",
+        "desktop-app",
+        "dual-pane",
+        "explorer-alternative",
+        "file-browser",
+        "file-explorer",
+        "file-manager",
+        "fluent-design",
+        "gpu-accelerated",
+        "gpui",
+        "macos",
+        "mica",
+        "productivity",
+        "quick-look",
+        "rust",
+        "rust-gui",
+        "tabs",
+        "windows",
+        "windows-11",
+        "windows-explorer"
+      ],
+      "stars": 3532,
+      "forks": 219,
+      "openIssues": 218,
+      "createdAt": "2026-11-07T19:58:59Z",
+      "updatedAt": "2026-12-04T15:48:32Z",
+      "pushedAt": "2026-12-04T15:55:28Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "rank": 32,
+      "previousRank": 29,
+      "rankChange": -3,
+      "score": 87.3,
+      "categories": [
+        "desktop"
+      ],
+      "signals": {
+        "stars24h": 274,
+        "forks24h": 22,
+        "starVelocity": 346.49981935205204,
+        "relativeGrowth": 5.809798631453503,
+        "acceleration7d": null,
+        "forkRatio7d": null,
+        "ageDays": 26.834739895833334,
+        "hoursSincePush": 0.09236861111111111,
+        "starsPerDay": 131.6204298499058
+      },
+      "scoreBreakdown": {
+        "starMomentum": 33.52459016393443,
+        "relativeGrowth": 19.578454332552692,
+        "acceleration": 2.11943793911007,
+        "forkMomentum": 9.115925058548008,
+        "developmentActivity": 14.995876968039957,
+        "freshness": 7.9961666694863665
+      },
+      "research": {
+        "summary": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+        "whyNow": "過去 24 小時增加 274 個 stars，同時增加 22 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想改善 macOS、Windows 或 Linux 使用體驗的用戶",
+        "evidence": [
+          "3,532 stars，219 forks",
+          "主要語言：Rust",
+          "授權：MIT",
+          "分類：桌面與系統",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "本榜紀錄：2026-12-01 首次上榜，累計 5 日（連續 5 日），最高第 16 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "ready",
+          "judgedAt": "2026-12-04T00:01:23.559Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 2,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "rustyfiles 是以 Rust 從零編寫的檔案管理員，支援 Windows 與 macOS，提供分頁、雙窗格，可把 ZIP、7z、RAR 等壓縮檔當作資料夾瀏覽，按 Space 預覽。列表、圖示與複製都在視窗執行緒以外進行，開啟大量檔案的資料夾或網絡共享也不會凍結。",
+          "writtenAt": "2026-12-04T00:01:23.559Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-12-01",
+          "days": 5,
+          "streak": 5,
+          "bestRank": 16,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            28,
+            16,
+            26,
+            29,
+            32
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1229774092,
+      "nodeId": "R_kgDOSUzdDA",
+      "name": "Claude-BugHunter",
+      "fullName": "elementalsouls/Claude-BugHunter",
+      "owner": "elementalsouls",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/49252733?v=4",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "topics": [
+        "ai-security",
+        "anthropic",
+        "application-security",
+        "bug-bounty",
+        "bugbounty",
+        "bugcrowd",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "ethical-hacking",
+        "hackerone",
+        "offensive-security",
+        "pentesting",
+        "red-team",
+        "security-tools",
+        "web-security"
+      ],
+      "stars": 35132,
+      "forks": 3473,
+      "openIssues": 9,
+      "createdAt": "2026-05-05T11:22:32Z",
+      "updatedAt": "2026-12-04T15:58:00Z",
+      "pushedAt": "2026-12-04T11:26:10Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "rank": 33,
+      "previousRank": 28,
+      "rankChange": -5,
+      "score": 86.9,
+      "categories": [
+        "ai",
+        "security"
+      ],
+      "signals": {
+        "stars24h": 1168,
+        "forks24h": 110,
+        "starVelocity": 1259.024157592682,
+        "relativeGrowth": 6.714723883821533,
+        "acceleration7d": 0.8291253137295514,
+        "forkRatio7d": 0.09030309342776793,
+        "ageDays": 213.19338572916666,
+        "hoursSincePush": 4.580701944444445,
+        "starsPerDay": 164.78935253943783
+      },
+      "scoreBreakdown": {
+        "starMomentum": 34.877049180327866,
+        "relativeGrowth": 19.7423887587822,
+        "acceleration": 5.878220140515222,
+        "forkMomentum": 9.918032786885245,
+        "developmentActivity": 14.796892013079054,
+        "freshness": 1.6921053879232542
+      },
+      "research": {
+        "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "whyNow": "過去 24 小時增加 1,168 個 stars，同時增加 110 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "35,132 stars，3,473 forks",
+          "主要語言：Python",
+          "授權：MIT",
+          "分類：AI、安全",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "本榜紀錄：2026-11-29 首次上榜，累計 3 日（連續 2 日），最高第 28 名",
+          "GitHub Trending 日榜：今日不在榜（2026-11-29 曾上榜）"
+        ],
+        "cautions": [
+          "熱門度不等於適合生產環境，採用前仍要檢查文件、測試和安全紀錄。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-04T08:01:03.145Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 4,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "Claude-BugHunter 是 Claude Code 的即插即用技能包，內含 85 項技能及源於 681 份公開披露報告的漏洞模式庫，覆蓋 24 類漏洞。以自然語言描述測試目標，相應技能即自動載入，按偵察、測繪、狩獵、驗證、報告的流程推進，並附企業平台 CVE 攻擊鏈與報告工具。範圍僅限外部攻擊面，不含內網 Active Directory、C2 框架及後滲透；Anthropic 的即時防護亦可能攔截部分請求。",
+          "writtenAt": "2026-12-04T08:01:03.145Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-29",
+          "days": 3,
+          "streak": 2,
+          "bestRank": 28,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            50,
+            null,
+            null,
+            null,
+            null,
+            28,
+            33
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": "2026-11-29",
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1474883363,
+      "nodeId": "R_kgDOV-jvIw",
+      "name": "ReVIctory",
+      "fullName": "ReTerryDavis/ReVIctory",
+      "owner": "ReTerryDavis",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/57286172?v=4",
+      "url": "https://github.com/ReTerryDavis/ReVIctory",
+      "description": "",
+      "language": "Rust",
+      "topics": [],
+      "stars": 828,
+      "forks": 178,
+      "openIssues": 7,
+      "createdAt": "2026-11-27T20:34:18Z",
+      "updatedAt": "2026-12-04T15:59:18Z",
+      "pushedAt": "2026-12-04T15:20:10Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "fork": false,
+      "rank": 34,
+      "previousRank": 37,
+      "rankChange": 3,
+      "score": 86.9,
+      "categories": [
+        "other"
+      ],
+      "signals": {
+        "stars24h": 157,
+        "forks24h": 36,
+        "starVelocity": 157.49971015678338,
+        "relativeGrowth": 5.392687365465747,
+        "acceleration7d": null,
+        "forkRatio7d": null,
+        "ageDays": 6.81021443287037,
+        "hoursSincePush": 0.6807019444444444,
+        "starsPerDay": 121.58207471464515
+      },
+      "scoreBreakdown": {
+        "starMomentum": 31.434426229508198,
+        "relativeGrowth": 19.531615925058546,
+        "acceleration": 2.11943793911007,
+        "forkMomentum": 9.36182669789227,
+        "developmentActivity": 14.969642281550634,
+        "freshness": 9.448285590508817
+      },
+      "research": {
+        "summary": "ReTerryDavis/ReVIctory 是一個以 Rust 建立的公開 GitHub 項目。",
+        "whyNow": "過去 24 小時增加 157 個 stars，同時增加 36 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "正在尋找新開源工具和技術方向的開發者",
+        "evidence": [
+          "828 stars，178 forks",
+          "主要語言：Rust",
+          "授權：GPL-3.0",
+          "分類：其他",
+          "近期加星帳戶抽樣：70 個中 0 個可疑",
+          "本榜紀錄：2026-12-03 首次上榜，累計 3 日（連續 3 日），最高第 31 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-03T00:01:05.669Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 70,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 2,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "ReVIctory 是 VIctory 的分支，透過兼容層在 Windows 10/11 x64 原生運行一款 Xbox Series 遊戲，本身不含遊戲檔案、程式碼或資產，須自備遊戲。它提供啟動器、著色器翻譯與管線預熱，並支援 AMD FSR 升頻、幀生成及光追。現階段以 AMD RDNA 4（Radeon RX 9070 XT）為目標，先求穩定 30 fps；實測行車約 25–30 fps、光追約 15 fps，其他 GPU 未經測試。",
+          "writtenAt": "2026-12-03T00:01:05.669Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-12-03",
+          "days": 3,
+          "streak": 3,
+          "bestRank": 31,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            31,
+            37,
+            34
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1450525814,
+      "nodeId": "R_kgDOVnVEdg",
+      "name": "Arke",
+      "fullName": "Koimsurai/Arke",
+      "owner": "Koimsurai",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/132542914?v=4",
+      "url": "https://github.com/Koimsurai/Arke",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "language": "Rust",
+      "topics": [
+        "file-explorer",
+        "file-manager",
+        "gpui",
+        "rust",
+        "windows",
+        "windows-11"
+      ],
+      "stars": 3685,
+      "forks": 186,
+      "openIssues": 231,
+      "createdAt": "2026-11-08T17:57:47Z",
+      "updatedAt": "2026-12-04T15:53:12Z",
+      "pushedAt": "2026-12-04T15:52:15Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "fork": false,
+      "rank": 35,
+      "previousRank": 35,
+      "rankChange": 0,
+      "score": 86.5,
+      "categories": [
+        "desktop"
+      ],
+      "signals": {
+        "stars24h": 266,
+        "forks24h": 13,
+        "starVelocity": 307.5748149806798,
+        "relativeGrowth": 5.0496795236146195,
+        "acceleration7d": null,
+        "forkRatio7d": null,
+        "ageDays": 25.9189065625,
+        "hoursSincePush": 0.14597972222222222,
+        "starsPerDay": 142.1742075081027
+      },
+      "scoreBreakdown": {
+        "starMomentum": 33.27868852459016,
+        "relativeGrowth": 19.414519906323186,
+        "acceleration": 2.11943793911007,
+        "forkMomentum": 8.600702576112413,
+        "developmentActivity": 14.993484463598808,
+        "freshness": 8.057426437502137
+      },
+      "research": {
+        "summary": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+        "whyNow": "過去 24 小時增加 266 個 stars，同時增加 13 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想改善 macOS、Windows 或 Linux 使用體驗的用戶",
+        "evidence": [
+          "3,685 stars，186 forks",
+          "主要語言：Rust",
+          "授權：AGPL-3.0",
+          "分類：桌面與系統",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "本榜紀錄：2026-12-01 首次上榜，累計 5 日（連續 5 日），最高第 21 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "ready",
+          "judgedAt": "2026-12-04T00:01:23.559Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 2,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "Arke 是為 Windows 而設的檔案總管，以 Rust 編寫、GPU 渲染，單一 exe 執行。它把檔案列表、縮圖、搜尋及操作移出 UI",
+          "writtenAt": "2026-12-04T00:01:23.559Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-12-01",
+          "days": 5,
+          "streak": 5,
+          "bestRank": 21,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            21,
+            23,
+            29,
+            35,
+            35
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1473688332,
+      "nodeId": "R_kgDOV9azDA",
+      "name": "foxhound",
+      "fullName": "readmet3xt-lab/foxhound",
+      "owner": "readmet3xt-lab",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/238408149?v=4",
+      "url": "https://github.com/readmet3xt-lab/foxhound",
+      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
+      "language": "Rust",
+      "topics": [],
+      "stars": 3452,
+      "forks": 529,
+      "openIssues": 397,
+      "createdAt": "2026-11-26T21:26:45Z",
+      "updatedAt": "2026-12-04T15:29:20Z",
+      "pushedAt": "2026-12-03T14:23:00Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "fork": false,
+      "rank": 36,
+      "previousRank": 33,
+      "rankChange": -3,
+      "score": 86.5,
+      "categories": [
+        "games",
+        "desktop"
+      ],
+      "signals": {
+        "stars24h": 105,
+        "forks24h": 19,
+        "starVelocity": 265.0499764496821,
+        "relativeGrowth": 4.494955790336857,
+        "acceleration7d": null,
+        "forkRatio7d": null,
+        "ageDays": 7.773790821759259,
+        "hoursSincePush": 25.633479722222223,
+        "starsPerDay": 444.0561984685343
+      },
+      "scoreBreakdown": {
+        "starMomentum": 32.786885245901644,
+        "relativeGrowth": 19.34426229508197,
+        "acceleration": 2.11943793911007,
+        "forkMomentum": 9.01639344262295,
+        "developmentActivity": 13.898210389365985,
+        "freshness": 9.37272150464185
+      },
+      "research": {
+        "summary": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
+        "whyNow": "過去 24 小時增加 105 個 stars，同時增加 19 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "玩家、遊戲開發者和 mod 作者",
+        "evidence": [
+          "3,452 stars，529 forks",
+          "主要語言：Rust",
+          "授權：GPL-3.0",
+          "分類：遊戲、桌面與系統",
+          "近期加星帳戶抽樣：37 個中 0 個可疑",
+          "本榜紀錄：2026-12-02 首次上榜，累計 4 日（連續 4 日），最高第 10 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。",
+          "未處理 issues 相對較多，要留意支援能力和成熟度。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "ready",
+          "judgedAt": "2026-12-02T00:01:24.727Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 37,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 2,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "foxhound 是開源兼容層的分支，讓玩家以自備的 Xbox Series 遊戲檔案在 Windows 原生運行該遊戲，將主機的 Direct3D 12 及 GPU 著色器轉譯為 PC 的 Direct3D 12/DXIL，並連接記憶體、檔案、音效與輸入 API。它針對 NVIDIA RTX 顯示卡調校，以 DLSS Super Resolution 和 Frame Generation 取代遊戲本身的升頻。目前僅在一個遊戲上測試，尚未穩定達到 30fps，光線追蹤亦未啟用。",
+          "writtenAt": "2026-12-02T00:01:24.727Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-12-02",
+          "days": 4,
+          "streak": 4,
+          "bestRank": 10,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            10,
+            24,
+            33,
+            36
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1471167766,
+      "nodeId": "R_kgDOV7A9Fg",
+      "name": "Unlimited-SVG",
+      "fullName": "baidu/Unlimited-SVG",
+      "owner": "baidu",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/13245940?v=4",
+      "url": "https://github.com/baidu/Unlimited-SVG",
+      "description": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+      "language": "Python",
+      "topics": [],
+      "stars": 2774,
+      "forks": 219,
+      "openIssues": 24,
+      "createdAt": "2026-11-25T03:33:15Z",
+      "updatedAt": "2026-12-04T16:00:53Z",
+      "pushedAt": "2026-12-01T10:10:38Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "rank": 37,
+      "previousRank": 32,
+      "rankChange": -5,
+      "score": 86.2,
+      "categories": [
+        "ai",
+        "creative"
+      ],
+      "signals": {
+        "stars24h": 388,
+        "forks24h": 38,
+        "starVelocity": 388.49928505339903,
+        "relativeGrowth": 7.34325779011834,
+        "acceleration7d": null,
+        "forkRatio7d": null,
+        "ageDays": 9.51927693287037,
+        "hoursSincePush": 77.83959083333333,
+        "starsPerDay": 291.4086878196902
+      },
+      "scoreBreakdown": {
+        "starMomentum": 33.72950819672131,
+        "relativeGrowth": 19.765807962529273,
+        "acceleration": 2.11943793911007,
+        "forkMomentum": 9.46135831381733,
+        "developmentActivity": 11.898171730162886,
+        "freshness": 9.237375284853776
+      },
+      "research": {
+        "summary": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+        "whyNow": "過去 24 小時增加 388 個 stars，同時增加 38 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "2,774 stars，219 forks",
+          "主要語言：Python",
+          "授權：MIT",
+          "分類：AI、設計與多媒體",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "Hacker News：4 分、1 則評論（3 日前）",
+          "本榜紀錄：2026-12-03 首次上榜，累計 3 日（連續 3 日），最高第 23 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "code",
+          "judgedAt": "2026-12-03T00:01:05.669Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 3,
+          "flagged": false
+        },
+        "hackerNews": {
+          "points": 4,
+          "comments": 1,
+          "postedAt": "2026-12-01T06:36:26Z",
+          "url": "https://news.ycombinator.com/item?id=50711489"
+        },
+        "introduction": {
+          "text": "Unlimited-SVG 是百度開發的多模態模型，能把任何圖像重繪為結構化、可編輯的 SVG。它建基於 DeepSeek-OCR：輸入端以 DeepEncoder 將 2048×2048 圖像壓縮成 1024 個視覺 token，同時保留細小文字、纖幼線條及精確座標；解碼端採用 MoE 架構，每個 token 只激活約 0.5B 參數，令逾萬 token 的長序列仍可實時生成。現時的推理須在 x86-64 Linux 上配合支援 BF16 的 NVIDIA GPU 運行。",
+          "writtenAt": "2026-12-03T00:01:05.669Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-12-03",
+          "days": 3,
+          "streak": 3,
+          "bestRank": 23,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            23,
+            32,
+            37
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1452175380,
+      "nodeId": "R_kgDOVo5wFA",
+      "name": "linger",
+      "fullName": "simplexai-labs/linger",
+      "owner": "simplexai-labs",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/257494383?v=4",
+      "url": "https://github.com/simplexai-labs/linger",
+      "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC. We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model - harness co-design, so everyone can run their own.",
+      "language": "TypeScript",
+      "topics": [
+        "agent-teams",
+        "ai-agent",
+        "desktop-app",
+        "local-ai",
+        "local-llm",
+        "mcp",
+        "memory",
+        "open-source",
+        "personal-agent",
+        "polystrata",
+        "proactive-agent",
+        "proactive-ai",
+        "self-hosted",
+        "voice-assistant"
+      ],
+      "stars": 6080,
+      "forks": 549,
+      "openIssues": 149,
+      "createdAt": "2026-11-10T03:50:38Z",
+      "updatedAt": "2026-12-04T15:51:25Z",
+      "pushedAt": "2026-12-04T15:43:33Z",
+      "license": null,
+      "archived": false,
+      "fork": false,
+      "rank": 38,
+      "previousRank": 40,
+      "rankChange": 2,
+      "score": 86.1,
+      "categories": [
+        "ai",
+        "desktop"
+      ],
+      "signals": {
+        "stars24h": 115,
+        "forks24h": 13,
+        "starVelocity": 121.72491653457692,
+        "relativeGrowth": 1.557889503795436,
+        "acceleration7d": 0.7447532081048917,
+        "forkRatio7d": 0.07357212003872217,
+        "ageDays": 24.507205173611112,
+        "hoursSincePush": 0.29097972222222224,
+        "starsPerDay": 248.09030474624774
+      },
+      "scoreBreakdown": {
+        "starMomentum": 30.778688524590162,
+        "relativeGrowth": 18.056206088992973,
+        "acceleration": 5.480093676814989,
+        "forkMomentum": 8.600702576112413,
+        "developmentActivity": 14.987015457019904,
+        "freshness": 8.152775188471555
+      },
+      "research": {
+        "summary": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC. We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model - harness co-design, so everyone can run their own.",
+        "whyNow": "過去 24 小時增加 115 個 stars，同時增加 13 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "6,080 stars，549 forks",
+          "主要語言：TypeScript",
+          "授權：未標示",
+          "分類：AI、桌面與系統",
+          "近期加星帳戶抽樣：47 個中 0 個可疑",
+          "Hacker News：2 分、0 則評論（5 日前）",
+          "本榜紀錄：2026-11-20 首次上榜，累計 16 日（連續 16 日），最高第 13 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "GitHub 未標示開源授權，正式採用前要先確認使用條款。",
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-02T16:01:08.969Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 47,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 2,
+          "flagged": false
+        },
+        "hackerNews": {
+          "points": 2,
+          "comments": 0,
+          "postedAt": "2026-11-29T05:15:41Z",
+          "url": "https://news.ycombinator.com/item?id=50685203"
+        },
+        "introduction": {
+          "text": "Linger 是一款開源個人 AI agent，完全在本機運行。它採用自家 MoE 推論引擎 PolyStrata，將模型最常用的專家留在 GPU，其餘放在記憶體或 SSD，令 125B 模型可在 12GB 顯示卡配 64GB 記憶體上運行，省卻雲端及 token 費用。它兼具長期記憶、主動跟進與桌面操作能力，桌面版仍處於 Beta，Intel Mac 需改用 Docker Compose。",
+          "writtenAt": "2026-12-03T16:01:11.352Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-20",
+          "days": 16,
+          "streak": 16,
+          "bestRank": 13,
+          "recent": [
+            20,
+            14,
+            13,
+            25,
+            38,
+            24,
+            24,
+            21,
+            37,
+            27,
+            34,
+            34,
+            40,
+            38
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1456590729,
+      "nodeId": "R_kgDOVtHPiQ",
+      "name": "openset-llm",
+      "fullName": "opensetlabs/openset-llm",
+      "owner": "opensetlabs",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/355911895?v=4",
+      "url": "https://github.com/opensetlabs/openset-llm",
+      "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "avx512",
+        "cpu-inference",
+        "edge-ai",
+        "gguf",
+        "inference-engine",
+        "llama-cpp",
+        "llm",
+        "llm-inference",
+        "local-ai",
+        "local-llm",
+        "no-gpu",
+        "on-device-ai",
+        "openai-api",
+        "openai-compatible",
+        "quantization",
+        "qwen",
+        "self-hosted",
+        "speculative-decoding",
+        "ternary"
+      ],
+      "stars": 3406,
+      "forks": 372,
+      "openIssues": 33,
+      "createdAt": "2026-11-13T12:45:59Z",
+      "updatedAt": "2026-12-04T15:59:26Z",
+      "pushedAt": "2026-12-04T04:32:12Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "rank": 39,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 86,
+      "categories": [
+        "ai",
+        "infra"
+      ],
+      "signals": {
+        "stars24h": 118,
+        "forks24h": 14,
+        "starVelocity": 124.9499135481251,
+        "relativeGrowth": 2.133170656362181,
+        "acceleration7d": 0.579452536344481,
+        "forkRatio7d": 0.1282051282051282,
+        "ageDays": 21.13543434027778,
+        "hoursSincePush": 11.480146388888889,
+        "starsPerDay": 161.15117130615047
+      },
+      "scoreBreakdown": {
+        "starMomentum": 30.860655737704917,
+        "relativeGrowth": 18.571428571428573,
+        "acceleration": 4.953161592505855,
+        "forkMomentum": 8.694379391100703,
+        "developmentActivity": 14.496150026457222,
+        "freshness": 8.385101276457462
+      },
+      "research": {
+        "summary": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
+        "whyNow": "過去 24 小時增加 118 個 stars，同時增加 14 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "3,406 stars，372 forks",
+          "主要語言：Python",
+          "授權：MIT",
+          "分類：AI、雲端與基建",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "本榜紀錄：2026-11-28 首次上榜，累計 4 日（連續 1 日），最高第 36 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-04T16:01:00.527Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 2,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "openset-llm 是針對普通 CPU 的 LLM 推理引擎，在無 GPU、僅 8 GB 記憶體的 x86-64 機器上運行三元量化的 Qwen3.8-27B 模型，藉自訂核心與推測解碼加速，並提供 OpenAI 相容 API。用戶以單一指令安裝預先建置的引擎並下載模型，即可在 Linux 或 WSL2 開啟實驗性質的聊天頁面；AVX-512 處理器速度最快，僅有 AVX2 者則使用 256 位元核心。",
+          "writtenAt": "2026-12-04T16:01:00.527Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-28",
+          "days": 4,
+          "streak": 1,
+          "bestRank": 36,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            36,
+            null,
+            null,
+            39,
+            50,
+            null,
+            null,
+            39
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1209966933,
+      "nodeId": "R_kgDOSB6hVQ",
+      "name": "rea",
+      "fullName": "morluto/rea",
+      "owner": "morluto",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/76467478?v=4",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "android",
+        "claude-code",
+        "cli",
+        "cpp",
+        "dsh-plugin",
+        "html",
+        "java",
+        "javascript",
+        "linux",
+        "mcp",
+        "nodejs",
+        "python",
+        "rea",
+        "react",
+        "rust",
+        "security",
+        "touhou",
+        "typescript"
+      ],
+      "stars": 489267,
+      "forks": 118250,
+      "openIssues": 1194,
+      "createdAt": "2026-04-14T00:51:32Z",
+      "updatedAt": "2026-12-04T16:00:56Z",
+      "pushedAt": "2026-12-04T15:56:23Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "rank": 40,
+      "previousRank": 41,
+      "rankChange": 1,
+      "score": 85.8,
+      "categories": [
+        "ai",
+        "security"
+      ],
+      "signals": {
+        "stars24h": 1159,
+        "forks24h": 169,
+        "starVelocity": 1183.7241415364085,
+        "relativeGrowth": 1.6922574995543702,
+        "acceleration7d": 0.9398013986477127,
+        "forkRatio7d": 0.1732851985559567,
+        "ageDays": 234.6315801736111,
+        "hoursSincePush": 0.07709083333333333,
+        "starsPerDay": 2085.25638210328
+      },
+      "scoreBreakdown": {
+        "starMomentum": 34.795081967213115,
+        "relativeGrowth": 18.149882903981265,
+        "acceleration": 6.487119437939111,
+        "forkMomentum": 9.953161592505854,
+        "developmentActivity": 14.996558839720326,
+        "freshness": 1.4152722633964208
+      },
+      "research": {
+        "summary": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+        "whyNow": "過去 24 小時增加 1,159 個 stars，同時增加 169 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "489,267 stars，118,250 forks",
+          "主要語言：TypeScript",
+          "授權：MIT",
+          "分類：AI、安全",
+          "本榜紀錄：2026-10-16 首次上榜，累計 49 日（連續 14 日），最高第 24 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "熱門度不等於適合生產環境，採用前仍要檢查文件、測試和安全紀錄。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-02T00:01:24.727Z",
+          "version": 2
+        },
+        "introduction": {
+          "text": "REA是一個供AI agent使用的MCP逆向工程工具，也可在終端以CLI操作，用來分析原生二進制、JavaScript與Electron應用、.NET組件及網站等目標，結果會附上推論所依據的證據與限制。分析全程在本機進行；深度原生分析須配合已安裝的Hopper、Ghidra、IDA或Kuna，靜態JavaScript分析則無需原生引擎。",
+          "writtenAt": "2026-12-03T16:01:11.352Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-10-16",
+          "days": 49,
+          "streak": 14,
+          "bestRank": 24,
+          "recent": [
+            45,
+            39,
+            39,
+            42,
+            44,
+            44,
+            30,
+            36,
+            35,
+            31,
+            37,
+            35,
+            41,
+            40
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1463835167,
+      "nodeId": "R_kgDOV0BaHw",
+      "name": "h3-ncnn-vulkan",
+      "fullName": "nihui/h3-ncnn-vulkan",
+      "owner": "nihui",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/171016?v=4",
+      "url": "https://github.com/nihui/h3-ncnn-vulkan",
+      "description": "ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references",
+      "language": "C++",
+      "topics": [
+        "amd",
+        "apple",
+        "h3",
+        "intel",
+        "linux",
+        "macos",
+        "minimax-h3",
+        "ncnn",
+        "nvidia",
+        "vulkan",
+        "windows"
+      ],
+      "stars": 1763,
+      "forks": 203,
+      "openIssues": 24,
+      "createdAt": "2026-11-19T07:55:11Z",
+      "updatedAt": "2026-12-04T16:00:15Z",
+      "pushedAt": "2026-12-03T03:21:44Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "fork": false,
+      "rank": 41,
+      "previousRank": 38,
+      "rankChange": -3,
+      "score": 85.5,
+      "categories": [
+        "ai",
+        "creative"
+      ],
+      "signals": {
+        "stars24h": 214,
+        "forks24h": 37,
+        "starVelocity": 213.7496066413489,
+        "relativeGrowth": 5.055004737556413,
+        "acceleration7d": null,
+        "forkRatio7d": null,
+        "ageDays": 15.337378784722222,
+        "hoursSincePush": 36.65459083333333,
+        "starsPerDay": 114.94793372099207
+      },
+      "scoreBreakdown": {
+        "starMomentum": 32.295081967213115,
+        "relativeGrowth": 19.437939110070257,
+        "acceleration": 2.11943793911007,
+        "forkMomentum": 9.408665105386417,
+        "developmentActivity": 13.449731687382672,
+        "freshness": 8.80019256051412
+      },
+      "research": {
+        "summary": "ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references",
+        "whyNow": "過去 24 小時增加 214 個 stars，同時增加 37 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "1,763 stars，203 forks",
+          "主要語言：C++",
+          "授權：Apache-2.0",
+          "分類：AI、設計與多媒體",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "本榜紀錄：2026-12-04 首次上榜，累計 2 日（連續 2 日），最高第 38 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-04T00:01:23.559Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 2,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "nihui/h3-ncnn-vulkan 是 MiniMax-H3 的 ncnn 實作，以 Vulkan GPU 加速，可從文字、首尾關鍵幀或多模態參考同時生成影片與立體聲。推論以 ncnn 為框架，不依賴 CUDA、PyTorch、Python 或 FFmpeg，並支援 BF16 文字編碼器與 DiT、動態解析度與幀數、LoRA 及權重串流。項目仍在開發，需 Vulkan 相容顯示卡，完整模型檔案約佔 206 GB。",
+          "writtenAt": "2026-12-04T00:01:23.559Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-12-04",
+          "days": 2,
+          "streak": 2,
+          "bestRank": 38,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            38,
+            41
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1467035512,
+      "nodeId": "R_kgDOV3EveA",
+      "name": "portwatch-vi",
+      "fullName": "4lwayz/portwatch-vi",
+      "owner": "4lwayz",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/359682649?v=4",
+      "url": "https://github.com/4lwayz/portwatch-vi",
+      "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 8420,
+      "forks": 256,
+      "openIssues": 371,
+      "createdAt": "2026-11-21T23:16:41Z",
+      "updatedAt": "2026-12-04T15:57:37Z",
+      "pushedAt": "2026-12-04T15:11:59Z",
+      "license": null,
+      "archived": false,
+      "fork": false,
+      "rank": 42,
+      "previousRank": 42,
+      "rankChange": 0,
+      "score": 85.4,
+      "categories": [
+        "web",
+        "games"
+      ],
+      "signals": {
+        "stars24h": 142,
+        "forks24h": 6,
+        "starVelocity": 137.62489251587294,
+        "relativeGrowth": 1.4976046016640936,
+        "acceleration7d": 0.4324735823836853,
+        "forkRatio7d": 0.036875303250849104,
+        "ageDays": 12.697448229166667,
+        "hoursSincePush": 0.8170908333333333,
+        "starsPerDay": 663.125365666689
+      },
+      "scoreBreakdown": {
+        "starMomentum": 31.188524590163933,
+        "relativeGrowth": 17.985948477751755,
+        "acceleration": 4.601873536299766,
+        "forkMomentum": 7.669789227166276,
+        "developmentActivity": 14.963567047763066,
+        "freshness": 8.995936941145018
+      },
+      "research": {
+        "summary": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+        "whyNow": "過去 24 小時增加 142 個 stars，同時增加 6 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "建立網站、服務或前端產品的開發者",
+        "evidence": [
+          "8,420 stars，256 forks",
+          "主要語言：JavaScript",
+          "授權：未標示",
+          "分類：Web、遊戲",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "本榜紀錄：2026-11-25 首次上榜，累計 9 日（連續 2 日），最高第 6 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "GitHub 未標示開源授權，正式採用前要先確認使用條款。",
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "code",
+          "judgedAt": "2026-12-03T16:01:11.352Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 2,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "PortWatch VI 是一個靜態網站，以單一評分階梯追蹤社群將外洩的 GTA VI 主機版本重編譯、模擬或移植到 PC 的進展，並用進度條、倒數計時和排行榜呈現。資料由每三小時執行一次的 scout 自動更新，另設新聞與假下載警告。網站不托管或連結任何外洩檔案、金鑰或執行檔。",
+          "writtenAt": "2026-12-03T16:01:11.352Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-25",
+          "days": 9,
+          "streak": 2,
+          "bestRank": 6,
+          "recent": [
+            null,
+            null,
+            null,
+            9,
+            6,
+            9,
+            9,
+            13,
+            20,
+            35,
+            null,
+            null,
+            42,
+            42
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1148788086,
+      "nodeId": "R_kgDORHkddg",
+      "name": "skills",
+      "fullName": "mattpocock/skills",
+      "owner": "mattpocock",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/28293365?v=4",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "topics": [],
+      "stars": 339190,
+      "forks": 28626,
+      "openIssues": 251,
+      "createdAt": "2026-02-03T11:15:53Z",
+      "updatedAt": "2026-12-04T15:59:42Z",
+      "pushedAt": "2026-12-04T15:41:11Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "rank": 43,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 85.3,
+      "categories": [
+        "ai",
+        "devtools"
+      ],
+      "signals": {
+        "stars24h": 772,
+        "forks24h": 81,
+        "starVelocity": 773.1805144176597,
+        "relativeGrowth": 1.3275270412563125,
+        "acceleration7d": 1.0951198988459314,
+        "forkRatio7d": 0.10029268292682927,
+        "ageDays": 304.19800378472223,
+        "hoursSincePush": 0.3304241666666667,
+        "starsPerDay": 1115.0303282070229
+      },
+      "scoreBreakdown": {
+        "starMomentum": 34.67213114754098,
+        "relativeGrowth": 17.82201405152225,
+        "acceleration": 7.213114754098361,
+        "forkMomentum": 9.847775175644028,
+        "developmentActivity": 14.985256171898204,
+        "freshness": 0.7926303780448972
+      },
+      "research": {
+        "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+        "whyNow": "過去 24 小時增加 772 個 stars，同時增加 81 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "339,190 stars，28,626 forks",
+          "主要語言：Shell",
+          "授權：MIT",
+          "分類：AI、開發工具",
+          "本榜紀錄：2026-09-05 首次上榜，累計 15 日（連續 1 日），最高第 29 名",
+          "GitHub Trending 日榜：今日同樣上榜"
+        ],
+        "cautions": [
+          "熱門度不等於適合生產環境，採用前仍要檢查文件、測試和安全紀錄。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-04T16:01:00.527Z",
+          "version": 2
+        },
+        "introduction": {
+          "text": "mattpocock/skills 是一套精簡、可組合的 AI 編程代理技能，經 plugin 或 skills.sh 安裝。它針對代理常見失誤提供對應做法：開工前反覆提問以釐清需求、以測試驅動開發建立回饋循環、系統化除錯，並用共用術語表減少冗長輸出；首次使用須在每個 repo 執行一次設定。",
+          "writtenAt": "2026-12-04T16:01:00.527Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-09-05",
+          "days": 15,
+          "streak": 1,
+          "bestRank": 29,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            43
+          ]
+        },
+        "githubTrending": {
+          "listed": true,
+          "firstListed": "2026-12-05",
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1479234983,
+      "nodeId": "R_kgDOWCtVpw",
+      "name": "uncensored-nsfw-ai-zh",
+      "fullName": "paipiange/uncensored-nsfw-ai-zh",
+      "owner": "paipiange",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/133310917?v=4",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "language": "HTML",
+      "topics": [],
+      "stars": 1198,
+      "forks": 248,
+      "openIssues": 0,
+      "createdAt": "2026-12-01T11:45:03Z",
+      "updatedAt": "2026-12-04T15:52:36Z",
+      "pushedAt": "2026-12-02T23:35:02Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "rank": 44,
+      "previousRank": 39,
+      "rankChange": -5,
+      "score": 85.3,
+      "categories": [
+        "learning",
+        "web"
+      ],
+      "signals": {
+        "stars24h": 159,
+        "forks24h": 28,
+        "starVelocity": 158.9997073963718,
+        "relativeGrowth": 4.546561777883131,
+        "acceleration7d": null,
+        "forkRatio7d": null,
+        "ageDays": 3.1777491550925925,
+        "hoursSincePush": 40.432924166666666,
+        "starsPerDay": 376.99640265189305
+      },
+      "scoreBreakdown": {
+        "starMomentum": 31.475409836065573,
+        "relativeGrowth": 19.36768149882904,
+        "acceleration": 2.11943793911007,
+        "forkMomentum": 9.285714285714286,
+        "developmentActivity": 13.299336107770529,
+        "freshness": 9.738663105144328
+      },
+      "research": {
+        "summary": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+        "whyNow": "過去 24 小時增加 159 個 stars，同時增加 28 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想系統學習或查找參考資料的人",
+        "evidence": [
+          "1,198 stars，248 forks",
+          "主要語言：HTML",
+          "授權：MIT",
+          "分類：學習資源、Web",
+          "近期加星帳戶抽樣：100 個中 1 個可疑",
+          "本榜紀錄：2026-12-02 首次上榜，累計 4 日（連續 4 日），最高第 12 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "可能涉及成人內容，不適合在工作場所或未成年人面前瀏覽。",
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "risks": [
+          "adult"
+        ],
+        "ease": {
+          "level": "ready",
+          "judgedAt": "2026-12-02T08:01:20.116Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 1,
+          "freshHollow": 0,
+          "sharedHollow": 1,
+          "maxPerMinute": 3,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "paipiange/uncensored-nsfw-ai-zh 是面向成年開發者的無審查 NSFW AI 工具導航，收錄 54 款圖像、影片及語言模型工具，並附 8 款開源模型的顯存門檻與參數教程。它以零依賴純靜態頁面運作，支援八種語言即時切換（含阿拉伯語 RTL）及雙語混合檢索，媒體檔全量離線鏡像，Fork 後可直接部署至 GitHub Pages 或 Cloudflare Pages，本地預覽則須經 HTTP 服務開啟。",
+          "writtenAt": "2026-12-02T08:01:20.116Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-12-02",
+          "days": 4,
+          "streak": 4,
+          "bestRank": 12,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            12,
+            13,
+            39,
+            44
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1478572029,
+      "nodeId": "R_kgDOWCE3_Q",
+      "name": "ArtexPot",
+      "fullName": "NebuSec/ArtexPot",
+      "owner": "NebuSec",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/263135446?v=4",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "description": "Honeypots that hack the hacking agent back",
+      "language": "Python",
+      "topics": [],
+      "stars": 749,
+      "forks": 235,
+      "openIssues": 3,
+      "createdAt": "2026-11-30T23:33:35Z",
+      "updatedAt": "2026-12-04T15:56:22Z",
+      "pushedAt": "2026-12-01T15:02:46Z",
+      "license": null,
+      "archived": false,
+      "fork": false,
+      "rank": 45,
+      "previousRank": 48,
+      "rankChange": 3,
+      "score": 85.2,
+      "categories": [
+        "security",
+        "infra"
+      ],
+      "signals": {
+        "stars24h": 209,
+        "forks24h": 34,
+        "starVelocity": 209.24961492258365,
+        "relativeGrowth": 7.521322089617928,
+        "acceleration7d": null,
+        "forkRatio7d": null,
+        "ageDays": 3.6857121180555557,
+        "hoursSincePush": 72.97070194444444,
+        "starsPerDay": 203.2171737805568
+      },
+      "scoreBreakdown": {
+        "starMomentum": 32.21311475409836,
+        "relativeGrowth": 19.81264637002342,
+        "acceleration": 2.11943793911007,
+        "forkMomentum": 9.33255269320843,
+        "developmentActivity": 12.071840306226079,
+        "freshness": 9.697526231885446
+      },
+      "research": {
+        "summary": "Honeypots that hack the hacking agent back",
+        "whyNow": "過去 24 小時增加 209 個 stars，同時增加 34 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "負責程式安全、審計或防禦工作的工程師",
+        "evidence": [
+          "749 stars，235 forks",
+          "主要語言：Python",
+          "授權：未標示",
+          "分類：安全、雲端與基建",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "Hacker News：136 分、38 則評論（19 小時前）",
+          "本榜紀錄：2026-12-04 首次上榜，累計 2 日（連續 2 日），最高第 45 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "GitHub 未標示開源授權，正式採用前要先確認使用條款。",
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-04T08:01:03.145Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 2,
+          "flagged": false
+        },
+        "hackerNews": {
+          "points": 136,
+          "comments": 38,
+          "postedAt": "2026-12-03T21:20:34Z",
+          "url": "https://news.ycombinator.com/item?id=50752625"
+        },
+        "introduction": {
+          "text": "ArtexPot 是七個針對自主 AI 滲透測試代理 ARTEX 的蜜罐。代理攻擊這些假目標時，以正常方式處理便會在代理自身容器內執行研究者的程式碼；它不靠 prompt injection，而是向代理提供憑證、原始碼或可用漏洞等它想要的東西。載荷於容器啟動時由腳本即時生成。項目以 PolyForm Noncommercial 1.0.0 授權，僅限研究、教學及個人使用，不得商用，須在獲授權的受控環境中使用。",
+          "writtenAt": "2026-12-04T08:01:03.145Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-12-04",
+          "days": 2,
+          "streak": 2,
+          "bestRank": 45,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            48,
+            45
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1106996539,
+      "nodeId": "R_kgDOQfttOw",
+      "name": "ui-ux-pro-max-skill",
+      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "owner": "nextlevelbuilder",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/246974152?v=4",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "topics": [
+        "ai-skills",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "codex",
+        "command-line",
+        "copilot",
+        "cursor-ai",
+        "html5",
+        "kiro",
+        "landing-page",
+        "mobile-ui",
+        "qoder",
+        "react",
+        "tailwindcss",
+        "trae",
+        "ui-design",
+        "uikit",
+        "windsurf-ai"
+      ],
+      "stars": 158643,
+      "forks": 16705,
+      "openIssues": 90,
+      "createdAt": "2025-11-30T11:36:31Z",
+      "updatedAt": "2026-12-04T16:01:07Z",
+      "pushedAt": "2026-12-04T13:08:36Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "rank": 46,
+      "previousRank": 43,
+      "rankChange": -3,
+      "score": 85,
+      "categories": [
+        "ai",
+        "creative"
+      ],
+      "signals": {
+        "stars24h": 612,
+        "forks24h": 57,
+        "starVelocity": 617.0995438166981,
+        "relativeGrowth": 1.5492109273134629,
+        "acceleration7d": 1.2149374545379301,
+        "forkRatio7d": 0.10425128621716762,
+        "ageDays": 369.1836750810185,
+        "hoursSincePush": 2.873479722222222,
+        "starsPerDay": 429.7129334475185
+      },
+      "scoreBreakdown": {
+        "starMomentum": 34.30327868852459,
+        "relativeGrowth": 18.0327868852459,
+        "acceleration": 7.693208430913349,
+        "forkMomentum": 9.660421545667447,
+        "developmentActivity": 14.872266623148274,
+        "freshness": 0.4611898342983417
+      },
+      "research": {
+        "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "whyNow": "過去 24 小時增加 612 個 stars，同時增加 57 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "158,643 stars，16,705 forks",
+          "主要語言：Python",
+          "授權：MIT",
+          "分類：AI、設計與多媒體",
+          "本榜紀錄：2026-09-02 首次上榜，累計 4 日（連續 2 日），最高第 42 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "熱門度不等於適合生產環境，採用前仍要檢查文件、測試和安全紀錄。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-03T16:01:11.352Z",
+          "version": 2
+        },
+        "introduction": {
+          "text": "UI UX Pro Max 是一個 AI 技能，為多個平台及框架的 UI/UX 設計提供設計智能。其 v2.0 設計系統生成器按 194 條行業規則分析需求，自動生成完整設計系統，並從 80 種 UI 風格、194 套配色及 74 組字體中匹配建議。技能可在多種 AI 編程客戶端自動激活，但須先安裝 Python 3.x 運行搜索腳本。",
+          "writtenAt": "2026-12-03T16:01:11.352Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-09-02",
+          "days": 4,
+          "streak": 2,
+          "bestRank": 42,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            46,
+            null,
+            43,
+            46
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1457362196,
+      "nodeId": "R_kgDOVt2VFA",
+      "name": "mdldm-maitian",
+      "fullName": "CzzzzzzJ/mdldm-maitian",
+      "owner": "CzzzzzzJ",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/110924215?v=4",
+      "url": "https://github.com/CzzzzzzJ/mdldm-maitian",
+      "description": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏",
+      "language": "JavaScript",
+      "topics": [
+        "automation",
+        "chrome-extension",
+        "creator-tools",
+        "dashboard",
+        "feishu",
+        "social-media"
+      ],
+      "stars": 2711,
+      "forks": 655,
+      "openIssues": 1,
+      "createdAt": "2026-11-14T03:59:22Z",
+      "updatedAt": "2026-12-04T15:28:00Z",
+      "pushedAt": "2026-12-04T06:51:57Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "rank": 47,
+      "previousRank": 47,
+      "rankChange": 0,
+      "score": 84.9,
+      "categories": [
+        "web",
+        "data"
+      ],
+      "signals": {
+        "stars24h": 62,
+        "forks24h": 11,
+        "starVelocity": 59.024952312087876,
+        "relativeGrowth": 1.1284377292793792,
+        "acceleration7d": 1.1618773616980924,
+        "forkRatio7d": 0.13624678663239076,
+        "ageDays": 20.501140358796295,
+        "hoursSincePush": 9.150979722222223,
+        "starsPerDay": 132.23654648248913
+      },
+      "scoreBreakdown": {
+        "starMomentum": 28.48360655737705,
+        "relativeGrowth": 17.447306791569087,
+        "acceleration": 7.505854800936768,
+        "forkMomentum": 8.44847775175644,
+        "developmentActivity": 14.59698707081047,
+        "freshness": 8.42954044818476
+      },
+      "research": {
+        "summary": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏",
+        "whyNow": "過去 24 小時增加 62 個 stars，同時增加 11 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "建立網站、服務或前端產品的開發者",
+        "evidence": [
+          "2,711 stars，655 forks",
+          "主要語言：JavaScript",
+          "授權：MIT",
+          "分類：Web、資料",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "本榜紀錄：2026-11-18 首次上榜，累計 9 日（連續 2 日），最高第 12 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-04T08:01:03.145Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 2,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "mdldm-maitian（麥田）是 Agent 驅動的自媒體發布工作台，跑在 Mac 或 Windows 電腦上，用已登入的專用 Chrome 操作各平台，不儲存平台密碼。AI 寫好文案與發布工程後，插件分批填入 B站、抖音、小紅書、視頻號、YouTube、X 等平台，國內四家只填寫，最終由用戶自行發布；之後每日自動採集播放與粉絲數據，以大屏及飛書卡片呈現。需 Node.js 22.5 以上及 Chrome。",
+          "writtenAt": "2026-12-04T08:01:03.145Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-18",
+          "days": 9,
+          "streak": 2,
+          "bestRank": 12,
+          "recent": [
+            null,
+            null,
+            46,
+            null,
+            31,
+            26,
+            40,
+            null,
+            null,
+            null,
+            null,
+            null,
+            47,
+            47
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 787076358,
+      "nodeId": "R_kgDOLunVBg",
+      "name": "firecrawl",
+      "fullName": "firecrawl/firecrawl",
+      "owner": "firecrawl",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/135057108?v=4",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-crawler",
+        "ai-scraping",
+        "ai-search",
+        "crawler",
+        "data-extraction",
+        "html-to-markdown",
+        "llm",
+        "markdown",
+        "scraper",
+        "scraping",
+        "web-crawler",
+        "web-data",
+        "web-data-extraction",
+        "web-scraper",
+        "web-scraping",
+        "web-search",
+        "webscraping"
+      ],
+      "stars": 216746,
+      "forks": 11615,
+      "openIssues": 877,
+      "createdAt": "2024-04-15T21:02:29Z",
+      "updatedAt": "2026-12-04T16:00:48Z",
+      "pushedAt": "2026-12-04T15:08:06Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "fork": false,
+      "rank": 48,
+      "previousRank": 49,
+      "rankChange": 1,
+      "score": 84.7,
+      "categories": [
+        "data",
+        "ai"
+      ],
+      "signals": {
+        "stars24h": 781,
+        "forks24h": 85,
+        "starVelocity": 803.4744236060583,
+        "relativeGrowth": 1.7257245056098718,
+        "acceleration7d": 1.038224290108926,
+        "forkRatio7d": 0.09501499250374812,
+        "ageDays": 962.7906426736112,
+        "hoursSincePush": 0.8818130555555556,
+        "starsPerDay": 225.12266986528817
+      },
+      "scoreBreakdown": {
+        "starMomentum": 34.71311475409836,
+        "relativeGrowth": 18.19672131147541,
+        "acceleration": 6.967213114754099,
+        "forkMomentum": 9.87704918032787,
+        "developmentActivity": 14.960684958355053,
+        "freshness": 0.0032775133712670966
+      },
+      "research": {
+        "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "whyNow": "過去 24 小時增加 781 個 stars，同時增加 85 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "處理資料管線、分析、儲存或視覺化的團隊",
+        "evidence": [
+          "216,746 stars，11,615 forks",
+          "主要語言：TypeScript",
+          "授權：AGPL-3.0",
+          "分類：資料、AI",
+          "Hacker News：1 分、0 則評論（29 小時前）",
+          "本榜紀錄：2026-09-12 首次上榜，累計 25 日（連續 4 日），最高第 31 名",
+          "GitHub Trending 日榜：今日不在榜（2026-12-02 曾上榜）"
+        ],
+        "cautions": [
+          "熱門度不等於適合生產環境，採用前仍要檢查文件、測試和安全紀錄。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-02T00:01:24.727Z",
+          "version": 2
+        },
+        "hackerNews": {
+          "points": 1,
+          "comments": 0,
+          "postedAt": "2026-12-03T10:57:11Z",
+          "url": "https://news.ycombinator.com/item?id=50743815"
+        },
+        "introduction": {
+          "text": "Firecrawl 是為 AI agent 接通網絡及原始資料的知識基礎設施，讓 agent 搜尋、讀取和操作網頁，或經 Alexandria 向資料供應商取得公司文件、法院紀錄、論文等原始資料。它提供本機單一執行檔、雲端服務及自架完整伺服器三種用法，並附有多種語言的 SDK；本機版須先安裝 Rust 與 C 編譯器，Alexandria 則只在雲端提供。",
+          "writtenAt": "2026-12-02T00:01:24.727Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-09-12",
+          "days": 25,
+          "streak": 4,
+          "bestRank": 31,
+          "recent": [
+            48,
+            46,
+            null,
+            null,
+            49,
+            null,
+            null,
+            null,
+            null,
+            null,
+            48,
+            43,
+            49,
+            48
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": "2026-12-02",
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1015815983,
+      "nodeId": "R_kgDOPIwfLw",
+      "name": "autoclip",
+      "fullName": "zhouxiaoka/autoclip",
+      "owner": "zhouxiaoka",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/78066887?v=4",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative - local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "ai-video-editor",
+        "claude-code",
+        "content-repurposing",
+        "desktop-app",
+        "douyin",
+        "instagram-reels",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "open-source",
+        "opusclip-alternative",
+        "podcast",
+        "subtitles",
+        "tiktok",
+        "video-clipping",
+        "video-editing-software",
+        "whisper",
+        "xiaohongshu",
+        "youtube-shorts"
+      ],
+      "stars": 21989,
+      "forks": 3065,
+      "openIssues": 33,
+      "createdAt": "2025-07-08T04:51:15Z",
+      "updatedAt": "2026-12-04T15:59:33Z",
+      "pushedAt": "2026-12-04T14:17:30Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "rank": 49,
+      "previousRank": 50,
+      "rankChange": 1,
+      "score": 84.7,
+      "categories": [
+        "ai",
+        "creative"
+      ],
+      "signals": {
+        "stars24h": 581,
+        "forks24h": 82,
+        "starVelocity": 626.1745805156072,
+        "relativeGrowth": 4.220325543325547,
+        "acceleration7d": 0.8763858485474185,
+        "forkRatio7d": 0.13368397983782598,
+        "ageDays": 514.4651102662037,
+        "hoursSincePush": 1.725146388888889,
+        "starsPerDay": 42.741479570154056
+      },
+      "scoreBreakdown": {
+        "starMomentum": 34.34426229508197,
+        "relativeGrowth": 19.297423887587822,
+        "acceleration": 6.100702576112412,
+        "forkMomentum": 9.859484777517565,
+        "developmentActivity": 14.923181910989923,
+        "freshness": 0.1374322570576811
+      },
+      "research": {
+        "summary": "AutoClip｜The open-source OpusClip alternative - local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+        "whyNow": "過去 24 小時增加 581 個 stars，同時增加 82 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "21,989 stars，3,065 forks",
+          "主要語言：Python",
+          "授權：MIT",
+          "分類：AI、設計與多媒體",
+          "近期加星帳戶抽樣：100 個中 0 個可疑",
+          "本榜紀錄：2026-12-04 首次上榜，累計 2 日（連續 2 日），最高第 49 名",
+          "GitHub Trending 日榜：今日不在榜（2026-12-04 曾上榜）"
+        ],
+        "cautions": [
+          "熱門度不等於適合生產環境，採用前仍要檢查文件、測試和安全紀錄。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "ready",
+          "judgedAt": "2026-12-04T08:01:03.145Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 0,
+          "freshHollow": 0,
+          "sharedHollow": 0,
+          "maxPerMinute": 3,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "AutoClip 是開源、本地優先的 AI 視頻剪輯工具，可將播客、訪談、遊戲直播等長視頻自動剪成適合 TikTok、Shorts、抖音、小紅書等平台的短視頻，並生成字幕、封面與標題。剪輯與渲染均在本機完成，可自備 API key，或配合 Ollama、LM Studio 與 Whisper 離線運作，並內置 MCP 供 AI agent 調用。桌面版支援 Apple Silicon macOS 與 Windows，安裝包暫未簽名。",
+          "writtenAt": "2026-12-04T08:01:03.145Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-12-04",
+          "days": 2,
+          "streak": 2,
+          "bestRank": 49,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            50,
+            49
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": "2026-12-04",
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1206390571,
+      "nodeId": "R_kgDOR-gPKw",
+      "name": "VoiceStudio",
+      "fullName": "debpalash/VoiceStudio",
+      "owner": "debpalash",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/4178343?v=4",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative - voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "audiobook",
+        "cuda",
+        "dubbing",
+        "elevenlabs-alternative",
+        "huggingface",
+        "local-first",
+        "mlx",
+        "omnivoice-studio",
+        "speech-to-text",
+        "text-to-speech",
+        "transcription",
+        "translate",
+        "tts",
+        "voice-ai",
+        "voice-cloning",
+        "voice-generation",
+        "voicestudio",
+        "workflow"
+      ],
+      "stars": 122608,
+      "forks": 13710,
+      "openIssues": 21,
+      "createdAt": "2026-04-09T21:40:26Z",
+      "updatedAt": "2026-12-04T15:57:57Z",
+      "pushedAt": "2026-12-04T10:32:06Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "fork": false,
+      "rank": 50,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 84.6,
+      "categories": [
+        "ai",
+        "creative"
+      ],
+      "signals": {
+        "stars24h": 484,
+        "forks24h": 56,
+        "starVelocity": 469.6496323623056,
+        "relativeGrowth": 1.3411282489182579,
+        "acceleration7d": 1.006244334506165,
+        "forkRatio7d": 0.11808009422850411,
+        "ageDays": 238.76428850694444,
+        "hoursSincePush": 5.4818130555555555,
+        "starsPerDay": 513.5106291091515
+      },
+      "scoreBreakdown": {
+        "starMomentum": 34.09836065573771,
+        "relativeGrowth": 17.84543325526932,
+        "acceleration": 6.838407494145199,
+        "forkMomentum": 9.648711943793911,
+        "developmentActivity": 14.757261714951689,
+        "freshness": 1.3673611148035734
+      },
+      "research": {
+        "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative - voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+        "whyNow": "過去 24 小時增加 484 個 stars，同時增加 56 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "122,608 stars，13,710 forks",
+          "主要語言：Python",
+          "授權：AGPL-3.0",
+          "分類：AI、設計與多媒體",
+          "本榜紀錄：2026-11-07 首次上榜，累計 19 日（連續 1 日），最高第 27 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "熱門度不等於適合生產環境，採用前仍要檢查文件、測試和安全紀錄。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "ready",
+          "judgedAt": "2026-12-04T16:01:00.527Z",
+          "version": 2
+        },
+        "introduction": {
+          "text": "VoiceStudio 是一套在本機運行的 AI 語音工作室，電腦、伺服器與手機均可使用。它支援聲音克隆、以文字描述生成聲音、影片配音、聽寫轉錄及有聲書旁白，涵蓋 646 種語言，預設採用 OmniVoice 引擎，也可在 Model Manager 選用其他引擎。軟件以 AGPL-3.0 免費授權，惟模型權重另有授權，預設 OmniVoice 權重不可商用，克隆聲音須獲對方同意。",
+          "writtenAt": "2026-12-04T16:01:00.527Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-07",
+          "days": 19,
+          "streak": 1,
+          "bestRank": 27,
+          "recent": [
+            49,
+            49,
+            null,
+            null,
+            null,
+            null,
+            null,
+            47,
+            null,
+            41,
+            49,
+            null,
+            null,
+            50
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    }
+  ]
+}
