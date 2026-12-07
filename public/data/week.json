@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T08:00:56.056Z",
-  "dataDate": "2026-12-07",
+  "generatedAt": "2026-12-07T16:01:16.934Z",
+  "dataDate": "2026-12-08",
   "period": "week",
-  "candidateCount": 674,
+  "candidateCount": 673,
   "repositories": [
     {
       "rank": 1,
       "id": 1481116531,
-      "fullName": "wrong-nebula/forma",
+      "fullName": "wrong-nebula/sculta",
       "owner": "wrong-nebula",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/263823322?v=4",
-      "url": "https://github.com/wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/sculta",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents - 3D B-rep modeling engine, CLI, and MCP server",
       "language": "Rust",
       "license": "GPL-3.0",
@@ -25,16 +25,16 @@
         "rust",
         "step"
       ],
-      "stars": 11772,
-      "forks": 964,
+      "stars": 12376,
+      "forks": 994,
       "categories": [
         "creative",
         "ai"
       ],
-      "gain": 11772,
-      "daysCovered": 4.6,
+      "gain": 12376,
+      "daysCovered": 4.9,
       "startStars": 0,
-      "todayRank": 6,
+      "todayRank": 5,
       "introduction": "Forma 是用純 Rust 編寫的無界面三維多面體建模引擎，針對 AI agent 提供 CLI、WASM 與 MCP server。它以聲明式 Forma-Pipe 語言串連建模步驟，用語意選擇器取代頂點索引，配合嚴格流形布林運算，並內建零 GPU 渲染、SVG 藍圖，以及 glTF、STEP、3MF 等格式互換。原生二進位檔僅約 1.7 MB，可取代 headless Blender 的 bpy 腳本流程；但 STEP 匯出只產生平面多面體，不支援 NURBS 曲面。"
     },
     {
@@ -48,16 +48,16 @@
       "language": "HLSL",
       "license": "GPL-3.0",
       "topics": [],
-      "stars": 6926,
-      "forks": 1250,
+      "stars": 8295,
+      "forks": 1460,
       "categories": [
         "games",
         "desktop"
       ],
-      "gain": 6926,
-      "daysCovered": 1.9,
+      "gain": 8295,
+      "daysCovered": 2.2,
       "startStars": 0,
-      "todayRank": 5,
+      "todayRank": 4,
       "introduction": "larp 是 VIctory 的社群改良分支，透過用家自備的遊戲檔案，讓一款 Xbox Series 作品以 D3D12 在 Windows 原生執行。分支加入滑鼠鍵盤與 DualSense 支援、通話語音修正、自訂輸出解像度與九種語言介面，並修正 NVIDIA 著色器堆疊及 AMD 驅動崩潰問題。專案不含任何遊戲檔案或素材，須自備遊戲，並按顯示卡記憶體選用 series-s 或 series-x 啟動。"
     },
     {
@@ -71,15 +71,15 @@
       "language": "C++",
       "license": "Apache-2.0",
       "topics": [],
-      "stars": 4656,
-      "forks": 293,
+      "stars": 4878,
+      "forks": 317,
       "categories": [
         "desktop"
       ],
-      "gain": 4656,
-      "daysCovered": 5,
+      "gain": 4878,
+      "daysCovered": 5.3,
       "startStars": 0,
-      "todayRank": 9,
+      "todayRank": 13,
       "introduction": "WSM 讓 macOS 應用程式在 Windows 桌面運行，概念近似 WSL。它在背景管理經硬件加速的虛擬 macOS 環境，把每個應用程式的視窗、輸入及工作列圖示整合到 Windows，並提供應用程式庫、剪貼板共用和 Windows 磁碟存取。項目仍在開發階段，部分應用或系統仍可能出現延遲及兼容性限制。"
     },
     {
@@ -93,17 +93,15 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [],
-      "stars": 2710,
-      "forks": 149,
+      "stars": 2869,
+      "forks": 158,
       "categories": [
-        "ai",
-        "devtools"
+        "ai"
       ],
-      "gain": 2710,
-      "daysCovered": 5.4,
+      "gain": 2869,
+      "daysCovered": 5.7,
       "startStars": 0,
-      "todayRank": 45,
-      "introduction": "mcpfs 以 Rust 編寫，把一個或多個 MCP server 呈現為唯讀檔案系統，可透過 Linux FUSE 本地掛載，或以 vhost-user virtio-fs 提供予 Linux 虛擬機。掛載後可用 Unix 工具讀取資源與技能檔案，並把每項工具當作 shell 命令執行，接受具名選項或 JSON 輸入。它仍是開發演示，尚未生產就緒，只應在信任的 MCP server 上使用；掛載時會即時處理伺服器目錄，緩慢或故障的伺服器可拖慢啟動。"
+      "todayRank": null
     },
     {
       "rank": 5,
@@ -116,15 +114,15 @@
       "language": "Rust",
       "license": "MIT",
       "topics": [],
-      "stars": 7410,
-      "forks": 943,
+      "stars": 7504,
+      "forks": 957,
       "categories": [
         "other"
       ],
-      "gain": 5038,
-      "daysCovered": 6,
+      "gain": 5132,
+      "daysCovered": 6.3,
       "startStars": 2372,
-      "todayRank": 28,
+      "todayRank": 32,
       "introduction": "nvdriver 是 clean-room 開源的 Rust Linux 核心驅動（nvidia_rs.ko），以 no_std 編寫，旨在完整替代 NVIDIA 專有驅動。它可直接配合未經修改的 NVIDIA 用戶空間程式庫，涵蓋 CUDA、Vulkan/OpenGL 及 Wayland/X11 顯示輸出；單一程式碼庫覆蓋 Maxwell 至 Blackwell、Rubin 多代 GPU 與 x86_64、arm64，並可選 V100 HBM2 時脈調整。此倉庫僅限 Linux，Windows 版本另設。"
     },
     {
@@ -140,19 +138,73 @@
       "topics": [
         "skills"
       ],
-      "stars": 2070,
-      "forks": 81,
+      "stars": 2328,
+      "forks": 89,
       "categories": [
         "ai"
       ],
-      "gain": 2070,
+      "gain": 2225,
       "daysCovered": 7,
       "startStars": 0,
-      "todayRank": 25,
+      "todayRank": 26,
       "introduction": "ibelick/skills 是一套以 Markdown 撰寫的代理技能集，涵蓋視覺風格提取、影片與裝置屏幕效果、畫布比較、設計規範、UI 與無障礙改善、metadata 及動畫效能。須從本地檢出，並在儲存庫根目錄執行 npx skills add . 安裝。"
     },
     {
       "rank": 7,
+      "id": 1485412935,
+      "fullName": "HKUDS/Game-Anything",
+      "owner": "HKUDS",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/118165258?v=4",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
+      ],
+      "stars": 1947,
+      "forks": 186,
+      "categories": [
+        "games",
+        "ai"
+      ],
+      "gain": 1947,
+      "daysCovered": 1.5,
+      "startStars": 0,
+      "todayRank": null
+    },
+    {
+      "rank": 8,
+      "id": 1481287807,
+      "fullName": "luka0x12/Lyra",
+      "owner": "luka0x12",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/218414541?v=4",
+      "url": "https://github.com/luka0x12/Lyra",
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [],
+      "stars": 1791,
+      "forks": 208,
+      "categories": [
+        "ai"
+      ],
+      "gain": 1791,
+      "daysCovered": 4.8,
+      "startStars": 0,
+      "todayRank": null
+    },
+    {
+      "rank": 9,
       "id": 1451803034,
       "fullName": "erkamyaman/unslop-anything",
       "owner": "erkamyaman",
@@ -183,40 +235,19 @@
         "ux",
         "vibe-coding"
       ],
-      "stars": 3223,
-      "forks": 285,
+      "stars": 3289,
+      "forks": 289,
       "categories": [
         "ai",
         "mobile"
       ],
-      "gain": 2564,
+      "gain": 2510,
       "daysCovered": 7,
       "startStars": 659,
       "todayRank": null
     },
     {
-      "rank": 8,
-      "id": 1481287807,
-      "fullName": "luka0x12/Lyra",
-      "owner": "luka0x12",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/218414541?v=4",
-      "url": "https://github.com/luka0x12/Lyra",
-      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-      "language": "Python",
-      "license": "Apache-2.0",
-      "topics": [],
-      "stars": 1749,
-      "forks": 200,
-      "categories": [
-        "ai"
-      ],
-      "gain": 1749,
-      "daysCovered": 4.5,
-      "startStars": 0,
-      "todayRank": null
-    },
-    {
-      "rank": 9,
+      "rank": 10,
       "id": 1410961834,
       "fullName": "BaaRai/ARTEX",
       "owner": "BaaRai",
@@ -247,20 +278,20 @@
         "sqlite",
         "typescript"
       ],
-      "stars": 33648,
-      "forks": 12140,
+      "stars": 33940,
+      "forks": 12271,
       "categories": [
         "ai",
         "security"
       ],
-      "gain": 7535,
+      "gain": 7471,
       "daysCovered": 7,
       "startStars": 26113,
       "todayRank": 14,
-      "introduction": "ARTEX 是一套自建、由 LLM 驅動的滲透測試平台：planner 把目標拆成 intent，worker 以真實工具執行，結果寫入互相連結的資產圖與探索圖，每項發現均以實際請求與回應作為證據。系統另設人手審批、範圍規則與 token／回合預算，以單一 Go 程式內嵌 Next.js 介面，可接駁多家 LLM 端點或本地 Ollama。"
+      "introduction": "ARTEX 是自託管的 LLM 滲透測試平台：規劃器把目標拆成意圖，工作代理以真實工具執行，結果寫入互相連結的資產圖與探索圖，每項發現可附上實際請求與回應作為證據；自主行動受範圍規則、人工審批與預算約束。它以單一 Go 二進位檔內嵌 Next.js 介面，可連接自家的 Anthropic／OpenAI 相容端點或本機 Ollama。"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": 1483664307,
       "fullName": "okimesem1983/blender-ai-mcp-addon",
       "owner": "okimesem1983",
@@ -291,18 +322,18 @@
         "ollama",
         "opencode"
       ],
-      "stars": 1580,
+      "stars": 1582,
       "forks": 5,
       "categories": [
         "ai"
       ],
-      "gain": 1580,
-      "daysCovered": 2.7,
+      "gain": 1582,
+      "daysCovered": 3,
       "startStars": 0,
       "todayRank": null
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": 1475466497,
       "fullName": "Nwflower/Reims-Go",
       "owner": "Nwflower",
@@ -323,44 +354,16 @@
         "whpx",
         "windows"
       ],
-      "stars": 2840,
-      "forks": 240,
+      "stars": 2930,
+      "forks": 248,
       "categories": [
         "desktop"
       ],
-      "gain": 2154,
+      "gain": 2142,
       "daysCovered": 7,
       "startStars": 686,
-      "todayRank": 7,
+      "todayRank": 6,
       "introduction": "Reims-Go 是社群開發的 Windows 桌面應用程式，讓用家在 Windows 上運行 macOS 虛擬機。它透過 Vulkan 以獨立顯卡加速 macOS 的 Metal 圖形，並在同一視窗完成安裝執行環境、下載 macOS、建立及日常使用虛擬機；剪貼簿、共享資料夾、拖放傳檔及 Windows 輸入法均可直接使用。目前屬早期開發階段，主要測試 NVIDIA RTX 顯卡與 macOS Tahoe 26，需具備支援 Vulkan 的獨立顯卡、16GB 記憶體及 150GB 可用空間。"
-    },
-    {
-      "rank": 12,
-      "id": 1471654666,
-      "fullName": "isaac-btw/AmericasLauncher",
-      "owner": "isaac-btw",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/350540076?v=4",
-      "url": "https://github.com/isaac-btw/AmericasLauncher",
-      "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows - with live port progress tracking built in.",
-      "language": "C#",
-      "license": "GPL-3.0",
-      "topics": [
-        "launcher",
-        "port",
-        "windows",
-        "xbox"
-      ],
-      "stars": 2322,
-      "forks": 174,
-      "categories": [
-        "games",
-        "desktop"
-      ],
-      "gain": 1762,
-      "daysCovered": 7,
-      "startStars": 308,
-      "todayRank": 4,
-      "introduction": "Americas Launcher 是 Windows 啟動器，會自動安裝所需工具、下載並在本機編譯多個 Xbox Series X|S（GDK）相容層，再啟動已解包的遊戲，並內建 Portwatch VI 即時移植進度追蹤。它僅供用戶合法擁有且自行解包的遊戲使用，不包含或分發遊戲、金鑰及主機 SDK 檔案；Windows 版可正常使用，Linux 版仍在開發中。"
     },
     {
       "rank": 13,
@@ -380,90 +383,92 @@
         "windows",
         "windows-11"
       ],
-      "stars": 4451,
-      "forks": 218,
+      "stars": 4580,
+      "forks": 222,
       "categories": [
         "desktop"
       ],
-      "gain": 2498,
+      "gain": 2508,
       "daysCovered": 7,
       "startStars": 1953,
-      "todayRank": 19,
+      "todayRank": 15,
       "introduction": "Arke 是為 Windows 10 及 11 而設的檔案總管，以 Rust 編寫、GPU 渲染，只有一個細小的 exe。它把列出、縮圖、搜尋及檔案操作移出介面執行緒，令視窗保持流暢；並可選配背景服務直接讀取 NTFS 主檔案表，為本機硬碟建立即時更新的檔名索引。程式不含遙測，部分功能仍屬實驗性質。"
     },
     {
       "rank": 14,
-      "id": 1449548089,
-      "fullName": "ersinkoc/phonebox",
-      "owner": "ersinkoc",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/408479?v=4",
-      "url": "https://github.com/ersinkoc/phonebox",
-      "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+      "id": 1482853152,
+      "fullName": "xikhar/pixelcore",
+      "owner": "xikhar",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/215908419?v=4",
+      "url": "https://github.com/xikhar/pixelcore",
+      "description": "An Agent Skill for making pixel art games and animations",
       "language": "JavaScript",
       "license": "MIT",
-      "topics": [
-        "android",
-        "claude-code",
-        "codex",
-        "dashboard",
-        "desk-panel",
-        "dotnet",
-        "home-assistant",
-        "linux",
-        "macos",
-        "old-phone",
-        "smart-stack",
-        "stream-deck",
-        "system-monitor",
-        "tailscale",
-        "webhooks",
-        "widgets",
-        "windows"
-      ],
-      "stars": 13286,
-      "forks": 1351,
+      "topics": [],
+      "stars": 1363,
+      "forks": 124,
       "categories": [
-        "desktop",
-        "mobile"
+        "ai",
+        "creative"
       ],
-      "gain": 4175,
-      "daysCovered": 7,
-      "startStars": 9111,
-      "todayRank": 2,
-      "introduction": "PhoneBox 以全螢幕 Android 應用程式配合桌面代理程式，把舊手機變成電腦的桌面面板。用家在瀏覽器的視覺化編輯器以 153 個小工具及 31 個範本編排多頁版面，顯示系統統計、AI 編碼工作階段等資訊，並提供觸控操作，經 USB 或 Wi-Fi 連接 Windows、Linux 及 macOS，無需 root、帳戶或雲端服務。手機應用程式只從專案版本頁發布，Windows 代理程式目前仍未簽署。"
+      "gain": 1363,
+      "daysCovered": 3.6,
+      "startStars": 0,
+      "todayRank": 18,
+      "introduction": "pixelcore 是一個 Agent Skill，用於製作像素風格的遊戲、動畫與靜態畫面。畫面並非由精靈表拼貼，而是以深度平面、表面材質、光線與動態運算子逐格組合；內附零依賴 WebGL2 引擎計算光照並對應指定調色板，另有無介面工具協助規劃與檢查。腳本需 Node.js 22 或以上及 Chrome。"
     },
     {
       "rank": 15,
-      "id": 1477787589,
-      "fullName": "Futureppo/fuck_baidunetdisk",
-      "owner": "Futureppo",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/180109455?v=4",
-      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
-      "description": "去你妈的限速，百度网盘不限速下载！",
-      "language": "Go",
-      "license": null,
+      "id": 1471654666,
+      "fullName": "isaac-btw/AmericasLauncher",
+      "owner": "isaac-btw",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/350540076?v=4",
+      "url": "https://github.com/isaac-btw/AmericasLauncher",
+      "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows - with live port progress tracking built in.",
+      "language": "C#",
+      "license": "GPL-3.0",
       "topics": [
-        "baidu",
-        "baidu-api",
-        "baidu-netdisk",
-        "baidu-pan",
-        "baidunetdisk",
-        "baidupan"
+        "launcher",
+        "port",
+        "windows",
+        "xbox"
       ],
-      "stars": 1324,
-      "forks": 337,
+      "stars": 2393,
+      "forks": 180,
       "categories": [
-        "desktop",
-        "infra"
+        "games",
+        "desktop"
       ],
-      "gain": 1324,
-      "daysCovered": 6.8,
-      "startStars": 0,
-      "todayRank": 49,
-      "introduction": "fuck_baidunetdisk 是 Go 開發的百度網盤加速下載工具，以本機 CA 憑證充當 HTTPS 中間人改寫請求，並改動客戶端代理或 hosts 後重啟客戶端。Windows 版已實機測試，macOS 及 Linux 版僅交叉編譯、未經實機驗證。"
+      "gain": 1751,
+      "daysCovered": 7,
+      "startStars": 308,
+      "todayRank": 36,
+      "introduction": "Americas Launcher 是 Windows 啟動器，可在自己的電腦上設定、更新、建置並啟動遊戲 runner，並整合 Darner、FoxHound、ReVIctory 與 CNF，提供 Portwatch VI 即時進度、內嵌日誌及存檔與 Mod 管理。它僅支援 Windows 10/11 64 位元、D3D12 GPU 與 winget，且只供合法擁有並已解包的遊戲使用，不包含或分發遊戲、金鑰或主機 SDK。"
     },
     {
       "rank": 16,
+      "id": 1479234983,
+      "fullName": "paipiange/uncensored-nsfw-ai-zh",
+      "owner": "paipiange",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/133310917?v=4",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "language": "HTML",
+      "license": "MIT",
+      "topics": [],
+      "stars": 1349,
+      "forks": 274,
+      "categories": [
+        "ai",
+        "creative"
+      ],
+      "gain": 1349,
+      "daysCovered": 6.2,
+      "startStars": 0,
+      "todayRank": null
+    },
+    {
+      "rank": 17,
       "id": 1449695486,
       "fullName": "gelenmedya/rustyfiles",
       "owner": "gelenmedya",
@@ -494,71 +499,19 @@
         "windows-11",
         "windows-explorer"
       ],
-      "stars": 4139,
-      "forks": 260,
+      "stars": 4259,
+      "forks": 266,
       "categories": [
         "desktop"
       ],
-      "gain": 2376,
+      "gain": 2382,
       "daysCovered": 7,
       "startStars": 1763,
-      "todayRank": 20,
+      "todayRank": 16,
       "introduction": "rustyfiles 是以 Rust 從零編寫的檔案總管，提供分頁、雙窗格、把壓縮檔當資料夾瀏覽及按 Space 預覽。列目錄、縮圖與複製都在視窗執行緒以外進行，面對十萬個檔案或緩慢網絡磁碟亦不會凍結。免費、MIT 授權、無廣告，以 Windows 為主，另設 macOS 版本。"
     },
     {
-      "rank": 17,
-      "id": 1479234983,
-      "fullName": "paipiange/uncensored-nsfw-ai-zh",
-      "owner": "paipiange",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/133310917?v=4",
-      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-      "language": "HTML",
-      "license": "MIT",
-      "topics": [],
-      "stars": 1310,
-      "forks": 266,
-      "categories": [
-        "ai",
-        "creative"
-      ],
-      "gain": 1310,
-      "daysCovered": 5.8,
-      "startStars": 0,
-      "todayRank": null
-    },
-    {
       "rank": 18,
-      "id": 1468649172,
-      "fullName": "DeadInternetStudios/100x-engineer-skill",
-      "owner": "DeadInternetStudios",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/132347856?v=4",
-      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "language": "JavaScript",
-      "license": "MIT",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "cursor",
-        "formal-verification"
-      ],
-      "stars": 4963,
-      "forks": 456,
-      "categories": [
-        "ai",
-        "devtools"
-      ],
-      "gain": 2459,
-      "daysCovered": 7,
-      "startStars": 2504,
-      "todayRank": 3,
-      "introduction": "100x 是開源 agent skill，支援 Claude Code、Cursor、Codex 與 Pi，會把一句需求拆成細小區塊，逐塊建置並形式化驗證，再核對區塊之間的接合。第二個 AI 模型會審閱程式碼與畫面，驗證紀錄以雜湊存入 repo 的 ledger；程式改動後，相關紀錄即標示為過時，須重新驗證。完成後輸出含截圖與測試結果的報告，但完整執行需時數小時，並要求 Node.js 22 或以上。"
-    },
-    {
-      "rank": 19,
       "id": 1183888342,
       "fullName": "stablyai/orca",
       "owner": "stablyai",
@@ -589,20 +542,141 @@
         "worktrees",
         "yc-backed"
       ],
-      "stars": 161483,
-      "forks": 10389,
+      "stars": 162622,
+      "forks": 10452,
       "categories": [
         "ai",
-        "mobile"
+        "devtools"
       ],
-      "gain": 15466,
+      "gain": 15850,
       "daysCovered": 7,
       "startStars": 146017,
-      "todayRank": 23,
+      "todayRank": 22,
       "introduction": "Orca 是開源的 agent IDE，讓你以自家 Claude Code 或 Codex 運行 bot，從 Slack 或 GitHub 派發任務，再取回已測試的 pull request。它能將大型任務拆分給多個 worker agent，各在獨立 worktree 並行工作，亦可接駁 SSH 主機或雲端 VM，並有手機應用配合。"
     },
     {
+      "rank": 19,
+      "id": 1468649172,
+      "fullName": "DeadInternetStudios/100x-engineer-skill",
+      "owner": "DeadInternetStudios",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/132347856?v=4",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "cursor",
+        "formal-verification"
+      ],
+      "stars": 5136,
+      "forks": 463,
+      "categories": [
+        "ai",
+        "devtools"
+      ],
+      "gain": 2512,
+      "daysCovered": 7,
+      "startStars": 2504,
+      "todayRank": 2,
+      "introduction": "100x 是開源 agent skill，支援 Claude Code、Cursor、Codex 與 Pi，會把一句需求拆成細小區塊，逐塊建置並形式化驗證，再核對區塊之間的接合。第二個 AI 模型會審閱程式碼與畫面，驗證紀錄以雜湊存入 repo 的 ledger；程式改動後，相關紀錄即標示為過時，須重新驗證。完成後輸出含截圖與測試結果的報告，但完整執行需時數小時，並要求 Node.js 22 或以上。"
+    },
+    {
       "rank": 20,
+      "id": 1477787589,
+      "fullName": "Futureppo/fuck_baidunetdisk",
+      "owner": "Futureppo",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/180109455?v=4",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+      "description": "去你妈的限速，百度网盘不限速下载！",
+      "language": "Go",
+      "license": null,
+      "topics": [
+        "baidu",
+        "baidu-api",
+        "baidu-netdisk",
+        "baidu-pan",
+        "baidunetdisk",
+        "baidupan"
+      ],
+      "stars": 1363,
+      "forks": 343,
+      "categories": [
+        "devtools"
+      ],
+      "gain": 1330,
+      "daysCovered": 7,
+      "startStars": 0,
+      "todayRank": null
+    },
+    {
+      "rank": 21,
+      "id": 1449548089,
+      "fullName": "ersinkoc/phonebox",
+      "owner": "ersinkoc",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/408479?v=4",
+      "url": "https://github.com/ersinkoc/phonebox",
+      "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "android",
+        "claude-code",
+        "codex",
+        "dashboard",
+        "desk-panel",
+        "dotnet",
+        "home-assistant",
+        "linux",
+        "macos",
+        "old-phone",
+        "smart-stack",
+        "stream-deck",
+        "system-monitor",
+        "tailscale",
+        "webhooks",
+        "widgets",
+        "windows"
+      ],
+      "stars": 13498,
+      "forks": 1380,
+      "categories": [
+        "desktop",
+        "mobile"
+      ],
+      "gain": 4187,
+      "daysCovered": 7,
+      "startStars": 9111,
+      "todayRank": 3,
+      "introduction": "PhoneBox 以全螢幕 Android 應用程式配合桌面代理程式，把舊手機變成電腦的桌面面板。用家在瀏覽器的視覺化編輯器以 153 個小工具及 31 個範本編排多頁版面，顯示系統統計、AI 編碼工作階段等資訊，並提供觸控操作，經 USB 或 Wi-Fi 連接 Windows、Linux 及 macOS，無需 root、帳戶或雲端服務。手機應用程式只從專案版本頁發布，Windows 代理程式目前仍未簽署。"
+    },
+    {
+      "rank": 22,
+      "id": 1477883191,
+      "fullName": "LumineResearch/Lumine2",
+      "owner": "LumineResearch",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/363091470?v=4",
+      "url": "https://github.com/LumineResearch/Lumine2",
+      "description": "",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [],
+      "stars": 1302,
+      "forks": 162,
+      "categories": [
+        "other"
+      ],
+      "gain": 1281,
+      "daysCovered": 7,
+      "startStars": 0,
+      "todayRank": 21,
+      "introduction": "Lumine 2 是開源的通用遊戲智能體，以 Qwen3.5-9B 為基礎，觀看畫面並輸出鍵盤滑鼠操作，藉 SASH 雙時間尺度記憶結合近期影像與數分鐘前的思考，能在訓練時未見過的遊戲中自行完成完整主線。它設有需要時才思考與即時反應兩種模式，單張 RTX 5090 D v2 即可與遊戲同時運行，但伺服器需特定 NVIDIA 顯示卡。"
+    },
+    {
+      "rank": 23,
       "id": 1479797392,
       "fullName": "seeARMS/keystone",
       "owner": "seeARMS",
@@ -629,56 +703,19 @@
         "unifi-protect",
         "unraid"
       ],
-      "stars": 1227,
-      "forks": 137,
+      "stars": 1276,
+      "forks": 139,
       "categories": [
         "ai",
         "infra"
       ],
-      "gain": 1227,
-      "daysCovered": 5.5,
+      "gain": 1276,
+      "daysCovered": 5.8,
       "startStars": 0,
       "todayRank": null
     },
     {
-      "rank": 21,
-      "id": 1473500322,
-      "fullName": "gary23w/f-ck_data_brokers",
-      "owner": "gary23w",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/61893883?v=4",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "language": "Python",
-      "license": "MIT",
-      "topics": [
-        "ccpa",
-        "cli",
-        "data-brokers",
-        "data-deletion",
-        "gdpr",
-        "lgpd",
-        "mcp",
-        "mcp-server",
-        "opt-out",
-        "personal-data",
-        "pipeda",
-        "privacy",
-        "privacy-tools",
-        "python"
-      ],
-      "stars": 4861,
-      "forks": 450,
-      "categories": [
-        "security"
-      ],
-      "gain": 2387,
-      "daysCovered": 7,
-      "startStars": 2474,
-      "todayRank": 42,
-      "introduction": "f*ck_data_brokers.py 是無依賴的單一檔案 Python 開源工具，在本機執行，個人資料留在電腦。它取得六百多家登記數據經紀的名單，按你所在地的法例代寫刪除及退出信函，可用自己的電郵寄出，並解讀對方回覆、代擬答覆及跟進沒有回應的公司；亦可經 MCP 交由 AI 助理操作。需 Python 3.8 或以上。"
-    },
-    {
-      "rank": 22,
+      "rank": 24,
       "id": 1229774092,
       "fullName": "elementalsouls/Claude-BugHunter",
       "owner": "elementalsouls",
@@ -705,105 +742,99 @@
         "security-tools",
         "web-security"
       ],
-      "stars": 36045,
-      "forks": 3551,
+      "stars": 36194,
+      "forks": 3521,
       "categories": [
         "ai",
         "security"
       ],
-      "gain": 6959,
+      "gain": 6785,
       "daysCovered": 7,
       "startStars": 29086,
       "todayRank": null
     },
     {
-      "rank": 23,
-      "id": 1485412935,
-      "fullName": "HKUDS/Game-Anything",
-      "owner": "HKUDS",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/118165258?v=4",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "description": "Game-Anything: Play Games. Learn Anything",
-      "language": "JavaScript",
+      "rank": 25,
+      "id": 1483794163,
+      "fullName": "google-deepmind/formal-papers",
+      "owner": "google-deepmind",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/8596759?v=4",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+      "language": "Lean",
+      "license": "Apache-2.0",
+      "topics": [],
+      "stars": 1199,
+      "forks": 140,
+      "categories": [
+        "learning"
+      ],
+      "gain": 1199,
+      "daysCovered": 2.9,
+      "startStars": 0,
+      "todayRank": 7,
+      "introduction": "Formal Papers 是 Lean 4 機器驗證數學與計算機科學形式化的開放集合，建基於共享庫 PaperLib，提供可重用定義、結構與定理。它以 megatheorem 標記須由私有 Lean axiom 支撐的未證定理，讓工具追蹤每篇論文的依賴。形式化內容由 AI 自動生成，屬實驗性研究產物，定義與定理陳述或有偏差，使用前須核實。"
+    },
+    {
+      "rank": 26,
+      "id": 1473500322,
+      "fullName": "gary23w/f-ck_data_brokers",
+      "owner": "gary23w",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/61893883?v=4",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "language": "Python",
       "license": "MIT",
       "topics": [
-        "agentic-ai",
-        "ai-agents",
-        "browser-games",
-        "edtech",
-        "game-based-learning",
-        "game-development",
-        "game-generation",
-        "llm",
-        "reinforcement-learning",
-        "rl-environment"
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion",
+        "gdpr",
+        "lgpd",
+        "mcp",
+        "mcp-server",
+        "opt-out",
+        "personal-data",
+        "pipeda",
+        "privacy",
+        "privacy-tools",
+        "python"
       ],
-      "stars": 1224,
-      "forks": 129,
+      "stars": 4910,
+      "forks": 450,
       "categories": [
-        "games",
-        "ai"
+        "security"
       ],
-      "gain": 1224,
-      "daysCovered": 1.1,
+      "gain": 2325,
+      "daysCovered": 7,
+      "startStars": 2474,
+      "todayRank": 50,
+      "introduction": "f*ck_data_brokers.py 是無依賴的單一檔案 Python 開源工具，在本機執行，個人資料留在電腦。它取得六百多家登記數據經紀的名單，按你所在地的法例代寫刪除及退出信函，可用自己的電郵寄出，並解讀對方回覆、代擬答覆及跟進沒有回應的公司；亦可經 MCP 交由 AI 助理操作。需 Python 3.8 或以上。"
+    },
+    {
+      "rank": 27,
+      "id": 1478572029,
+      "fullName": "NebuSec/ArtexPot",
+      "owner": "NebuSec",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/263135446?v=4",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "description": "Honeypots that hack the hacking agent back",
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "stars": 1175,
+      "forks": 342,
+      "categories": [
+        "other"
+      ],
+      "gain": 1175,
+      "daysCovered": 6.7,
       "startStars": 0,
       "todayRank": null
     },
     {
-      "rank": 24,
-      "id": 1475424384,
-      "fullName": "DEEIX-AI/cpui",
-      "owner": "DEEIX-AI",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/282221413?v=4",
-      "url": "https://github.com/DEEIX-AI/cpui",
-      "description": "Native desktop apps in Rust, rendered on the CPU.",
-      "language": "Rust",
-      "license": "Apache-2.0",
-      "topics": [
-        "cpui",
-        "framework",
-        "gui",
-        "icons",
-        "immediate-mode",
-        "rust",
-        "ui"
-      ],
-      "stars": 1506,
-      "forks": 86,
-      "categories": [
-        "desktop",
-        "devtools"
-      ],
-      "gain": 1181,
-      "daysCovered": 7,
-      "startStars": 0,
-      "todayRank": 38,
-      "introduction": "CPUI 是以 Rust 編寫的原生桌面 UI 框架，完全在 CPU 上渲染，無需 GPU，閒置的 800×600 視窗僅佔 27 MB 記憶體。它採用 immediate mode，介面由應用狀態決定，控件在呼叫處回傳結果；佈局與外觀以鏈式方法設定，內建 40 多個控件，涵蓋可排序表格、樹和虛擬列表。0.1 為首個發佈系列，macOS、Windows 及 Linux 已驗證，iOS 和 Android 仍屬實驗階段。"
-    },
-    {
-      "rank": 25,
-      "id": 1477883191,
-      "fullName": "LumineResearch/Lumine2",
-      "owner": "LumineResearch",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/363091470?v=4",
-      "url": "https://github.com/LumineResearch/Lumine2",
-      "description": "",
-      "language": "Python",
-      "license": "Apache-2.0",
-      "topics": [],
-      "stars": 1142,
-      "forks": 138,
-      "categories": [
-        "other"
-      ],
-      "gain": 1142,
-      "daysCovered": 6.8,
-      "startStars": 0,
-      "todayRank": 17,
-      "introduction": "Lumine 2 是開源的通用遊戲智能體，以 Qwen3.5-9B 為基礎，觀看畫面並輸出鍵盤滑鼠操作，藉 SASH 雙時間尺度記憶結合近期影像與數分鐘前的思考，能在訓練時未見過的遊戲中自行完成完整主線。它設有需要時才思考與即時反應兩種模式，單張 RTX 5090 D v2 即可與遊戲同時運行，但伺服器需特定 NVIDIA 顯示卡。"
-    },
-    {
-      "rank": 26,
+      "rank": 28,
       "id": 1481773725,
       "fullName": "MiniMax-AI/MiniMax-M4",
       "owner": "MiniMax-AI",
@@ -813,18 +844,40 @@
       "language": null,
       "license": null,
       "topics": [],
-      "stars": 1141,
-      "forks": 51,
+      "stars": 1169,
+      "forks": 52,
       "categories": [
         "other"
       ],
-      "gain": 1141,
-      "daysCovered": 4,
+      "gain": 1169,
+      "daysCovered": 4.4,
       "startStars": 0,
       "todayRank": null
     },
     {
-      "rank": 27,
+      "rank": 29,
+      "id": 1482299968,
+      "fullName": "RX-003/g1-multiline-research",
+      "owner": "RX-003",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/81676535?v=4",
+      "url": "https://github.com/RX-003/g1-multiline-research",
+      "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "stars": 1065,
+      "forks": 450,
+      "categories": [
+        "learning"
+      ],
+      "gain": 1065,
+      "daysCovered": 4,
+      "startStars": 0,
+      "todayRank": 44,
+      "introduction": "RX-003/g1-multiline-research 是一份 Google Play 多商品訂閱的復現筆記，記錄由低價組合起步、經 item 級換購轉為高階項、再移除基礎項，令權益生效的流程。筆記強調，Play 顯示高階訂閱不等於權益已開通；而第二版兩步法約有兩成情況會扣款卻未獲權益。"
+    },
+    {
+      "rank": 30,
       "id": 1471422729,
       "fullName": "alesha-pro/llm.asm",
       "owner": "alesha-pro",
@@ -849,129 +902,20 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 6469,
-      "forks": 948,
+      "stars": 6533,
+      "forks": 963,
       "categories": [
         "ai",
         "desktop"
       ],
-      "gain": 2620,
+      "gain": 2562,
       "daysCovered": 7,
       "startStars": 3849,
-      "todayRank": 10,
+      "todayRank": 20,
       "introduction": "llm.asm 是以純 x86-64 NASM 及手寫 NVIDIA Ampere SASS 打造的裸機 UEFI Ring-0 AI 作業系統與 GPU 推理引擎，能從 UEFI 直接啟動 RTX 3090，完全不需 Linux、CUDA、NVIDIA 驅動或 libc。它在單卡 22 GB VRAM 內以 64K 上下文運行 Qwen4-35B-A3B，並內置 Tiny C 編譯器與 RAM-FS，可在運行期間編譯及熱重載 Ring-0 原生應用。現階段針對 UEFI 及 Ampere 架構 GPU。"
     },
     {
-      "rank": 28,
-      "id": 1482853152,
-      "fullName": "xikhar/pixelcore",
-      "owner": "xikhar",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/215908419?v=4",
-      "url": "https://github.com/xikhar/pixelcore",
-      "description": "An Agent Skill for making pixel art games and animations",
-      "language": "JavaScript",
-      "license": "MIT",
-      "topics": [],
-      "stars": 1123,
-      "forks": 104,
-      "categories": [
-        "ai",
-        "creative"
-      ],
-      "gain": 1123,
-      "daysCovered": 3.3,
-      "startStars": 0,
-      "todayRank": 15,
-      "introduction": "pixelcore 是一個 Agent Skill，用於製作像素風格的遊戲、動畫與靜態畫面。畫面並非由精靈表拼貼，而是以深度平面、表面材質、光線與動態運算子逐格組合；內附零依賴 WebGL2 引擎計算光照並對應指定調色板，另有無介面工具協助規劃與檢查。腳本需 Node.js 22 或以上及 Chrome。"
-    },
-    {
-      "rank": 29,
-      "id": 1478572029,
-      "fullName": "NebuSec/ArtexPot",
-      "owner": "NebuSec",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/263135446?v=4",
-      "url": "https://github.com/NebuSec/ArtexPot",
-      "description": "Honeypots that hack the hacking agent back",
-      "language": "Python",
-      "license": null,
-      "topics": [],
-      "stars": 1114,
-      "forks": 319,
-      "categories": [
-        "other"
-      ],
-      "gain": 1114,
-      "daysCovered": 6.4,
-      "startStars": 0,
-      "todayRank": null
-    },
-    {
-      "rank": 30,
-      "id": 1483794163,
-      "fullName": "google-deepmind/formal-papers",
-      "owner": "google-deepmind",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/8596759?v=4",
-      "url": "https://github.com/google-deepmind/formal-papers",
-      "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
-      "language": "Lean",
-      "license": "Apache-2.0",
-      "topics": [],
-      "stars": 1041,
-      "forks": 124,
-      "categories": [
-        "other"
-      ],
-      "gain": 1041,
-      "daysCovered": 2.6,
-      "startStars": 0,
-      "todayRank": 12,
-      "introduction": "Formal Papers 是 Lean 4 機器驗證數學與計算機科學形式化的開放集合，建基於共享庫 PaperLib，提供可重用定義、結構與定理。它以 megatheorem 標記須由私有 Lean axiom 支撐的未證定理，讓工具追蹤每篇論文的依賴。形式化內容由 AI 自動生成，屬實驗性研究產物，定義與定理陳述或有偏差，使用前須核實。"
-    },
-    {
       "rank": 31,
-      "id": 1209966933,
-      "fullName": "morluto/rea",
-      "owner": "morluto",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/76467478?v=4",
-      "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
-      "language": "TypeScript",
-      "license": "MIT",
-      "topics": [
-        "agent-skills",
-        "ai",
-        "android",
-        "claude-code",
-        "cli",
-        "cpp",
-        "dsh-plugin",
-        "html",
-        "java",
-        "javascript",
-        "linux",
-        "mcp",
-        "nodejs",
-        "python",
-        "rea",
-        "react",
-        "rust",
-        "security",
-        "touhou",
-        "typescript"
-      ],
-      "stars": 491780,
-      "forks": 118669,
-      "categories": [
-        "ai",
-        "web"
-      ],
-      "gain": 7949,
-      "daysCovered": 7,
-      "startStars": 483831,
-      "todayRank": null
-    },
-    {
-      "rank": 32,
       "id": 1015815983,
       "fullName": "zhouxiaoka/autoclip",
       "owner": "zhouxiaoka",
@@ -1002,35 +946,78 @@
         "xiaohongshu",
         "youtube-shorts"
       ],
-      "stars": 22819,
-      "forks": 3117,
+      "stars": 22932,
+      "forks": 3080,
       "categories": [
         "ai",
         "creative"
       ],
-      "gain": 3852,
+      "gain": 3785,
       "daysCovered": 7,
       "startStars": 18967,
       "todayRank": null
     },
     {
+      "rank": 32,
+      "id": 1209966933,
+      "fullName": "morluto/rea",
+      "owner": "morluto",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/76467478?v=4",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "android",
+        "claude-code",
+        "cli",
+        "cpp",
+        "dsh-plugin",
+        "html",
+        "java",
+        "javascript",
+        "linux",
+        "mcp",
+        "nodejs",
+        "python",
+        "rea",
+        "react",
+        "rust",
+        "security",
+        "touhou",
+        "typescript"
+      ],
+      "stars": 492225,
+      "forks": 118738,
+      "categories": [
+        "ai",
+        "web"
+      ],
+      "gain": 8012,
+      "daysCovered": 7,
+      "startStars": 483831,
+      "todayRank": null
+    },
+    {
       "rank": 33,
-      "id": 1482299968,
-      "fullName": "RX-003/g1-multiline-research",
-      "owner": "RX-003",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/81676535?v=4",
-      "url": "https://github.com/RX-003/g1-multiline-research",
-      "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
-      "language": "Python",
+      "id": 1484365786,
+      "fullName": "MiniMax-AI/MFlashKV",
+      "owner": "MiniMax-AI",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/194880281?v=4",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "description": "",
+      "language": "C++",
       "license": "MIT",
       "topics": [],
-      "stars": 1016,
-      "forks": 443,
+      "stars": 1040,
+      "forks": 92,
       "categories": [
-        "learning"
+        "other"
       ],
-      "gain": 1016,
-      "daysCovered": 3.7,
+      "gain": 1040,
+      "daysCovered": 2.4,
       "startStars": 0,
       "todayRank": null
     },
@@ -1066,16 +1053,16 @@
         "rust",
         "typescript"
       ],
-      "stars": 14780,
-      "forks": 1255,
+      "stars": 14872,
+      "forks": 1261,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 3050,
+      "gain": 2999,
       "daysCovered": 7,
       "startStars": 11730,
-      "todayRank": 8,
+      "todayRank": 12,
       "introduction": "Rust Anything 是開源遷移工具，本身不含翻譯器，由編碼代理逐個單元改寫成 Rust；它會錄下原程式在真實輸入下的輸出、錯誤與副作用，再逐項重播比對，全部吻合並通過格式、測試與 unsafe 檢查才算完成。呼叫方 API 保持不變，亦可經 Rust 前門逐步遷移整個 CLI 或伺服器。工具在本機運行、無需帳號，但官方提醒移植後不一定更快。"
     },
     {
@@ -1098,12 +1085,12 @@
         "mermaid",
         "svg"
       ],
-      "stars": 80070,
-      "forks": 5599,
+      "stars": 80243,
+      "forks": 5569,
       "categories": [
         "ai"
       ],
-      "gain": 4340,
+      "gain": 4308,
       "daysCovered": 7,
       "startStars": 75730,
       "todayRank": null
@@ -1130,16 +1117,16 @@
         "model-provider",
         "openai-compatible"
       ],
-      "stars": 95447,
-      "forks": 2726,
+      "stars": 95598,
+      "forks": 2735,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 4461,
+      "gain": 4402,
       "daysCovered": 7,
       "startStars": 90986,
-      "todayRank": 40,
+      "todayRank": 42,
       "introduction": "dsh-our-free-model 是 DeepSeek Harness（dsh）的模型 provider 插件，以純掛載方式運行：不改動內核、沒有構建步驟，也不依賴其他套件。安裝後，模型選擇器會多出免費車道，無需登入、註冊或填 API Key；模型清單每次刷新時都會向上游重新拉取，可用與否則由本機網絡出口實測，亦可接入自有 Key 並串成降級鏈。不過免費額度由上游單方面提供，可能限流或下線，Kilo 免費池或會記錄 prompt，不宜傳送敏感內容。"
     },
     {
@@ -1160,12 +1147,12 @@
         "webgl",
         "webgpu"
       ],
-      "stars": 937,
-      "forks": 41,
+      "stars": 946,
+      "forks": 42,
       "categories": [
         "creative"
       ],
-      "gain": 937,
+      "gain": 903,
       "daysCovered": 7,
       "startStars": 0,
       "todayRank": null
@@ -1181,105 +1168,40 @@
       "language": "Shell",
       "license": "MIT",
       "topics": [],
-      "stars": 341506,
-      "forks": 28990,
+      "stars": 341785,
+      "forks": 29016,
       "categories": [
         "ai"
       ],
-      "gain": 5665,
+      "gain": 5674,
       "daysCovered": 7,
       "startStars": 335841,
       "todayRank": null
     },
     {
       "rank": 39,
-      "id": 1477388943,
-      "fullName": "finiteloop/truss",
-      "owner": "finiteloop",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/58667?v=4",
-      "url": "https://github.com/finiteloop/truss",
-      "description": "Truss is a programming language designed for agent-written software",
+      "id": 1483184272,
+      "fullName": "DimitriFourny/vibeOS",
+      "owner": "DimitriFourny",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/17668518?v=4",
+      "url": "https://github.com/DimitriFourny/vibeOS",
+      "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
       "language": "Rust",
-      "license": "Apache-2.0",
+      "license": "MIT",
       "topics": [],
-      "stars": 861,
-      "forks": 59,
+      "stars": 839,
+      "forks": 95,
       "categories": [
-        "devtools"
+        "ai",
+        "desktop"
       ],
-      "gain": 846,
-      "daysCovered": 7,
+      "gain": 839,
+      "daysCovered": 3.3,
       "startStars": 0,
       "todayRank": null
     },
     {
       "rank": 40,
-      "id": 1428347546,
-      "fullName": "l0ng-ai/openidea",
-      "owner": "l0ng-ai",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/24760907?v=4",
-      "url": "https://github.com/l0ng-ai/openidea",
-      "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA - style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
-      "language": "TypeScript",
-      "license": "Apache-2.0",
-      "topics": [
-        "code-editor",
-        "cross-platform",
-        "dap",
-        "database-client",
-        "debugger",
-        "desktop-app",
-        "developer-tools",
-        "git",
-        "http-client",
-        "ide",
-        "intellij",
-        "lsp",
-        "rust",
-        "tauri",
-        "terminal"
-      ],
-      "stars": 13216,
-      "forks": 1259,
-      "categories": [
-        "desktop",
-        "devtools"
-      ],
-      "gain": 2533,
-      "daysCovered": 7,
-      "startStars": 10683,
-      "todayRank": 35,
-      "introduction": "OpenIDEA 是以 Rust 核心重寫的原生 IDE，沿用 IntelliJ IDEA 的快捷鍵、工具視窗與全域搜尋方式。它內置編輯器、除錯器、Git、終端機、資料庫及 HTTP 客戶端，覆蓋 60 種以上語言，可在 macOS、Windows 與 Linux 運行。官方基準顯示其啟動與記憶體佔用低於 IntelliJ IDEA；插件以沙箱 WebAssembly 執行，插件 API 仍屬預覽階段。"
-    },
-    {
-      "rank": 41,
-      "id": 1097346685,
-      "fullName": "pbakaus/impeccable",
-      "owner": "pbakaus",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/43004?v=4",
-      "url": "https://github.com/pbakaus/impeccable",
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "language": "Rust",
-      "license": "Apache-2.0",
-      "topics": [
-        "agent-skills",
-        "ai",
-        "anti-slop",
-        "design",
-        "slop"
-      ],
-      "stars": 123197,
-      "forks": 7514,
-      "categories": [
-        "ai"
-      ],
-      "gain": 4041,
-      "daysCovered": 7,
-      "startStars": 119156,
-      "todayRank": null
-    },
-    {
-      "rank": 42,
       "id": 1140843380,
       "fullName": "mvanhorn/last30days-skill",
       "owner": "mvanhorn",
@@ -1310,18 +1232,18 @@
         "twitter",
         "youtube"
       ],
-      "stars": 81605,
-      "forks": 7572,
+      "stars": 81797,
+      "forks": 7554,
       "categories": [
         "ai"
       ],
-      "gain": 3858,
+      "gain": 3866,
       "daysCovered": 7,
       "startStars": 77747,
       "todayRank": null
     },
     {
-      "rank": 43,
+      "rank": 41,
       "id": 1455879258,
       "fullName": "pithings/unkernel",
       "owner": "pithings",
@@ -1331,135 +1253,46 @@
       "language": "TypeScript",
       "license": "GPL-2.0",
       "topics": [],
-      "stars": 6672,
-      "forks": 517,
+      "stars": 6747,
+      "forks": 519,
       "categories": [
         "desktop"
       ],
-      "gain": 2299,
+      "gain": 2266,
       "daysCovered": 7,
       "startStars": 4373,
-      "todayRank": 46,
+      "todayRank": 49,
       "introduction": "unkernel 將 Linux 核心編譯成 WebAssembly，具備真實 MMU，未修改的 aarch64 程式由模擬器 kwemu 運行。它可在瀏覽器或 Node 啟動，約 0.3 秒進入 shell，但 CPU 密集工作較慢。"
     },
     {
-      "rank": 44,
-      "id": 1177402105,
-      "fullName": "heygen-com/hyperframes",
-      "owner": "heygen-com",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/65394575?v=4",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "language": "TypeScript",
+      "rank": 42,
+      "id": 1097346685,
+      "fullName": "pbakaus/impeccable",
+      "owner": "pbakaus",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/43004?v=4",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
       "license": "Apache-2.0",
       "topics": [
         "agent-skills",
         "ai",
-        "ai-agents",
-        "ai-video",
-        "ai-video-editor",
-        "animation",
-        "claude-code",
-        "ffmpeg",
-        "gsap",
-        "html",
-        "html-to-video",
-        "mcp",
-        "motion-graphics",
-        "puppeteer",
-        "remotion-alternative",
-        "rendering",
-        "typescript",
-        "video-editing",
-        "video-editor",
-        "video-generation"
+        "anti-slop",
+        "design",
+        "slop"
       ],
-      "stars": 96822,
-      "forks": 9221,
-      "categories": [
-        "ai",
-        "creative"
-      ],
-      "gain": 3897,
-      "daysCovered": 7,
-      "startStars": 92925,
-      "todayRank": null
-    },
-    {
-      "rank": 45,
-      "id": 1136590548,
-      "fullName": "affaan-m/ECC",
-      "owner": "affaan-m",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/124439313?v=4",
-      "url": "https://github.com/affaan-m/ECC",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "language": "JavaScript",
-      "license": "MIT",
-      "topics": [
-        "ai-agents",
-        "anthropic",
-        "claude",
-        "claude-code",
-        "developer-tools",
-        "llm",
-        "mcp",
-        "productivity"
-      ],
-      "stars": 317881,
-      "forks": 46540,
+      "stars": 123385,
+      "forks": 7530,
       "categories": [
         "ai"
       ],
-      "gain": 4695,
+      "gain": 4037,
       "daysCovered": 7,
-      "startStars": 313186,
+      "startStars": 119156,
       "todayRank": null
     },
     {
-      "rank": 46,
-      "id": 1467736489,
-      "fullName": "clipy-recorder/clipy",
-      "owner": "clipy-recorder",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/350477596?v=4",
-      "url": "https://github.com/clipy-recorder/clipy",
-      "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
-      "language": "Rust",
-      "license": "Apache-2.0",
-      "topics": [
-        "agent-readable",
-        "ai-agents",
-        "ai-screen-recorder",
-        "arec",
-        "claude-code",
-        "claude-code-plugin",
-        "codex",
-        "cursor",
-        "local-first",
-        "macos",
-        "mcp-server",
-        "privacy",
-        "rust",
-        "screen-recorder",
-        "screen-recording",
-        "tauri",
-        "transcription",
-        "typescript",
-        "video-to-markdown",
-        "windows"
-      ],
-      "stars": 2066,
-      "forks": 4300,
-      "categories": [
-        "ai",
-        "desktop"
-      ],
-      "gain": 1259,
-      "daysCovered": 7,
-      "startStars": 627,
-      "todayRank": null
-    },
-    {
-      "rank": 47,
+      "rank": 43,
       "id": 787076358,
       "fullName": "firecrawl/firecrawl",
       "owner": "firecrawl",
@@ -1489,40 +1322,123 @@
         "web-search",
         "webscraping"
       ],
-      "stars": 217719,
-      "forks": 11643,
+      "stars": 217874,
+      "forks": 11607,
       "categories": [
         "ai",
         "data"
       ],
-      "gain": 4501,
+      "gain": 4444,
       "daysCovered": 7,
       "startStars": 213218,
       "todayRank": null
     },
     {
-      "rank": 48,
-      "id": 1135847870,
-      "fullName": "google-labs-code/stitch-skills",
-      "owner": "google-labs-code",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/161364575?v=4",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "rank": 44,
+      "id": 1428347546,
+      "fullName": "l0ng-ai/openidea",
+      "owner": "l0ng-ai",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/24760907?v=4",
+      "url": "https://github.com/l0ng-ai/openidea",
+      "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA - style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "topics": [],
-      "stars": 17048,
-      "forks": 1926,
+      "topics": [
+        "code-editor",
+        "cross-platform",
+        "dap",
+        "database-client",
+        "debugger",
+        "desktop-app",
+        "developer-tools",
+        "git",
+        "http-client",
+        "ide",
+        "intellij",
+        "lsp",
+        "rust",
+        "tauri",
+        "terminal"
+      ],
+      "stars": 13298,
+      "forks": 1267,
+      "categories": [
+        "desktop",
+        "devtools"
+      ],
+      "gain": 2496,
+      "daysCovered": 7,
+      "startStars": 10683,
+      "todayRank": 37,
+      "introduction": "OpenIDEA 是以 Rust 核心重寫的原生 IDE，沿用 IntelliJ IDEA 的快捷鍵、工具視窗與全域搜尋方式。它內置編輯器、除錯器、Git、終端機、資料庫及 HTTP 客戶端，覆蓋 60 種以上語言，可在 macOS、Windows 與 Linux 運行。官方基準顯示其啟動與記憶體佔用低於 IntelliJ IDEA；插件以沙箱 WebAssembly 執行，插件 API 仍屬預覽階段。"
+    },
+    {
+      "rank": 45,
+      "id": 1136590548,
+      "fullName": "affaan-m/ECC",
+      "owner": "affaan-m",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/124439313?v=4",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
+      ],
+      "stars": 318081,
+      "forks": 46570,
       "categories": [
         "ai"
       ],
-      "gain": 2520,
+      "gain": 4672,
       "daysCovered": 7,
-      "startStars": 14528,
+      "startStars": 313186,
       "todayRank": null
     },
     {
-      "rank": 49,
+      "rank": 46,
+      "id": 1485318130,
+      "fullName": "atomsprout/vphone-windows",
+      "owner": "atomsprout",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/355637793?v=4",
+      "url": "https://github.com/atomsprout/vphone-windows",
+      "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+      "language": "PowerShell",
+      "license": null,
+      "topics": [
+        "arm64",
+        "emulator",
+        "ios",
+        "iphone",
+        "metal",
+        "qemu",
+        "reverse-engineering",
+        "tcg",
+        "virtualization",
+        "vphone",
+        "vulkan",
+        "windows"
+      ],
+      "stars": 823,
+      "forks": 77,
+      "categories": [
+        "mobile",
+        "games"
+      ],
+      "gain": 823,
+      "daysCovered": 1.6,
+      "startStars": 0,
+      "todayRank": null
+    },
+    {
+      "rank": 47,
       "id": 1106996539,
       "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
       "owner": "nextlevelbuilder",
@@ -1552,19 +1468,40 @@
         "uikit",
         "windsurf-ai"
       ],
-      "stars": 160088,
-      "forks": 16843,
+      "stars": 160327,
+      "forks": 16864,
       "categories": [
         "ai",
         "web"
       ],
-      "gain": 4012,
+      "gain": 4058,
       "daysCovered": 7,
       "startStars": 156076,
       "todayRank": null
     },
     {
-      "rank": 50,
+      "rank": 48,
+      "id": 1135847870,
+      "fullName": "google-labs-code/stitch-skills",
+      "owner": "google-labs-code",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/161364575?v=4",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "topics": [],
+      "stars": 17137,
+      "forks": 1885,
+      "categories": [
+        "ai"
+      ],
+      "gain": 2490,
+      "daysCovered": 7,
+      "startStars": 14528,
+      "todayRank": null
+    },
+    {
+      "rank": 49,
       "id": 1471624301,
       "fullName": "nexu-io/opengame",
       "owner": "nexu-io",
@@ -1595,17 +1532,46 @@
         "vibe-coding",
         "wechat-minigame"
       ],
-      "stars": 5921,
-      "forks": 904,
+      "stars": 6010,
+      "forks": 919,
       "categories": [
         "ai",
         "games"
       ],
-      "gain": 2069,
+      "gain": 2060,
       "daysCovered": 7,
       "startStars": 3852,
       "todayRank": 11,
       "introduction": "OpenGame 是開源的遊戲 agent 框架，可將 DeepSeek (DSH)、Claude Code、Codex 等本地編程 agent 變成 AI 遊戲工作室，透過單一提示詞生成可玩的 3D 遊戲或豎屏小遊戲。內置 25 個可玩範本，以 Game-as-Code 提供完整可編輯原始碼，支援一鍵 Remix 與 Re-style，並涵蓋素材生成、自動化測試、發布至 TapTap、微信、抖音等平台及可玩廣告網絡的流程。本地運行需 Git、Git LFS、npm 及 Node.js 22.18 或以上。"
+    },
+    {
+      "rank": 50,
+      "id": 1460598165,
+      "fullName": "WhiteBr1ck/agy-powertools",
+      "owner": "WhiteBr1ck",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/187858878?v=4",
+      "url": "https://github.com/WhiteBr1ck/agy-powertools",
+      "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "antigravity",
+        "antigravity-plugin",
+        "codex",
+        "telemetry",
+        "ui-enhancement"
+      ],
+      "stars": 5166,
+      "forks": 265,
+      "categories": [
+        "ai",
+        "web"
+      ],
+      "gain": 1989,
+      "daysCovered": 7,
+      "startStars": 3082,
+      "todayRank": 19,
+      "introduction": "Agy Powertools 是 Antigravity 2.0 的原生增强插件，經本機調試接口掛載，以唯讀方式解析本機 SQLite 與 JSONL 會話記錄，不修改客戶端檔案。它提供 13 種介面語言、上下文與用量統計、緊湊排版、會話分支與編輯、多裝置同步及 SSH 與 WSL2 支援；多帳號切換與免 TUN 代理等功能預設關閉。使用前須已安裝並啟動 Antigravity。"
     }
   ]
 }
