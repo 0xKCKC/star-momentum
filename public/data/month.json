@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T16:00:53.081Z",
+  "generatedAt": "2026-12-13T23:12:47.151Z",
   "dataDate": "2026-12-14",
   "period": "month",
-  "candidateCount": 723,
+  "candidateCount": 726,
   "repositories": [
     {
       "rank": 1,
@@ -25,16 +25,16 @@
         "rust",
         "step"
       ],
-      "stars": 22638,
-      "forks": 1761,
+      "stars": 23358,
+      "forks": 1818,
       "categories": [
         "creative",
         "ai"
       ],
-      "gain": 22638,
-      "daysCovered": 10.9,
+      "gain": 23358,
+      "daysCovered": 11.2,
       "startStars": 0,
-      "todayRank": 1,
+      "todayRank": 2,
       "introduction": "Sculta 是以純 Rust 編寫的無介面多面體建模引擎（headless），供 AI agent 透過 CLI、WASM 或 MCP server 驅動，體積約 1.7 MB。它以宣告式 Sculta-Pipe 語言配合語意選擇器建模，內建嚴格流形布林運算與零 GPU 渲染，可輸出 STEP、GLB 等格式。"
     },
     {
@@ -48,60 +48,44 @@
       "language": "HLSL",
       "license": "GPL-3.0",
       "topics": [],
-      "stars": 16654,
-      "forks": 2639,
+      "stars": 16730,
+      "forks": 2651,
       "categories": [
-        "games"
+        "games",
+        "creative"
       ],
-      "gain": 16654,
-      "daysCovered": 8.2,
+      "gain": 16730,
+      "daysCovered": 8.5,
       "startStars": 0,
-      "todayRank": 10,
+      "todayRank": 17,
       "introduction": "LarpCity 是 VIctory 的修改版本，作為兼容層，可在 Windows 上以自備檔案原生運行某款 Xbox Series 遊戲；它並非 CNF 原本的 larp，亦不屬於其他分支。專案本身不含任何遊戲檔案、程式碼或素材，須自備遊戲副本，與遊戲開發商及發行商並無關聯。此版本加入鍵盤滑鼠及 DualSense 支援、多種升頻與畫格生成技術，並提供十一種語言的介面。"
     },
     {
       "rank": 3,
-      "id": 1459971684,
-      "fullName": "erkamyaman/rust-anything",
-      "owner": "erkamyaman",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/88717125?v=4",
-      "url": "https://github.com/erkamyaman/rust-anything",
-      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-      "language": "Rust",
-      "license": "MIT",
+      "id": 1489890511,
+      "fullName": "tiann/iDroid",
+      "owner": "tiann",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/4233744?v=4",
+      "url": "https://github.com/tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "language": "C++",
+      "license": "GPL-3.0",
       "topics": [
-        "agent-skills",
-        "claude-code",
-        "cli",
-        "code-migration",
-        "codex",
-        "ffi",
-        "golang",
-        "java",
-        "javascript",
-        "mcp",
-        "migration",
-        "napi",
-        "performance",
-        "porting",
-        "pyo3",
-        "python",
-        "rea",
-        "rewrite",
-        "rust",
-        "typescript"
+        "android",
+        "ios",
+        "virtual-machine"
       ],
-      "stars": 16478,
-      "forks": 1404,
+      "stars": 11467,
+      "forks": 1243,
       "categories": [
-        "ai",
-        "devtools"
+        "mobile",
+        "desktop"
       ],
-      "gain": 16478,
-      "daysCovered": 27.2,
+      "gain": 11467,
+      "daysCovered": 4.4,
       "startStars": 0,
-      "todayRank": 27,
-      "introduction": "Rust Anything 是配合編碼代理把應用逐部分改寫成 Rust 的工具。它本身不含翻譯器，由代理撰寫 Rust，並錄下原程式每次呼叫的回傳、錯誤與輸出，逐項對照移植版本，全部吻合且通過 clippy、測試及 unsafe 檢查後才算完成。工具在本機運行、免費開源、無需帳戶，支援 TypeScript、Python、Go、Java、C 等語言，Kotlin、PowerShell 及 Swift 目前僅在測試樣本上驗證。"
+      "todayRank": 9,
+      "introduction": "iDroid 讓未經修改的 iOS 以普通應用程式形式在 Android 手機的 arm64 CPU 上原生運行，無需 root、刷機或 CPU 模擬。它以自家 ikernel 代替 Apple 的 XNU 內核，透過 seccomp 攔截系統呼叫，各 iOS 程序以 Linux 進程運行；圖形可經 Vulkan 硬件加速，並支援觸控、音效、網絡及安裝未加密的 .ipa。項目仍在開發階段，對裝置規格有要求，且不含 Apple 軟件，固件於設定時從 Apple 伺服器下載。"
     },
     {
       "rank": 4,
@@ -122,47 +106,20 @@
         "llm-agents",
         "terminal-agent"
       ],
-      "stars": 11247,
-      "forks": 873,
+      "stars": 11342,
+      "forks": 884,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 11247,
-      "daysCovered": 26.3,
+      "gain": 11342,
+      "daysCovered": 26.6,
       "startStars": 0,
-      "todayRank": 14,
+      "todayRank": 23,
       "introduction": "Freehand 是 Microsoft Research AgentOpt 系列的代理框架，只向模型提供約二百字的執行環境說明和一個 bash 工具，由模型自行管理上下文，並在每回合後顯示上下文用量、成本與耗時。官方稱配合前沿模型時，它在多項基準測試中得分最高、成本最低，但較弱模型用傳統框架表現更好。目前屬 alpha 版本，不設沙箱，僅支援 macOS 與 Linux。"
     },
     {
       "rank": 5,
-      "id": 1489890511,
-      "fullName": "tiann/iDroid",
-      "owner": "tiann",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/4233744?v=4",
-      "url": "https://github.com/tiann/iDroid",
-      "description": "Open an app. You're in iOS.",
-      "language": "C++",
-      "license": "GPL-3.0",
-      "topics": [
-        "android",
-        "ios",
-        "virtual-machine"
-      ],
-      "stars": 11163,
-      "forks": 1207,
-      "categories": [
-        "mobile",
-        "desktop"
-      ],
-      "gain": 11163,
-      "daysCovered": 4.1,
-      "startStars": 0,
-      "todayRank": 5,
-      "introduction": "iDroid 讓未經修改的 iOS 以普通應用程式形式在 Android 手機的 arm64 CPU 上原生運行，無需 root、刷機或 CPU 模擬。它以自家 ikernel 代替 Apple 的 XNU 內核，透過 seccomp 攔截系統呼叫，各 iOS 程序以 Linux 進程運行；圖形可經 Vulkan 硬件加速，並支援觸控、音效、網絡及安裝未加密的 .ipa。項目仍在開發階段，對裝置規格有要求，且不含 Apple 軟件，固件於設定時從 Apple 伺服器下載。"
-    },
-    {
-      "rank": 6,
       "id": 1474889702,
       "fullName": "nvdriver/nvdriver",
       "owner": "nvdriver",
@@ -172,40 +129,42 @@
       "language": "Rust",
       "license": "MIT",
       "topics": [],
-      "stars": 8510,
-      "forks": 1067,
+      "stars": 8587,
+      "forks": 1074,
       "categories": [
         "other"
       ],
-      "gain": 8510,
-      "daysCovered": 15.8,
+      "gain": 8587,
+      "daysCovered": 16.1,
       "startStars": 0,
-      "todayRank": 3,
+      "todayRank": 5,
       "introduction": "nvdriver 是 clean-room 開發的開源 Rust Linux 內核驅動，旨在完整替代 NVIDIA 專有驅動，可直接配合未修改的 CUDA、NVML、Vulkan/OpenGL 等用戶空間程式運作，並移除原廠軟件限制。同一套代碼庫涵蓋 Maxwell 至 Blackwell、Rubin 等 GPU，並同時支援 pre-GSP 與 GSP-RM 啟動；目前僅支援 Linux。"
     },
     {
-      "rank": 7,
-      "id": 1458720005,
-      "fullName": "Hut-hzf/ung220z-tool",
-      "owner": "Hut-hzf",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/192405006?v=4",
-      "url": "https://github.com/Hut-hzf/ung220z-tool",
-      "description": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
-      "language": "Python",
-      "license": "MIT",
+      "rank": 6,
+      "id": 1486230957,
+      "fullName": "skuza-oss/vodka",
+      "owner": "skuza-oss",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/343916803?v=4",
+      "url": "https://github.com/skuza-oss/vodka",
+      "description": "VODKA - high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "language": "HLSL",
+      "license": "GPL-3.0",
       "topics": [],
-      "stars": 8277,
-      "forks": 1742,
+      "stars": 8049,
+      "forks": 817,
       "categories": [
-        "security"
+        "games",
+        "desktop"
       ],
-      "gain": 8277,
-      "daysCovered": 28.2,
+      "gain": 8049,
+      "daysCovered": 7.1,
       "startStars": 0,
-      "todayRank": null
+      "todayRank": 10,
+      "introduction": "VODKA是skuza開發、源自larp的Windows x64相容層，用以運行自備的Xbox Series遊戲，主打高幀率、VRAM穩定與簡易設定。它只支援NVIDIA RTX顯示卡，內建MFG-Unlocker可啟用DLSS Frame Generation。"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": 1466635339,
       "fullName": "EL4CTEO/fast-anything",
       "owner": "EL4CTEO",
@@ -236,64 +195,20 @@
         "rust",
         "typescript"
       ],
-      "stars": 7430,
-      "forks": 582,
+      "stars": 7474,
+      "forks": 586,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 7430,
-      "daysCovered": 22.1,
+      "gain": 7474,
+      "daysCovered": 22.4,
       "startStars": 0,
-      "todayRank": null
+      "todayRank": 38,
+      "introduction": "Fast Anything 是 Rust 開發的命令列工具，並提供 MCP server 及 coding agent 插件。輸入緩慢指令後，它會分析運行、在私人副本中測試改動，並展示 diff、節省時間與記憶體成本；可選原語言優化、移植或在同一負載比較。函數分析支援 15 種語言，量測不確定時標為 inconclusive，不可套用改動；需 Node 24.14 或以上及 Git，並以你的權限執行。"
     },
     {
-      "rank": 9,
-      "id": 1486230957,
-      "fullName": "skuza-oss/vodka",
-      "owner": "skuza-oss",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/343916803?v=4",
-      "url": "https://github.com/skuza-oss/vodka",
-      "description": "VODKA - high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "language": "HLSL",
-      "license": "GPL-3.0",
-      "topics": [],
-      "stars": 7377,
-      "forks": 739,
-      "categories": [
-        "games",
-        "desktop"
-      ],
-      "gain": 7377,
-      "daysCovered": 6.8,
-      "startStars": 0,
-      "todayRank": 11,
-      "introduction": "VODKA是skuza開發、源自larp的Windows x64相容層，用以運行自備的Xbox Series遊戲，主打高幀率、VRAM穩定與簡易設定。它只支援NVIDIA RTX顯示卡，內建MFG-Unlocker可啟用DLSS Frame Generation。"
-    },
-    {
-      "rank": 10,
-      "id": 1480450111,
-      "fullName": "mxhm11cr/WSM",
-      "owner": "mxhm11cr",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/100222176?v=4",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
-      "language": "C++",
-      "license": "Apache-2.0",
-      "topics": [],
-      "stars": 7289,
-      "forks": 469,
-      "categories": [
-        "desktop",
-        "mobile"
-      ],
-      "gain": 7289,
-      "daysCovered": 11.3,
-      "startStars": 0,
-      "todayRank": null
-    },
-    {
-      "rank": 11,
+      "rank": 8,
       "id": 1471422729,
       "fullName": "alesha-pro/llm.asm",
       "owner": "alesha-pro",
@@ -318,20 +233,42 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 7265,
-      "forks": 1079,
+      "stars": 7442,
+      "forks": 1111,
       "categories": [
         "ai",
         "desktop"
       ],
-      "gain": 7265,
-      "daysCovered": 18.4,
+      "gain": 7442,
+      "daysCovered": 18.7,
       "startStars": 0,
-      "todayRank": 23,
+      "todayRank": 4,
       "introduction": "llm.asm 是以純 x86-64 匯編及手寫 Ampere SASS 寫成的裸機 AI 作業系統兼 GPU 推理引擎。它不經 Linux、CUDA、驅動或 libc，由 UEFI 直接啟動，在單張 RTX 3090 的 22GB 顯存上運行 Qwen4-35B-A3B（64K 上下文），並內置 Tiny C 編譯器，可即時編譯及熱載入 Ring-0 應用；裸機 GPU 部分目前對應 RTX 30 系 Ampere。"
     },
     {
-      "rank": 12,
+      "rank": 9,
+      "id": 1480450111,
+      "fullName": "mxhm11cr/WSM",
+      "owner": "mxhm11cr",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/100222176?v=4",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
+      "language": "C++",
+      "license": "Apache-2.0",
+      "topics": [],
+      "stars": 7315,
+      "forks": 470,
+      "categories": [
+        "desktop",
+        "mobile"
+      ],
+      "gain": 7315,
+      "daysCovered": 11.6,
+      "startStars": 0,
+      "todayRank": null
+    },
+    {
+      "rank": 10,
       "id": 1485412935,
       "fullName": "HKUDS/Game-Anything",
       "owner": "HKUDS",
@@ -352,20 +289,20 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 6916,
-      "forks": 659,
+      "stars": 7012,
+      "forks": 666,
       "categories": [
         "ai",
         "games"
       ],
-      "gain": 6916,
-      "daysCovered": 7.5,
+      "gain": 7012,
+      "daysCovered": 7.8,
       "startStars": 0,
-      "todayRank": 19,
+      "todayRank": 6,
       "introduction": "Game-Anything 是把學習主題轉化為互動瀏覽器遊戲的開源工具。用戶在 AI 編碼助手中描述學習目標，系統便生成以遊戲規則承載知識的遊戲，玩家透過決策、即時回饋與重玩掌握概念，並可經 ga harness 驗證後發佈至 GameHub。每款遊戲同時是 AI agent 的訓練環境，AGX 平台則讓 agent 參與對戰；使用前須安裝 Node 與 Python。"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": 1471624301,
       "fullName": "nexu-io/opengame",
       "owner": "nexu-io",
@@ -396,19 +333,19 @@
         "vibe-coding",
         "wechat-minigame"
       ],
-      "stars": 6814,
+      "stars": 6829,
       "forks": 1028,
       "categories": [
         "ai",
         "games"
       ],
-      "gain": 6814,
-      "daysCovered": 18.2,
+      "gain": 6829,
+      "daysCovered": 18.5,
       "startStars": 0,
       "todayRank": null
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": 1468649172,
       "fullName": "DeadInternetStudios/100x-engineer-skill",
       "owner": "DeadInternetStudios",
@@ -439,20 +376,20 @@
         "verification",
         "windsurf"
       ],
-      "stars": 6742,
-      "forks": 522,
+      "stars": 6804,
+      "forks": 523,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 6742,
-      "daysCovered": 20.2,
+      "gain": 6804,
+      "daysCovered": 20.5,
       "startStars": 0,
-      "todayRank": 4,
+      "todayRank": 14,
       "introduction": "100x-engineer-skill 是開源技能，供 Claude Code、Cursor 等能載入 SKILL.md 的編碼代理使用。它把工作拆成小區塊，逐塊寫下狀態、前置與後置條件、不變量等性質，建立模型窮舉檢查，再核對區塊交接，並由第二個模型審查程式碼與截圖。驗證紀錄存於倉庫的 verify/ledger.tsv，程式碼一改動即失效，須重新核對；每次執行動輒數小時，不適合單行修正的小事。"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": 1465281397,
       "fullName": "AFK-surf/xnulinux",
       "owner": "AFK-surf",
@@ -462,18 +399,18 @@
       "language": "C",
       "license": null,
       "topics": [],
-      "stars": 6493,
-      "forks": 390,
+      "stars": 6508,
+      "forks": 391,
       "categories": [
         "desktop"
       ],
-      "gain": 6493,
-      "daysCovered": 23.2,
+      "gain": 6508,
+      "daysCovered": 23.5,
       "startStars": 0,
       "todayRank": null
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": 1460598165,
       "fullName": "WhiteBr1ck/agy-powertools",
       "owner": "WhiteBr1ck",
@@ -489,20 +426,18 @@
         "telemetry",
         "ui-enhancement"
       ],
-      "stars": 6362,
+      "stars": 6377,
       "forks": 341,
       "categories": [
-        "ai",
-        "web"
+        "ai"
       ],
-      "gain": 6362,
-      "daysCovered": 26.8,
+      "gain": 6377,
+      "daysCovered": 27.1,
       "startStars": 0,
-      "todayRank": 46,
-      "introduction": "Agy Powertools 是 Antigravity 2.0 的本地增強插件，經本機調試接口掛載，只讀解析本地會話資料庫與日誌，不改動客戶端安裝檔案。功能包括 13 種界面語言、上下文與用量統計、多賬號切換、免 TUN 代理及 SSH、WSL2 支援，並可將任務委派給本機 Codex 等子智能體；多項功能預設關閉或屬 Beta，且須先啟動過 Antigravity。"
+      "todayRank": null
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": 1491559010,
       "fullName": "51bodila/all-uncensored-ai",
       "owner": "51bodila",
@@ -526,20 +461,20 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 6097,
-      "forks": 623,
+      "stars": 6191,
+      "forks": 630,
       "categories": [
         "ai",
         "infra"
       ],
-      "gain": 6097,
-      "daysCovered": 3,
+      "gain": 6191,
+      "daysCovered": 3.3,
       "startStars": 0,
-      "todayRank": 24,
+      "todayRank": 31,
       "introduction": "51bodila/all-uncensored-ai 是一套免費、離線及私密的無審查 AI 工具，可在電腦或手機使用；透過 uai 指令檢查 GPU、RAM 與磁碟空間，自動挑選並安裝 Ollama 及合適模型，按剩餘記憶體設定 8K 至 64K 上下文，並測試速度與回答率。它以 UGI 與 NatInt 為模型排名，可比較無審查版與原廠版；Mac、Linux 及手機尚未實測，部分模型需改用 llama.cpp。"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "id": 1473500322,
       "fullName": "gary23w/f-ck_data_brokers",
       "owner": "gary23w",
@@ -564,19 +499,19 @@
         "privacy-tools",
         "python"
       ],
-      "stars": 5605,
-      "forks": 511,
+      "stars": 6104,
+      "forks": 543,
       "categories": [
         "security"
       ],
-      "gain": 5605,
-      "daysCovered": 16.9,
+      "gain": 6104,
+      "daysCovered": 17.2,
       "startStars": 0,
-      "todayRank": 25,
+      "todayRank": 3,
       "introduction": "f*ck_data_brokers.py 是免費、無依賴的單一 Python 檔案，向數據中介商發出刪除及退出要求。它依用戶所在地法例撰寫法律函件，經電郵信箱發送，並解讀回覆及跟進未回覆者，兼作 MCP 伺服器供 AI 助理操作；須有 Python 3.8 或以上及電郵地址。"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": 1463683138,
       "fullName": "INK-Q/agy-fast",
       "owner": "INK-Q",
@@ -607,19 +542,19 @@
         "plugin",
         "token-optimization"
       ],
-      "stars": 5557,
-      "forks": 272,
+      "stars": 5564,
+      "forks": 273,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 5557,
-      "daysCovered": 24.5,
+      "gain": 5564,
+      "daysCovered": 24.8,
       "startStars": 0,
       "todayRank": null
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": 1460834967,
       "fullName": "RMvdesi/obsidian-prism",
       "owner": "RMvdesi",
@@ -639,19 +574,19 @@
         "ui-theme",
         "webgl2"
       ],
-      "stars": 5556,
-      "forks": 259,
+      "stars": 5563,
+      "forks": 260,
       "categories": [
         "devtools",
         "desktop"
       ],
-      "gain": 5556,
-      "daysCovered": 26.5,
+      "gain": 5563,
+      "daysCovered": 26.8,
       "startStars": 0,
       "todayRank": null
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": 1472124387,
       "fullName": "Reukix/Reloc",
       "owner": "Reukix",
@@ -662,17 +597,61 @@
       "license": "AGPL-3.0",
       "topics": [],
       "stars": 5430,
-      "forks": 1607,
+      "forks": 1608,
       "categories": [
         "mobile"
       ],
       "gain": 5430,
-      "daysCovered": 17.9,
+      "daysCovered": 18.2,
       "startStars": 0,
       "todayRank": null
     },
     {
-      "rank": 22,
+      "rank": 20,
+      "id": 1459971684,
+      "fullName": "erkamyaman/rust-anything",
+      "owner": "erkamyaman",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/88717125?v=4",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "cli",
+        "code-migration",
+        "codex",
+        "ffi",
+        "golang",
+        "java",
+        "javascript",
+        "mcp",
+        "migration",
+        "napi",
+        "performance",
+        "porting",
+        "pyo3",
+        "python",
+        "rea",
+        "rewrite",
+        "rust",
+        "typescript"
+      ],
+      "stars": 16535,
+      "forks": 1409,
+      "categories": [
+        "ai",
+        "devtools"
+      ],
+      "gain": 14554,
+      "daysCovered": 25.6,
+      "startStars": 1981,
+      "todayRank": 29,
+      "introduction": "Rust Anything 是配合編碼代理把應用逐部分改寫成 Rust 的工具。它本身不含翻譯器，由代理撰寫 Rust，並錄下原程式每次呼叫的回傳、錯誤與輸出，逐項對照移植版本，全部吻合且通過 clippy、測試及 unsafe 檢查後才算完成。工具在本機運行、免費開源、無需帳戶，支援 TypeScript、Python、Go、Java、C 等語言，Kotlin、PowerShell 及 Swift 目前僅在測試樣本上驗證。"
+    },
+    {
+      "rank": 21,
       "id": 1471167766,
       "fullName": "baidu/Unlimited-SVG",
       "owner": "baidu",
@@ -682,20 +661,18 @@
       "language": "Python",
       "license": "MIT",
       "topics": [],
-      "stars": 5063,
-      "forks": 401,
+      "stars": 5102,
+      "forks": 406,
       "categories": [
-        "ai",
-        "creative"
+        "other"
       ],
-      "gain": 5063,
-      "daysCovered": 18.5,
+      "gain": 5102,
+      "daysCovered": 18.8,
       "startStars": 0,
-      "todayRank": 42,
-      "introduction": "Unlimited-SVG 是建基於 DeepSeek-OCR 的多模態模型，能把圖像重繪成結構化、可編輯的 SVG。DeepEncoder 將 2048×2048 圖像壓縮為 1024 個視覺 token 並保留細節；解碼端採用 MoE 架構，每個 token 僅激活約 0.5B 參數，可在逾 10000 token 的長序列下維持實時生成。推理須於 x86-64 Linux 配合兼容 NVIDIA 驅動及支援 BF16 的 GPU 運行。"
+      "todayRank": null
     },
     {
-      "rank": 23,
+      "rank": 22,
       "id": 1183888342,
       "fullName": "stablyai/orca",
       "owner": "stablyai",
@@ -726,20 +703,20 @@
         "worktrees",
         "yc-backed"
       ],
-      "stars": 179156,
-      "forks": 11562,
+      "stars": 179564,
+      "forks": 11583,
       "categories": [
         "ai",
-        "desktop"
+        "devtools"
       ],
-      "gain": 54975,
+      "gain": 54835,
       "daysCovered": 30,
       "startStars": 124158,
-      "todayRank": 40,
+      "todayRank": 42,
       "introduction": "Orca 是一個開源的 agent IDE，讓你以自己的 Claude Code 或 Codex 帳戶運行多個 bot。你可以在 Slack、Linear、GitHub 或手機上分派任務，完成後在同一處審閱已測試的 pull request。它提供桌面、手機及遠端主機版本，可把對話在聊天介面與命令列之間切換，並以並行 worktree 隔離多個 agent 的工作；凡能在終端運行的 CLI agent 皆可使用，手機 app 則需與桌面端配對。"
     },
     {
-      "rank": 24,
+      "rank": 23,
       "id": 1461522454,
       "fullName": "Lemxy/WinRust",
       "owner": "Lemxy",
@@ -749,16 +726,39 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [],
-      "stars": 4616,
-      "forks": 298,
+      "stars": 4688,
+      "forks": 307,
       "categories": [
         "desktop"
       ],
-      "gain": 4616,
-      "daysCovered": 26.1,
+      "gain": 4688,
+      "daysCovered": 26.4,
       "startStars": 0,
-      "todayRank": 17,
+      "todayRank": 15,
       "introduction": "WinRust 是以 Rust 重寫的 Windows 外殼替代方案，單一安裝程式已包含工作列、檔案總管、NTFS 全碟搜尋、工作管理員及系統設定。安裝後會隱藏原有工作列、停用 Windows Search，並可改用自家檔案總管取代系統外殼，所有改動可在解除安裝時還原。它僅支援 Windows 10/11 x64，安裝檔未經數碼簽署，宜先在虛擬機試裝。"
+    },
+    {
+      "rank": 24,
+      "id": 1471593203,
+      "fullName": "rokartur/rscode",
+      "owner": "rokartur",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/79342641?v=4",
+      "url": "https://github.com/rokartur/rscode",
+      "description": "Visual Studio Code, rebuilt in Rust",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "topics": [],
+      "stars": 4588,
+      "forks": 254,
+      "categories": [
+        "devtools",
+        "desktop"
+      ],
+      "gain": 4588,
+      "daysCovered": 18.5,
+      "startStars": 0,
+      "todayRank": 1,
+      "introduction": "RSCode 以 Rust 配合 GPUI 將 VS Code 1.150.0 重建成原生應用，工作台、編輯器及服務均用 Rust，擴充功能透過 Bun 上的 VS Code 擴充主機原樣執行，並非分支。它保留相同介面、快捷鍵與擴充 API，擴充功能來自 Open VSX，其基準測試顯示啟動及記憶體表現優於 VS Code。現有 macOS 與 Linux 版，Windows 仍在開發，Linux 版屬預覽，部分功能受限。"
     },
     {
       "rank": 25,
@@ -771,14 +771,14 @@
       "language": "JavaScript",
       "license": "MIT",
       "topics": [],
-      "stars": 4551,
-      "forks": 441,
+      "stars": 4568,
+      "forks": 442,
       "categories": [
         "ai",
         "games"
       ],
-      "gain": 4551,
-      "daysCovered": 22.6,
+      "gain": 4568,
+      "daysCovered": 22.9,
       "startStars": 0,
       "todayRank": null
     },
@@ -798,16 +798,15 @@
         "rust",
         "verification"
       ],
-      "stars": 4535,
+      "stars": 4547,
       "forks": 146,
       "categories": [
-        "devtools"
+        "other"
       ],
-      "gain": 4535,
-      "daysCovered": 18.9,
+      "gain": 4547,
+      "daysCovered": 19.2,
       "startStars": 0,
-      "todayRank": 47,
-      "introduction": "Anneal 是針對 Rust 的形式驗證器，要求使用者提供程式、行為規格及符合規格的證明，再由 Lean 4 的小型核心檢查，並產生可讀的 receipt，列明已證明、假設及不正確的部分。它把驗證延伸至 unsafe Rust 及記憶體安全以外的性質。目前屬 alpha 階段，仍在快速開發，尚未能可靠判斷程式正確性，卻有助找出程式錯誤。"
+      "todayRank": null
     },
     {
       "rank": 27,
@@ -823,13 +822,13 @@
         "algorithmic-trading",
         "claude"
       ],
-      "stars": 4499,
-      "forks": 667,
+      "stars": 4510,
+      "forks": 670,
       "categories": [
         "ai"
       ],
-      "gain": 4499,
-      "daysCovered": 5.2,
+      "gain": 4510,
+      "daysCovered": 5.5,
       "startStars": 0,
       "todayRank": null
     },
@@ -865,14 +864,14 @@
         "test-automation",
         "ui-testing"
       ],
-      "stars": 4438,
-      "forks": 517,
+      "stars": 4453,
+      "forks": 521,
       "categories": [
         "ai",
         "mobile"
       ],
-      "gain": 4438,
-      "daysCovered": 26.9,
+      "gain": 4453,
+      "daysCovered": 27.2,
       "startStars": 0,
       "todayRank": null
     },
@@ -908,15 +907,15 @@
         "video-player",
         "windows"
       ],
-      "stars": 4315,
-      "forks": 418,
+      "stars": 4360,
+      "forks": 420,
       "categories": [
         "desktop"
       ],
-      "gain": 4315,
-      "daysCovered": 28,
+      "gain": 4360,
+      "daysCovered": 28.3,
       "startStars": 0,
-      "todayRank": 6,
+      "todayRank": 8,
       "introduction": "MyDouyin 是基於 Go 與 MyGo 的個人開源原生多端客戶端，在輕量窗口內整合抖音、紅果短劇、TikTok、bilibili、YouTube、番茄小說及聚合直播等十種模式，另設插件市場按需擴充。它不依賴 Electron、安卓模擬器或 FFmpeg，影片直接交由系統硬件解碼，覆蓋 macOS、Windows、Android 與 Android TV。Linux 桌面端目前仍屬實驗性質。"
     },
     {
@@ -941,15 +940,15 @@
         "whpx",
         "windows"
       ],
-      "stars": 4162,
-      "forks": 345,
+      "stars": 4196,
+      "forks": 347,
       "categories": [
         "desktop"
       ],
-      "gain": 4162,
-      "daysCovered": 15.2,
+      "gain": 4196,
+      "daysCovered": 15.5,
       "startStars": 0,
-      "todayRank": 7,
+      "todayRank": 21,
       "introduction": "Reims-Go 是 Windows 桌面應用，把 reims-vgpu 執行環境安裝、macOS 下載、虛擬機建立與日常操作收於同一視窗。macOS 的 Metal 圖形經 Vulkan 交由 Windows 獨立顯卡加速，安裝器取自 Apple，於 Recovery 一鍵開始安裝，並支援剪貼板、共享資料夾與拖放檔案。目前仍在早期開發，測試集中於 NVIDIA RTX 及 macOS Tahoe 26，須在 BIOS 開啟虛擬化並具備支援 Vulkan 的獨立顯卡。"
     },
     {
@@ -963,18 +962,39 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [],
-      "stars": 3891,
-      "forks": 218,
+      "stars": 3903,
+      "forks": 219,
       "categories": [
         "ai"
       ],
-      "gain": 3891,
-      "daysCovered": 11.7,
+      "gain": 3903,
+      "daysCovered": 12,
       "startStars": 0,
       "todayRank": null
     },
     {
       "rank": 32,
+      "id": 1458720005,
+      "fullName": "Hut-hzf/ung220z-tool",
+      "owner": "Hut-hzf",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/192405006?v=4",
+      "url": "https://github.com/Hut-hzf/ung220z-tool",
+      "description": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "stars": 8292,
+      "forks": 1745,
+      "categories": [
+        "security"
+      ],
+      "gain": 7662,
+      "daysCovered": 25.6,
+      "startStars": 630,
+      "todayRank": null
+    },
+    {
+      "rank": 33,
       "id": 1490501084,
       "fullName": "51bodila/quant-trading-math",
       "owner": "51bodila",
@@ -991,44 +1011,13 @@
         "quant-interview",
         "quantitative-finance"
       ],
-      "stars": 3732,
-      "forks": 833,
+      "stars": 3773,
+      "forks": 839,
       "categories": [
         "learning"
       ],
-      "gain": 3732,
-      "daysCovered": 3.7,
-      "startStars": 0,
-      "todayRank": 35,
-      "introduction": "quant-trading-math 把量化交易機械人背後的核心數學整理成十個級別、五十條公式，每條附白話解釋、逐步計算、面試題及可直接匯入的已測試 Python 函數。另設 qtmath-check 指令，輸入策略每日回報即可檢定 Sharpe 顯著性並給出結論；亦可作為 MCP server 接駁 Claude、Cursor，讓 AI 呼叫已測試函數而非自行估算。惟它屬統計檢定，無法識別前視偏差或遺漏的交易成本。"
-    },
-    {
-      "rank": 33,
-      "id": 1460716130,
-      "fullName": "zheznanohana/nekodrop",
-      "owner": "zheznanohana",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/166991689?v=4",
-      "url": "https://github.com/zheznanohana/nekodrop",
-      "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) - no dongle, no VM, no Mac",
-      "language": "C#",
-      "license": "GPL-2.0",
-      "topics": [
-        "airdrop",
-        "awdl",
-        "cpp20",
-        "csharp",
-        "iwlwifi",
-        "wifi",
-        "windows"
-      ],
-      "stars": 3576,
-      "forks": 247,
-      "categories": [
-        "desktop",
-        "learning"
-      ],
-      "gain": 3576,
-      "daysCovered": 26.7,
+      "gain": 3773,
+      "daysCovered": 4,
       "startStars": 0,
       "todayRank": null
     },
@@ -1054,20 +1043,48 @@
         "model-provider",
         "openai-compatible"
       ],
-      "stars": 97924,
-      "forks": 2832,
+      "stars": 97971,
+      "forks": 2835,
       "categories": [
-        "ai",
-        "devtools"
+        "ai"
       ],
-      "gain": 25391,
+      "gain": 25186,
       "daysCovered": 30,
       "startStars": 72523,
-      "todayRank": 31,
-      "introduction": "dsh-our-free-model 是 DeepSeek Harness（dsh）的模型 provider 插件，安裝後模型選擇器會多出免登入、免 API Key 的免費車道，並可接入自備帳號、自備 Key，以及把多個模型串成降級鏈。插件以純掛載方式運作，不改內核、無構建步驟、零依賴，另附 OpenAI 兼容的本地轉發端口。免費額度由上游單方面提供，可能限流或下線，Kilo 免費池的提示詞亦可能被記錄。"
+      "todayRank": null
     },
     {
       "rank": 35,
+      "id": 1460716130,
+      "fullName": "zheznanohana/nekodrop",
+      "owner": "zheznanohana",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/166991689?v=4",
+      "url": "https://github.com/zheznanohana/nekodrop",
+      "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) - no dongle, no VM, no Mac",
+      "language": "C#",
+      "license": "GPL-2.0",
+      "topics": [
+        "airdrop",
+        "awdl",
+        "cpp20",
+        "csharp",
+        "iwlwifi",
+        "wifi",
+        "windows"
+      ],
+      "stars": 3593,
+      "forks": 248,
+      "categories": [
+        "desktop",
+        "learning"
+      ],
+      "gain": 3593,
+      "daysCovered": 27,
+      "startStars": 0,
+      "todayRank": null
+    },
+    {
+      "rank": 36,
       "id": 1463963309,
       "fullName": "iamajmeena/neonclipping",
       "owner": "iamajmeena",
@@ -1094,19 +1111,19 @@
         "youtube-shorts-generator",
         "yt-dlp"
       ],
-      "stars": 3574,
+      "stars": 3584,
       "forks": 265,
       "categories": [
         "ai",
         "creative"
       ],
-      "gain": 3574,
-      "daysCovered": 24.3,
+      "gain": 3584,
+      "daysCovered": 24.6,
       "startStars": 0,
       "todayRank": null
     },
     {
-      "rank": 36,
+      "rank": 37,
       "id": 1484743156,
       "fullName": "Covex-Code/covex-neuron",
       "owner": "Covex-Code",
@@ -1124,38 +1141,15 @@
         "pytorch",
         "vllm"
       ],
-      "stars": 3473,
+      "stars": 3471,
       "forks": 1805,
       "categories": [
         "ai"
       ],
-      "gain": 3473,
-      "daysCovered": 8.1,
+      "gain": 3471,
+      "daysCovered": 8.4,
       "startStars": 0,
       "todayRank": null
-    },
-    {
-      "rank": 37,
-      "id": 1471593203,
-      "fullName": "rokartur/rscode",
-      "owner": "rokartur",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/79342641?v=4",
-      "url": "https://github.com/rokartur/rscode",
-      "description": "Visual Studio Code, rebuilt in Rust",
-      "language": "Rust",
-      "license": "Apache-2.0",
-      "topics": [],
-      "stars": 3461,
-      "forks": 190,
-      "categories": [
-        "devtools",
-        "desktop"
-      ],
-      "gain": 3461,
-      "daysCovered": 18.2,
-      "startStars": 0,
-      "todayRank": 16,
-      "introduction": "RSCode 以 Rust 配合 GPUI 將 VS Code 1.150.0 重建成原生應用，工作台、編輯器及服務均用 Rust，擴充功能透過 Bun 上的 VS Code 擴充主機原樣執行，並非分支。它保留相同介面、快捷鍵與擴充 API，擴充功能來自 Open VSX，其基準測試顯示啟動及記憶體表現優於 VS Code。現有 macOS 與 Linux 版，Windows 仍在開發，Linux 版屬預覽，部分功能受限。"
     },
     {
       "rank": 38,
@@ -1170,13 +1164,13 @@
       "topics": [
         "krispy-tools"
       ],
-      "stars": 7324,
+      "stars": 7338,
       "forks": 608,
       "categories": [
         "games"
       ],
-      "gain": 6768,
-      "daysCovered": 26.3,
+      "gain": 6782,
+      "daysCovered": 26.6,
       "startStars": 556,
       "todayRank": null
     },
@@ -1212,17 +1206,16 @@
         "ux",
         "vibe-coding"
       ],
-      "stars": 3789,
-      "forks": 355,
+      "stars": 3805,
+      "forks": 361,
       "categories": [
         "ai",
         "mobile"
       ],
-      "gain": 3358,
+      "gain": 3343,
       "daysCovered": 30,
       "startStars": 0,
-      "todayRank": 28,
-      "introduction": "unslop-anything 是給編碼代理使用的技能，找出並修正應用程式中「一看就知由 AI 生成」的介面問題。它讀取 SwiftUI、Compose、React Native、Flutter、React、Vue 等原始碼，以 55 條內建規則先處理使用者真正抱怨的毛病，再修正漸變色、卡片套卡片、以 emoji 當圖示等通病，亦可獨立執行作檢查。它只讀程式碼，無法檢視執行中的畫面，也不負責效能與程式錯誤。"
+      "todayRank": null
     },
     {
       "rank": 40,
@@ -1256,14 +1249,14 @@
         "typing-cat",
         "windows"
       ],
-      "stars": 3332,
+      "stars": 3341,
       "forks": 427,
       "categories": [
         "desktop",
         "ai"
       ],
-      "gain": 3332,
-      "daysCovered": 22,
+      "gain": 3341,
+      "daysCovered": 22.3,
       "startStars": 0,
       "todayRank": null
     },
@@ -1283,16 +1276,16 @@
         "windows",
         "xbox"
       ],
-      "stars": 3182,
-      "forks": 266,
+      "stars": 3218,
+      "forks": 269,
       "categories": [
         "games",
         "desktop"
       ],
-      "gain": 3182,
-      "daysCovered": 18.2,
+      "gain": 3218,
+      "daysCovered": 18.5,
       "startStars": 0,
-      "todayRank": 48,
+      "todayRank": 45,
       "introduction": "AmericasLauncher 是 Windows 10/11 64 位元適用的啟動器，可在電腦上為 Xbox Series X|S（GDK）相容層的多個 runner 進行設定、更新、建置與啟動。首次安裝會透過 winget 取得 Git、Visual Studio Build Tools 等建置工具，runner 的執行紀錄直接顯示於介面，另內建 Portwatch VI 的即時移植進度追蹤。程式不含遊戲、序號或主機 SDK 檔案，須自備已解壓的遊戲檔案，並僅供合法擁有的遊戲使用。"
     },
     {
@@ -1308,13 +1301,13 @@
       "topics": [
         "skills"
       ],
-      "stars": 3138,
-      "forks": 132,
+      "stars": 3157,
+      "forks": 135,
       "categories": [
         "ai"
       ],
-      "gain": 3138,
-      "daysCovered": 13.3,
+      "gain": 3157,
+      "daysCovered": 13.6,
       "startStars": 0,
       "todayRank": null
     },
@@ -1329,13 +1322,13 @@
       "language": "C++",
       "license": "MIT",
       "topics": [],
-      "stars": 3124,
-      "forks": 317,
+      "stars": 3144,
+      "forks": 321,
       "categories": [
         "other"
       ],
-      "gain": 3124,
-      "daysCovered": 8.4,
+      "gain": 3144,
+      "daysCovered": 8.7,
       "startStars": 0,
       "todayRank": null
     },
@@ -1363,16 +1356,16 @@
         "x86sim",
         "xcode"
       ],
-      "stars": 3075,
-      "forks": 292,
+      "stars": 3122,
+      "forks": 297,
       "categories": [
         "devtools",
         "mobile"
       ],
-      "gain": 3075,
-      "daysCovered": 5.2,
+      "gain": 3122,
+      "daysCovered": 5.5,
       "startStars": 0,
-      "todayRank": 13,
+      "todayRank": 22,
       "introduction": "simbox 是 Linux 上整合 Apple 生態的開源編排層，基於 x86sim、reims-vgpu 與 xtool 組成，讓未經修改的 ARM64 iOS、iPadOS、watchOS、tvOS 及 visionOS 27.2 模擬器可在 x86_64 Linux 直接運行，無需 macOS 虛擬機，並透過 Vulkan 提供硬件 Metal 加速；同時提供可即時喚醒的 macOS 26 與 27 KVM 虛擬機。項目以 Python 3.12+ 運行，本身不含 Apple 專有軟件。"
     },
     {
@@ -1386,16 +1379,15 @@
       "language": null,
       "license": null,
       "topics": [],
-      "stars": 3055,
-      "forks": 131,
+      "stars": 3094,
+      "forks": 132,
       "categories": [
         "ai"
       ],
-      "gain": 3055,
-      "daysCovered": 5.1,
+      "gain": 3094,
+      "daysCovered": 5.4,
       "startStars": 0,
-      "todayRank": 45,
-      "introduction": "Qwen-SVG以純代碼作為視覺、語言與音頻的共同表示。CodeImage以路徑與漸變描繪影像，CodeVideo用關鍵影格加入動態，CodeLanguage兼顧多語言排版與書法筆畫，CodeAudio把量化餘弦係數寫進代碼，再由JavaScript解碼還原語音、音效與音樂；四者可共存於單一SVG檔案並由瀏覽器渲染。團隊亦指SVG表達能力有限，暫難呈現現實世界的全部複雜度，屬初步探索。"
+      "todayRank": null
     },
     {
       "rank": 46,
@@ -1427,16 +1419,16 @@
         "webgl2",
         "zero-sdk"
       ],
-      "stars": 3050,
-      "forks": 344,
+      "stars": 3088,
+      "forks": 350,
       "categories": [
         "creative",
         "web"
       ],
-      "gain": 3050,
-      "daysCovered": 4.2,
+      "gain": 3088,
+      "daysCovered": 4.5,
       "startStars": 0,
-      "todayRank": 18,
+      "todayRank": 34,
       "introduction": "langcore-live2d-studio 是瀏覽器運行的零 SDK Live2D 工作台，以自研 WebGL2 引擎驅動 Nano Banana 3 從單張設定圖拆出的 47 層角色，配合 Physics3 擺錘物理及本地 MediaPipe ARKit 52 面部追蹤，並預設隱私模式。它支援桌面與移動端及五種語言，亦可經 GitHub 倉庫連結載入角色、配飾與沙箱插件；桌寵浮窗僅供本地開發使用。"
     },
     {
@@ -1471,16 +1463,16 @@
         "touhou",
         "typescript"
       ],
-      "stars": 498107,
-      "forks": 119695,
+      "stars": 498383,
+      "forks": 119743,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 41199,
+      "gain": 41065,
       "daysCovered": 30,
       "startStars": 456891,
-      "todayRank": 49,
+      "todayRank": 44,
       "introduction": "REA 是一個讓編碼代理深入檢視本機應用程式、遊戲及網站的工具。代理可經 MCP 或命令列呼叫分析功能，把功能追溯至原生二進位、JavaScript 與 Electron、.NET、Android 等目標，並連同程式碼和證據說明運作方式，再據此重建版本。分析全程在本機進行，需先安裝 Node.js 並使用支援的代理；原生反編譯須搭配 Hopper、Ghidra 或 IDA 等工具。"
     },
     {
@@ -1515,7 +1507,7 @@
         "devtools"
       ],
       "gain": 2975,
-      "daysCovered": 17,
+      "daysCovered": 17.3,
       "startStars": 0,
       "todayRank": null
     },
@@ -1551,49 +1543,37 @@
         "speculative-decoding",
         "ternary"
       ],
-      "stars": 2983,
+      "stars": 2984,
       "forks": 374,
       "categories": [
         "ai"
       ],
-      "gain": 2970,
+      "gain": 2941,
       "daysCovered": 30,
       "startStars": 0,
       "todayRank": null
     },
     {
       "rank": 50,
-      "id": 1456823826,
-      "fullName": "ybblab/Jiumi",
-      "owner": "ybblab",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/178346659?v=4",
-      "url": "https://github.com/ybblab/Jiumi",
-      "description": "揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required.",
-      "language": "Kotlin",
-      "license": "Apache-2.0",
-      "topics": [
-        "android",
-        "android-app",
-        "app-management",
-        "app-monitoring",
-        "appops",
-        "kotlin",
-        "network-monitoring",
-        "privacy",
-        "shizuku",
-        "wireless-debugging"
-      ],
-      "stars": 2819,
-      "forks": 129,
+      "id": 1482853152,
+      "fullName": "xikhar/pixelcore",
+      "owner": "xikhar",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/215908419?v=4",
+      "url": "https://github.com/xikhar/pixelcore",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [],
+      "stars": 2823,
+      "forks": 223,
       "categories": [
-        "mobile",
-        "security"
+        "ai",
+        "games"
       ],
-      "gain": 2819,
-      "daysCovered": 30,
+      "gain": 2823,
+      "daysCovered": 9.9,
       "startStars": 0,
-      "todayRank": 9,
-      "introduction": "揪咪 Jiumi 是一個 Android 應用行為與權限監測工具，透過無線調試、網絡調試、Shizuku 或 Root 以 shell 身份讀取系統的權限訪問記錄、連接表、系統跟蹤及事件日誌，整理成應用在前台與後台的行為記錄。它亦可查看和修改應用權限、限制聯網、停用或卸載應用，記錄只存於本機，無需 Root 或電腦。適用於 Android 11 或以上的 64 位 ARM 裝置，部分功能須視系統支援。"
+      "todayRank": null
     }
   ]
 }
