@@ -5,7 +5,7 @@
   <subtitle>每日首次進入 Top 50 的 GitHub 開源項目</subtitle>
   <link href="https://0xkckc.github.io/star-momentum/" />
   <link rel="self" href="https://0xkckc.github.io/star-momentum/data/feed.xml" />
-  <updated>2026-12-14T08:01:08.032Z</updated>
+  <updated>2026-12-14T16:01:06.763Z</updated>
   <author><name>星勢 StarMomentum</name></author>
   <entry>
     <id>tag:star-momentum,2026-12-14:1177402105</id>
@@ -335,68 +335,5 @@
     <link href="https://github.com/ChromeDevTools/chrome-devtools-mcp" />
     <updated>2026-12-09T08:01:05.193Z</updated>
     <summary>Chrome DevTools for agents 是以 TypeScript 開發的 Model-Context-Protocol（MCP）伺服器及 CLI，讓編碼代理控制並檢查運行中的 Chrome。它藉 puppeteer 執行操作並自動等待結果，亦可錄製效能追蹤、分析網絡請求、截圖及讀取瀏覽器主控台訊息。官方只支援 Google Chrome 與 Chrome for Testing，其他 Chromium 瀏覽器不保證正常運作。（AI、開發工具，62447 stars，24 小時 +538 stars）</summary>
-  </entry>
-  <entry>
-    <id>tag:star-momentum,2026-12-08:1485412935</id>
-    <title>HKUDS/Game-Anything 新上榜（第 4 名）</title>
-    <link href="https://github.com/HKUDS/Game-Anything" />
-    <updated>2026-12-08T08:01:00.778Z</updated>
-    <summary>Game-Anything 是一套供 AI 編程助理使用的框架，把學習主題轉成瀏覽器遊戲，由遊戲規則承載知識，玩家在決策與即時回饋中掌握概念。它提供 ga 命令列工具、範本、Agent API 及 GameHub 社群，支援建構、驗證與發布遊戲，每款遊戲亦是 AI 代理的訓練環境；需 Node.js 20.10 或以上，Windows 須經 Git Bash 或 WSL 執行。（AI、遊戲，2960 stars，24 小時 +1736 stars）</summary>
-  </entry>
-  <entry>
-    <id>tag:star-momentum,2026-12-08:1487029964</id>
-    <title>shengshu-ai/Vidu-S3 新上榜（第 9 名）</title>
-    <link href="https://github.com/shengshu-ai/Vidu-S3" />
-    <updated>2026-12-08T08:01:00.778Z</updated>
-    <summary>Vidu S3 是開源的實時影片生成項目，提供 Avatar 與 Editing 兩項功能，並附上推理程式碼、瀏覽器客戶端和實時調度服務。Avatar 可為人像加入對嘴與身體動作，讓用戶以語音或文字引導；Editing 則按文字提示與參考圖片，實時改動鏡頭或錄製影片中的人物、物件和環境，並能在多張消費級 GPU 上串流 1080p 畫面。執行環境須為 Linux GPU 伺服器，模型權重另行從 Hugging Face 下載，Studio 的預設配置需 8 張 GPU。（AI、設計與多媒體，475 stars，24 小時 +475 stars）</summary>
-  </entry>
-  <entry>
-    <id>tag:star-momentum,2026-12-08:1484365786</id>
-    <title>MiniMax-AI/MFlashKV 新上榜（第 10 名）</title>
-    <link href="https://github.com/MiniMax-AI/MFlashKV" />
-    <updated>2026-12-08T08:01:00.778Z</updated>
-    <summary>MFlashKV 讓加速器 kernel 直接讀寫 NVMe SSD 的 4 KiB 區塊，每個 IoLink 獨佔一組 NVMe I/O queue pair，應用按 link 分組並在原生 stream 分批提交。它支援 CUDA 及 Ascend 950 AIV，但 Linux target 須獨佔控制器，接管前要卸載檔案系統及停止 I/O，寫入可能破壞檔案系統。（其他，1972 stars，24 小時 +1385 stars）</summary>
-  </entry>
-  <entry>
-    <id>tag:star-momentum,2026-12-08:1485318130</id>
-    <title>atomsprout/vphone-windows 新上榜（第 12 名）</title>
-    <link href="https://github.com/atomsprout/vphone-windows" />
-    <updated>2026-12-08T08:01:00.778Z</updated>
-    <summary>vphone-windows 是 vphone-linux 的 Windows 原生移植版，可在 x86-64 Windows 上以普通視窗運行完整的 iOS 虛擬 iPhone。它由 QEMU 的 TCG JIT 將 arm64 指令翻譯成 x86-64，畫面經 apple-gfx、metal2vulkan 交由主機的 Vulkan 驅動渲染。現時版本 0.5.0 屬早期可行性驗證，速度偏慢；安裝程式只包含模擬器，iOS 手機映像仍須自行用 WSL2 製作。（桌面與系統、手機應用，1110 stars，24 小時 +416 stars）</summary>
-  </entry>
-  <entry>
-    <id>tag:star-momentum,2026-12-08:1482595583</id>
-    <title>EL4CTEO/rust-blender-mcp 新上榜（第 13 名）</title>
-    <link href="https://github.com/EL4CTEO/rust-blender-mcp" />
-    <updated>2026-12-08T08:01:00.778Z</updated>
-    <summary>rust-blender-mcp 是以 Rust 編寫的 Blender MCP 伺服器，經附加元件橋接，提供 21 個具型別工具處理建模、材質、UV、烘焙、動畫、算圖與匯出，減少模型直接撰寫 Python；batch 可在一次往返執行最多 200 個呼叫。每項改動均為單一交易，只留一個 undo 步驟並附場景差異，失敗即回滾；Python 預設受 guarded 政策限制，亦可完全關閉。支援 Windows、Linux、macOS，需 Blender 4.2 或以上。（AI、設計與多媒體，840 stars，24 小時 +506 stars）</summary>
-  </entry>
-  <entry>
-    <id>tag:star-momentum,2026-12-08:1483386487</id>
-    <title>datawhalechina/how-agentic 新上榜（第 15 名）</title>
-    <link href="https://github.com/datawhalechina/how-agentic" />
-    <updated>2026-12-08T08:01:00.778Z</updated>
-    <summary>How-Agentic 是 Datawhale 的開源學習手冊，梳理如何從零設計能夠行動的智能體。上篇以一個旅行助手為主線，逐章加入工具接入、上下文管理、RAG 與記憶，講解 Agent Loop 等機制；下篇分為六個專題，涵蓋智能體記憶、多智能體協作、自進化、Agentic RL、具身智能與 Agent Infra，每個專題均設有主題項目與拆解實驗。（學習資源、AI，1017 stars，24 小時 +421 stars）</summary>
-  </entry>
-  <entry>
-    <id>tag:star-momentum,2026-12-08:1481474922</id>
-    <title>nvdriver/nvdriver-windows 新上榜（第 31 名）</title>
-    <link href="https://github.com/nvdriver/nvdriver-windows" />
-    <updated>2026-12-08T08:01:00.778Z</updated>
-    <summary>nvdriver-windows 是 Windows 版 NVIDIA 開源驅動，建基於 nvdriver/nvdriver 的架構與硬件研究，目標以 100% Rust 提供 CUDA、桌面顯示與遊戲支援。其 WDDM 內核 miniport 以 #![no_std] Rust 配合微軟 windows-drivers-rs WDK 綁定編寫，並共用跨平台硬件核心，主張不設人為軟件限制。項目現處早期架構規劃階段，尚未可安裝使用。（桌面與系統、遊戲，798 stars，24 小時 +322 stars）</summary>
-  </entry>
-  <entry>
-    <id>tag:star-momentum,2026-12-08:1487081442</id>
-    <title>LoreanXavier/WinCompositorGuard 新上榜（第 34 名）</title>
-    <link href="https://github.com/LoreanXavier/WinCompositorGuard" />
-    <updated>2026-12-08T08:01:00.778Z</updated>
-    <summary>WinCompositorGuard 是 Windows 10/11 的常駐程式，針對 CPU 與 GPU 高負載下的滑鼠卡頓、輸入延遲及 Alt-Tab 停頓，透過為 dwm.exe 預留實體核心、提高其 WDDM GPU 排程優先級、壓低失控的高優先級執行緒，並在桌面合成持續停滯時自動重啟 DWM。它以使用者模式 API 運作，不注入 DLL、不載入核心驅動，亦不讀寫其他程序的記憶體。（桌面與系統、遊戲，337 stars，24 小時 +337 stars）</summary>
-  </entry>
-  <entry>
-    <id>tag:star-momentum,2026-12-08:1407972121</id>
-    <title>jesdga95/basalt 新上榜（第 44 名）</title>
-    <link href="https://github.com/jesdga95/basalt" />
-    <updated>2026-12-08T08:01:00.778Z</updated>
-    <summary>Basalt 是 C++ 開發的本地大型語言模型推理引擎，支援 Qwen、DeepSeek、Gemma、GLM 等模型，並以 OpenAI 及 Anthropic 相容 API 對外提供服務。它專為 NVIDIA Blackwell 顯示卡而設，會把放不進顯示記憶體的混合專家模型參數放到系統記憶體，亦可加用多張 GPU。現時僅支援 Linux、Windows 及 DGX Spark 等平台，並須配備 CUDA 13。（AI、開發工具，4254 stars，24 小時 +626 stars）</summary>
   </entry>
 </feed>

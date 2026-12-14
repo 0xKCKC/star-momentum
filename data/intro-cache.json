@@ -1,4 +1,14 @@
 {
+  "505576546": {
+    "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+    "introduction": {
+      "text": "GPUI 是由 Zed 與 Delta 團隊開發的 GPU 加速 Rust 介面框架，開源並採用 Apache-2.0 授權，以 Flexbox 排版，並用類似 Tailwind 的 Rust 方法設定樣式。它採用宣告式檢視，直接更新 Rust 結構再呼叫 cx.notify() 重繪，無需虛擬 DOM。框架原生支援 macOS、Windows、Linux 與 WebAssembly，iOS 屬實驗性質；目前為 1.0 前版本，API 可能變更，亦不保證最低 Rust 版本。",
+      "writtenAt": "2026-12-14T16:01:06.763Z",
+      "source": "deepseek",
+      "version": 3
+    },
+    "lastSeen": "2026-12-14T16:01:06.763Z"
+  },
   "997390194": {
     "description": "Autonomous Hacking Agent for Red Team",
     "introduction": {
@@ -7,7 +17,17 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
+  },
+  "1148788086": {
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "introduction": {
+      "text": "mattpocock/skills 是一套小型、可組合、跨模型的 AI 編程代理技能，以需求訪談、術語表與 TDD 規範開發。安裝後每個 repo 須執行 setup，設定追蹤工具、標籤與文件位置。",
+      "writtenAt": "2026-12-14T16:01:06.763Z",
+      "source": "deepseek",
+      "version": 3
+    },
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1177402105": {
     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
@@ -17,7 +37,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1183888342": {
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
@@ -27,7 +47,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1206390571": {
     "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative - voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
@@ -47,7 +67,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1211139949": {
     "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
@@ -57,7 +77,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1267145484": {
     "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
@@ -67,7 +87,27 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
+  },
+  "1333065091": {
+    "description": "DeepSeek Harness: Everything is a Plugin.",
+    "introduction": {
+      "text": "DeepSeek Harness（dsh）是 DeepSeek AI 開發的開源 AI agent 框架，採用「一切皆為插件」的架構，並以 Cordis 作為基礎。用戶可透過 npm 安裝並啟動 Web UI，預設在 http://127.0.0.1:3080 提供服務，並可選擇是否自動開啟瀏覽器。項目目前處於 developer preview 階段，仍在快速迭代，未來可能出現破壞相容性的變更，執行前應先閱讀安全聲明。",
+      "writtenAt": "2026-12-14T16:01:06.763Z",
+      "source": "deepseek",
+      "version": 3
+    },
+    "lastSeen": "2026-12-14T16:01:06.763Z"
+  },
+  "1385896447": {
+    "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型 - - 完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key - the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+    "introduction": {
+      "text": "dsh-our-free-model 是 DeepSeek Harness 的模型供應插件，安裝後模型選擇器會新增免費車道，無須帳號、API Key 或後台配額，亦可接入十個帳號渠道及自備 Key 的供應商，並有降級鏈與 OpenAI 兼容的本地轉發端口。它以純插件方式掛載，不改內核、無需建構、零依賴；免費額度由上游單方面提供，或會限流或下線，敏感內容不宜經免費車道傳送。",
+      "writtenAt": "2026-12-14T16:01:06.763Z",
+      "source": "deepseek",
+      "version": 3
+    },
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1385946301": {
     "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
@@ -77,7 +117,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1407972121": {
     "description": "Local inference engine optimized for NVIDIA Blackwell",
@@ -87,7 +127,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1410961834": {
     "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
@@ -97,7 +137,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1413906275": {
     "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
@@ -107,7 +147,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1428347546": {
     "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA - style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
@@ -117,7 +157,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1451803034": {
     "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
@@ -137,7 +177,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1458965512": {
     "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
@@ -147,7 +187,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1459971684": {
     "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
@@ -157,7 +197,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1460716130": {
     "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) - no dongle, no VM, no Mac",
@@ -167,7 +207,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1461163610": {
     "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
@@ -177,7 +217,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1461522454": {
     "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
@@ -187,7 +227,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1466635339": {
     "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
@@ -207,7 +247,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1468649172": {
     "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
@@ -217,7 +257,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1471167766": {
     "description": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
@@ -237,7 +277,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1471593203": {
     "description": "Visual Studio Code, rebuilt in Rust",
@@ -247,7 +287,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1471654666": {
     "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows - with live port progress tracking built in.",
@@ -267,17 +307,17 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1474889702": {
-    "description": "",
+    "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
     "introduction": {
-      "text": "nvdriver 是 clean-room 開發的開源 Rust Linux 內核驅動，旨在完整替代 NVIDIA 專有驅動，可直接配合未修改的 CUDA、NVML、Vulkan/OpenGL 等用戶空間程式運作，並移除原廠軟件限制。同一套代碼庫涵蓋 Maxwell 至 Blackwell、Rubin 等 GPU，並同時支援 pre-GSP 與 GSP-RM 啟動；目前僅支援 Linux。",
-      "writtenAt": "2026-12-12T07:53:22.734Z",
+      "text": "nvdriver 是開放原始碼的 Rust Linux 核心驅動，以 clean-room 方式開發，旨在取代 NVIDIA 專有核心驅動。它兼容未修改的 CUDA、NVML、Vulkan、OpenGL 與 DRM/KMS，涵蓋 Maxwell 至 Blackwell，僅限 Linux。",
+      "writtenAt": "2026-12-14T16:01:06.763Z",
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1475466497": {
     "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
@@ -287,7 +327,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1477035918": {
     "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 - +81% faster than ComfyUI, 3 GB VRAM streaming, native 4 - 16 MP stills, FL2VA & decoder-free pi-H3 1.5",
@@ -307,7 +347,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1481116531": {
     "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
@@ -317,7 +357,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1481474922": {
     "description": "The Official Unofficial NVIDIA Windows Driver - 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
@@ -347,7 +387,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1484590534": {
     "description": "LarpCity main repository.",
@@ -357,7 +397,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1485412935": {
     "description": "Game-Anything: Play Games. Learn Anything",
@@ -367,7 +407,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1486230957": {
     "description": "VODKA - high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
@@ -377,7 +417,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1486665636": {
     "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
@@ -387,7 +427,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1486826869": {
     "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
@@ -397,7 +437,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1488346047": {
     "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
@@ -407,7 +447,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1488390077": {
     "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
@@ -417,7 +457,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1488556006": {
     "description": "",
@@ -440,14 +480,14 @@
     "lastSeen": "2026-12-14T04:26:33.662Z"
   },
   "1489850156": {
-    "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+    "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
     "introduction": {
-      "text": "langcore-live2d-studio 是瀏覽器運行的零 SDK Live2D 工作台，以自研 WebGL2 引擎驅動 Nano Banana 3 從單張設定圖拆出的 47 層角色，配合 Physics3 擺錘物理及本地 MediaPipe ARKit 52 面部追蹤，並預設隱私模式。它支援桌面與移動端及五種語言，亦可經 GitHub 倉庫連結載入角色、配飾與沙箱插件；桌寵浮窗僅供本地開發使用。",
-      "writtenAt": "2026-12-13T00:00:56.271Z",
+      "text": "LangCore Live2D Studio 是一個開源 WebGL2 2.5D 動畫工作台，不倚賴閉源 Cubism SDK，可試眨眼、轉頭與口型同步。它以 Nano Banana 3 將設定圖拆成 47 個圖層，MediaPipe 在本地追蹤 52 項面部信號，物理引擎驅動頭髮與裙擺。桌面浮窗模式目前僅限本地開發環境。",
+      "writtenAt": "2026-12-14T16:01:06.763Z",
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1489890511": {
     "description": "Open an app. You're in iOS.",
@@ -457,7 +497,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1490085785": {
     "description": "把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班",
@@ -467,7 +507,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1490501084": {
     "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
@@ -487,7 +527,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1491482026": {
     "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
@@ -497,7 +537,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1491559010": {
     "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
@@ -507,7 +547,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1492178819": {
     "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
@@ -517,7 +557,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1492916537": {
     "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
@@ -527,7 +567,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1493178280": {
     "description": "",
@@ -547,7 +587,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1493371032": {
     "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
@@ -557,7 +597,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1493468849": {
     "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
@@ -577,7 +617,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   },
   "1494194672": {
     "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
@@ -587,6 +627,6 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T08:01:08.032Z"
+    "lastSeen": "2026-12-14T16:01:06.763Z"
   }
 }
