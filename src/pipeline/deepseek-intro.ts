@@ -97,6 +97,9 @@ function userPrompt(repository: RankedRepository, readme: string): string {
   ].join('\n')
 }
 
+/** Why first replies were rejected in this process, to judge whether the prompt needs work. */
+const retries = { empty: 0, unusable: 0 }
+
 async function introduce(
   fetchImpl: Fetch,
   repository: RankedRepository,
@@ -112,6 +115,7 @@ async function introduce(
   const first = await chat(settings, messages, MAX_TOKENS)
   const introduction = cleanIntroduction(first.content)
   if (introduction) return introduction
+  retries[first.content.trim() === '' ? 'empty' : 'unusable'] += 1
   // One retry. An empty reply usually means the model spent its token budget thinking about a
   // long README, so ask again with a bigger budget; otherwise ask for a shorter rewrite.
   const retry = first.content.trim() === ''
@@ -181,7 +185,8 @@ export async function addDeepSeekIntroductions(
   await Promise.all(Array.from({ length: CONCURRENCY }, worker))
 
   log(`DeepSeek introductions: ${introductions.size}/${Math.min(TOP, repositories.length)} ` +
-    `(${reused} reused, ${introductions.size - reused} written, ${failures} failed).`)
+    `(${reused} reused, ${introductions.size - reused} written, ${failures} failed; ` +
+    `${retries.empty} retried after an empty reply, ${retries.unusable} after a too-long or malformed one).`)
   return repositories.map((repository) => {
     const introduction = introductions.get(repository.id)
     return introduction ? { ...repository, research: { ...repository.research, introduction } } : repository
