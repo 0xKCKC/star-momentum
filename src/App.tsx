@@ -2,6 +2,7 @@ import { useDeferredValue, useMemo, useState } from 'react'
 import type { EaseLevel, RepositoryCategory } from './domain/repository'
 import { usePeriodRanking } from './hooks/usePeriodRanking'
 import { useRankingData } from './hooks/useRankingData'
+import { ExcludedNote } from './components/ExcludedNote'
 import { FilterBar } from './components/FilterBar'
 import { Header } from './components/Header'
 import { HeroSummary } from './components/HeroSummary'
@@ -113,6 +114,7 @@ export function App() {
             ) : (
               <PageState type="empty" />
             )}
+            {view === 'today' && <ExcludedNote excluded={data.excluded ?? []} />}
           </div>
         </section>
         <Methodology status={data.status} historyDays={data.stats.historyDays} />

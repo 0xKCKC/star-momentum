@@ -10,7 +10,8 @@ const RECENT_DAYS = 14
 
 export interface ChartDay {
   date: string
-  repositories: Array<Pick<RankedRepository, 'id' | 'rank'> & { research?: Pick<RankedRepository['research'], 'githubTrending'> }>
+  repositories: Array<Pick<RankedRepository, 'id' | 'rank'> & { research?: Pick<RankedRepository['research'], 'githubTrending' | 'starAudit'> }>
+  excluded?: RankingDocument['excluded']
   githubTrending?: RankingDocument['githubTrending']
 }
 
@@ -28,7 +29,7 @@ export async function loadChartDays(root: string, beforeDate: string): Promise<C
     .sort()
   return Promise.all(eligible.map(async (name) => {
     const document = JSON.parse(await readFile(join(directory, name), 'utf8')) as RankingDocument
-    return { date: name.slice(0, 10), repositories: document.repositories, githubTrending: document.githubTrending }
+    return { date: name.slice(0, 10), repositories: document.repositories, githubTrending: document.githubTrending, excluded: document.excluded }
   }))
 }
 

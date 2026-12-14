@@ -41,6 +41,18 @@ describe('buildFeed', () => {
     expect(feed).toContain('<updated>2026-12-13T16:00:00.000Z</updated>')
   })
 
+  it('leaves out repositories with farmed stars and states other risks first', () => {
+    const farmed = charted(1, '2026-12-14')
+    farmed.research.starAudit = { sampled: 100, suspicious: 97, freshHollow: 66, sharedHollow: 95, maxPerMinute: 3, flagged: true }
+    const risky = charted(2, '2026-12-14')
+    risky.research.risks = ['misuse']
+
+    const feed = buildFeed(document([farmed, risky]), [])
+
+    expect(feed).not.toContain('owner/repo1 ')
+    expect(feed).toContain('<summary>⚠ 可被濫用。A tool（')
+  })
+
   it('escapes markup from repository descriptions', () => {
     const feed = buildFeed(document([charted(1, '2026-12-14', 'Fast <b> & "safe"')]), [])
 

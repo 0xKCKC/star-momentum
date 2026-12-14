@@ -1121,3 +1121,44 @@
 .new-toggle {
   margin-right: 10px;
 }
+
+.excluded-note {
+  margin-top: 28px;
+  padding: 12px 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+
+.excluded-note summary {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.excluded-note p {
+  margin: 10px 0 8px;
+}
+
+.excluded-note ul {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.excluded-note li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 12px;
+}
+
+.excluded-name {
+  color: var(--text);
+  font-family: var(--mono);
+  overflow-wrap: anywhere;
+}

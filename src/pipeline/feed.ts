@@ -1,6 +1,7 @@
 import { readFile, readdir } from 'node:fs/promises'
 import { join } from 'node:path'
-import { categoryLabels, type RankedRepository, type RankingDocument } from '../domain/repository'
+import { categoryLabels, riskLabels, type RankedRepository, type RankingDocument } from '../domain/repository'
+import { isStarFarmed } from './star-exclusion'
 
 // Atom feed of repositories entering the chart for the first time, so a feed reader can follow
 // the ranking without opening the site. One entry per repository, newest day first.
@@ -55,17 +56,22 @@ export function buildFeed(document: RankingDocument, earlierDays: FeedDay[]): st
       // First charted on this day; the id check keeps a repository from appearing twice.
       if (repository.research.chart?.firstSeen !== day.date || seen.has(repository.id)) continue
       seen.add(repository.id)
+      // Charted before farmed-star removal existed; keep them out of the feed too.
+      if (isStarFarmed(repository.research.starAudit)) continue
       if (entries.length >= MAX_ENTRIES) continue
       const growth = repository.signals.stars24h === null ? '' : `，24 小時 +${repository.signals.stars24h} stars`
       const categories = repository.categories.map((category) => categoryLabels[category]).join('、')
       const text = repository.research.introduction?.text || repository.description || repository.research.summary
+      const risks = repository.research.risks?.length
+        ? `⚠ ${repository.research.risks.map((risk) => riskLabels[risk]).join('、')}。`
+        : ''
       entries.push([
         '  <entry>',
         `    <id>tag:star-momentum,${day.date}:${repository.id}</id>`,
         `    <title>${escapeXml(`${repository.fullName} 新上榜（第 ${repository.rank} 名）`)}</title>`,
         `    <link href="${escapeXml(repository.url)}" />`,
         `    <updated>${escapeXml(day.generatedAt)}</updated>`,
-        `    <summary>${escapeXml(`${text}（${categories}，${repository.stars} stars${growth}）`)}</summary>`,
+        `    <summary>${escapeXml(`${risks}${text}（${categories}，${repository.stars} stars${growth}）`)}</summary>`,
         '  </entry>'
       ].join('\n'))
     }
