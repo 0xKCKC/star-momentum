@@ -53,6 +53,8 @@ export interface RankingSignals {
   starVelocity?: number | null
   relativeGrowth: number | null
   acceleration7d: number | null
+  /** Stars and forks gained over the last 7 days, weighted towards the most recent days. */
+  sustained7d?: number
   /** New forks per new star over about a week; null below 200 new stars. */
   forkRatio7d?: number | null
   ageDays: number
@@ -67,6 +69,8 @@ export interface ScoreBreakdown {
   forkMomentum: number
   developmentActivity: number
   freshness: number
+  /** Sustained momentum over the last week; absent in documents before methodology 1.3.0. */
+  sustained?: number
 }
 
 export interface RepositoryResearch {

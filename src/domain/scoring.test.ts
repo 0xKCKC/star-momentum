@@ -166,6 +166,38 @@ describe('scoreRepositories', () => {
     expect(result.find(({ id }) => id === 2)?.signals.stars24h).toBe(800)
   })
 
+  it('rewards momentum sustained over the week, weighted towards recent days', () => {
+    const history: RepositorySnapshot[] = [
+      { capturedAt: '2026-09-07T00:00:00Z', repositories: [snapshotEntry(1, 'steady/repo', 760), snapshotEntry(2, 'spike/repo', 700)] },
+      { capturedAt: '2026-09-04T00:00:00Z', repositories: [snapshotEntry(1, 'steady/repo', 400), snapshotEntry(2, 'spike/repo', 700)] },
+      { capturedAt: '2026-09-02T00:00:00Z', repositories: [snapshotEntry(1, 'steady/repo', 160), snapshotEntry(2, 'spike/repo', 700)] }
+    ]
+    const repositories = [
+      repository({ id: 1, fullName: 'steady/repo', stars: 880 }),
+      repository({ id: 2, fullName: 'spike/repo', stars: 820 })
+    ]
+    const result = scoreRepositories(repositories, { now: '2026-09-08T00:00:00Z', history })
+    const steady = result.find(({ id }) => id === 1)!
+    const spike = result.find(({ id }) => id === 2)!
+
+    // Both gained 120 stars today; only one kept gaining all week.
+    expect(steady.signals.stars24h).toBe(spike.signals.stars24h)
+    expect(steady.signals.sustained7d).toBe(120 * 5 + 360 * 4.5 + 240 * 3)
+    expect(spike.signals.sustained7d).toBe(120 * 5)
+    expect(steady.scoreBreakdown.sustained).toBe(25)
+    expect(spike.scoreBreakdown.sustained).toBe(0)
+  })
+
+  it('keeps the 1.2.0 weights when sustained momentum is switched off', () => {
+    const history: RepositorySnapshot[] = [{ capturedAt: '2026-09-01T00:00:00Z', repositories: [snapshotEntry(1, 'a/b', 100), snapshotEntry(2, 'c/d', 100)] }]
+    const repositories = [repository({ id: 1, fullName: 'a/b', stars: 150 }), repository({ id: 2, fullName: 'c/d', stars: 110 })]
+
+    const [top] = scoreRepositories(repositories, { now: '2026-09-02T00:00:00Z', history, sustainedWeight: 0 })
+
+    expect(top.scoreBreakdown.starMomentum).toBe(35)
+    expect(top.scoreBreakdown.sustained).toBeUndefined()
+  })
+
   it('excludes archived repositories and forks', () => {
     const result = scoreRepositories([
       repository({ id: 1, fullName: 'active/repo' }),

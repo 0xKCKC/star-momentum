@@ -1,4 +1,4 @@
-import { ChartLineUp, Code, GitFork, Lightning, Sparkle, Timer } from '@phosphor-icons/react'
+import { ChartLineUp, Code, GitFork, Lightning, Pulse, Sparkle, Timer } from '@phosphor-icons/react'
 
 interface MethodologyProps {
   status: 'warmup' | 'live'
@@ -6,12 +6,13 @@ interface MethodologyProps {
 }
 
 const factors = [
-  { name: 'star 動能', weight: '35%', text: '24 小時與三日平均各半的每日新增 stars', icon: Lightning },
-  { name: '相對增長', weight: '20%', text: '按目前體量校正，小 repo 也有機會', icon: Sparkle },
-  { name: '七日加速度', weight: '10%', text: '最新一日速度相比之前幾日是否加快', icon: ChartLineUp },
-  { name: 'fork 動能', weight: '10%', text: '新增 forks 反映進一步採用意圖', icon: GitFork },
-  { name: '開發活動', weight: '15%', text: '最後 push 距今時間的衰減分數', icon: Code },
-  { name: '項目新鮮度', weight: '10%', text: '適度提升真正新項目的能見度', icon: Timer }
+  { name: 'star 動能', weight: '26%', text: '24 小時與三日平均各半的每日新增 stars', icon: Lightning },
+  { name: '持續動能', weight: '25%', text: '近七日新增 stars 和 forks，越近期比重越高，一半按體量校正', icon: Pulse },
+  { name: '相對增長', weight: '15%', text: '按目前體量校正，小 repo 也有機會', icon: Sparkle },
+  { name: '開發活動', weight: '11%', text: '最後 push 距今時間的衰減分數', icon: Code },
+  { name: '七日加速度', weight: '7.5%', text: '最新一日速度相比之前幾日是否加快', icon: ChartLineUp },
+  { name: 'fork 動能', weight: '7.5%', text: '新增 forks 反映進一步採用意圖', icon: GitFork },
+  { name: '項目新鮮度', weight: '7.5%', text: '適度提升真正新項目的能見度', icon: Timer }
 ]
 
 export function Methodology({ status, historyDays }: MethodologyProps) {

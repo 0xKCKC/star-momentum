@@ -32,6 +32,9 @@ export function ResearchDetails({ repository }: ResearchDetailsProps) {
         </div>
         <div className="score-breakdown" aria-label="分數拆解">
           <span>star 動能 <strong>{repository.scoreBreakdown.starMomentum.toFixed(1)}</strong></span>
+          {repository.scoreBreakdown.sustained !== undefined && (
+            <span>持續動能 <strong>{repository.scoreBreakdown.sustained.toFixed(1)}</strong></span>
+          )}
           <span>相對增長 <strong>{repository.scoreBreakdown.relativeGrowth.toFixed(1)}</strong></span>
           <span>加速度 <strong>{repository.scoreBreakdown.acceleration.toFixed(1)}</strong></span>
           <span>fork 動能 <strong>{repository.scoreBreakdown.forkMomentum.toFixed(1)}</strong></span>

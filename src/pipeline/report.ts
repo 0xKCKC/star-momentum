@@ -41,7 +41,7 @@ export function buildMarkdownReport(document: RankingDocument): string {
     ]),
     '## 方法',
     '',
-    '排名不由 AI 決定。分數綜合 star 動能、相對增長、七日加速度、fork 動能、開發活躍度與項目新鮮度。',
+    '排名不由 AI 決定。分數綜合 star 動能、近七日持續動能、相對增長、七日加速度、fork 動能、開發活躍度與項目新鮮度。',
     ''
   ].join('\n')
 }

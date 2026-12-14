@@ -91,6 +91,13 @@ const production: Ranker = ({ snapshots, day, today }) => scoreRepositories(toda
   history: snapshots.slice(day - HISTORY_SIZE, day)
 }).map(({ id }) => id)
 
+// Methodology 1.2.0, before sustained momentum was blended in.
+const production12: Ranker = ({ snapshots, day, today }) => scoreRepositories(today.repositories.map(toRepository), {
+  now: today.capturedAt,
+  history: snapshots.slice(day - HISTORY_SIZE, day),
+  sustainedWeight: 0
+}).map(({ id }) => id)
+
 // Stars gained per day over the last `days` snapshots; repositories without a baseline score 0.
 function velocity(days: number, transform: (gain: number, entry: SnapshotEntry, past: SnapshotEntry) => number): Ranker {
   return ({ snapshots, day, today }) => {
@@ -127,6 +134,7 @@ const ossInsight: Ranker = ({ snapshots, day, today }) => {
 
 const rankers: Record<string, Ranker> = {
   production,
+  'production 1.2': production12,
   'velocity 3d': velocity(3, (rate) => rate),
   'log growth 3d': velocity(3, (_rate, entry, past) => Math.log((entry.stars + 10) / (past.stars + 10))),
   'oss insight 7d': ossInsight

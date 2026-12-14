@@ -18,6 +18,11 @@ interface ScoreRepositoriesOptions {
    * repository has no snapshot baseline, instead of the imputed velocity.
    */
   dailyGainHints?: Map<number, number>
+  /**
+   * Share of the live score given to sustained 7-day momentum; the other signals share the
+   * rest. Defaults to SUSTAINED_WEIGHT; 0 reproduces methodology 1.2.0 for the backtest.
+   */
+  sustainedWeight?: number
 }
 
 interface PreparedRepository {
@@ -123,11 +128,33 @@ function buildSignals(
     starVelocity,
     relativeGrowth: starVelocity === null ? null : relativeToSize(starVelocity, repository.stars),
     acceleration7d,
+    sustained7d: Math.round(sustainedMomentum(repository, history)),
     forkRatio7d,
     ageDays,
     hoursSincePush: hoursBetween(repository.pushedAt, now),
     starsPerDay
   }
+}
+
+// Blending in a week of recency-weighted gains (OSS Insight's public trending formula) made the
+// Top 50 steadier day to day and more accurate in the backtest; see the README.
+const SUSTAINED_WEIGHT = 0.25
+const SUSTAINED_DAYS = 7
+
+/** Stars count 2-5 and forks 1-4 depending on how recent the day is, summed over the last week. */
+function sustainedMomentum(repository: GithubRepository, history: IndexedSnapshot[]): number {
+  let total = 0
+  let later = { ageDays: 0, stars: repository.stars, forks: repository.forks }
+  for (const snapshot of history) {
+    if (snapshot.ageDays > SUSTAINED_DAYS + 0.6) break
+    const entry = snapshot.entries.get(repository.id)
+    if (!entry) continue
+    const recency = 1 - Math.min(later.ageDays, SUSTAINED_DAYS - 1) / (SUSTAINED_DAYS - 1)
+    total += Math.max(0, later.stars - entry.stars) * (2 + 3 * recency) +
+      Math.max(0, later.forks - entry.forks) * (1 + 3 * recency)
+    later = { ageDays: snapshot.ageDays, stars: entry.stars, forks: entry.forks }
+  }
+  return total
 }
 
 function relativeToSize(velocity: number, stars: number): number {
@@ -140,7 +167,7 @@ function quantile(values: number[], fraction: number): number {
   return sorted[Math.min(sorted.length - 1, Math.floor(sorted.length * fraction))]
 }
 
-function liveBreakdowns(prepared: PreparedRepository[]): ScoreBreakdown[] {
+function liveBreakdowns(prepared: PreparedRepository[], sustainedWeight: number): ScoreBreakdown[] {
   // Repositories without any baseline usually just entered the candidate pool because they are
   // rising, so they get an above-median velocity rather than zero.
   const imputedVelocity = quantile(
@@ -154,14 +181,24 @@ function liveBreakdowns(prepared: PreparedRepository[]): ScoreBreakdown[] {
   ))
   const acceleration = percentileRanks(prepared.map(({ signals }) => Math.log1p(signals.acceleration7d ?? 0)))
   const forkMomentum = percentileRanks(prepared.map(({ signals }) => Math.log1p(signals.forks24h ?? 0)))
+  // Half absolute, half relative to size: absolute alone pulled established repositories into
+  // the Top 50 in place of small new ones, and scored worse in the backtest.
+  const sustainedAbsolute = percentileRanks(prepared.map(({ signals }) => signals.sustained7d ?? 0))
+  const sustainedRelative = percentileRanks(prepared.map(({ signals, repository }) =>
+    relativeToSize(signals.sustained7d ?? 0, repository.stars)
+  ))
+  const sustained = sustainedAbsolute.map((value, index) => (value + sustainedRelative[index]) / 2)
+  // The six daily signals keep their proportions and share what sustained momentum leaves.
+  const daily = 1 - sustainedWeight
 
   return prepared.map(({ signals }, index) => ({
-    starMomentum: starMomentum[index] * 35,
-    relativeGrowth: relativeGrowth[index] * 20,
-    acceleration: acceleration[index] * 10,
-    forkMomentum: forkMomentum[index] * 10,
-    developmentActivity: clamp(Math.exp(-signals.hoursSincePush / (24 * 14))) * 15,
-    freshness: clamp(Math.exp(-signals.ageDays / 120)) * 10
+    starMomentum: starMomentum[index] * 35 * daily,
+    relativeGrowth: relativeGrowth[index] * 20 * daily,
+    acceleration: acceleration[index] * 10 * daily,
+    forkMomentum: forkMomentum[index] * 10 * daily,
+    developmentActivity: clamp(Math.exp(-signals.hoursSincePush / (24 * 14))) * 15 * daily,
+    freshness: clamp(Math.exp(-signals.ageDays / 120)) * 10 * daily,
+    ...(sustainedWeight > 0 ? { sustained: sustained[index] * 100 * sustainedWeight } : {})
   }))
 }
 
@@ -195,7 +232,9 @@ export function scoreRepositories(
       signals: buildSignals(repository, options.now, history, options.dailyGainHints?.get(repository.id))
     }))
   const hasDailyBaseline = prepared.some(({ signals }) => signals.stars24h !== null)
-  const breakdowns = hasDailyBaseline ? liveBreakdowns(prepared) : warmupBreakdowns(prepared)
+  const breakdowns = hasDailyBaseline
+    ? liveBreakdowns(prepared, options.sustainedWeight ?? SUSTAINED_WEIGHT)
+    : warmupBreakdowns(prepared)
   const previousRanks = new Map(
     (options.previousRanking ?? []).map((repository) => [repository.id, repository.rank])
   )
