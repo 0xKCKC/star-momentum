@@ -264,6 +264,8 @@ export interface StarAudit {
   flagged: boolean
 }
 
+export type ExclusionReason = 'hollowAccounts' | 'starBurst' | 'coordinatedBatch'
+
 export interface ExcludedRepository {
   id: number
   fullName: string
@@ -271,7 +273,11 @@ export interface ExcludedRepository {
   stars24h: number | null
   /** Rank it would have held. */
   rank: number
-  audit: StarAudit
+  reason: ExclusionReason
+  /** Stargazer sample; absent for a coordinated batch, which is removed before sampling. */
+  audit?: StarAudit
+  /** Other repositories in the same coordinated batch. */
+  batchSize?: number
 }
 
 export interface HackerNewsExposure {

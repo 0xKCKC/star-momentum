@@ -10,7 +10,7 @@ const RECENT_DAYS = 14
 
 export interface ChartDay {
   date: string
-  repositories: Array<Pick<RankedRepository, 'id' | 'rank'> & { research?: Pick<RankedRepository['research'], 'githubTrending' | 'starAudit'> }>
+  repositories: Array<Pick<RankedRepository, 'id' | 'rank'> & Partial<Pick<RankedRepository, 'owner' | 'stars' | 'createdAt'>> & { research?: Pick<RankedRepository['research'], 'githubTrending' | 'starAudit'> }>
   excluded?: RankingDocument['excluded']
   githubTrending?: RankingDocument['githubTrending']
 }
