@@ -1,7 +1,7 @@
 import { readFile, readdir } from 'node:fs/promises'
 import { join } from 'node:path'
 import { categoryLabels, riskLabels, type RankedRepository, type RankingDocument } from '../domain/repository'
-import { isStarFarmed } from './star-exclusion'
+import { farmedIds } from './star-exclusion'
 
 // Atom feed of repositories entering the chart for the first time, so a feed reader can follow
 // the ranking without opening the site. One entry per repository, newest day first.
@@ -49,6 +49,8 @@ export function buildFeed(document: RankingDocument, earlierDays: FeedDay[]): st
     { date: document.dataDate, generatedAt: document.generatedAt, repositories: document.repositories },
     ...[...earlierDays].sort((left, right) => right.date.localeCompare(left.date))
   ]
+  // Includes repositories charted before farmed-star removal existed.
+  const farmed = farmedIds(days)
   const seen = new Set<number>()
   const entries: string[] = []
   for (const day of days) {
@@ -56,8 +58,7 @@ export function buildFeed(document: RankingDocument, earlierDays: FeedDay[]): st
       // First charted on this day; the id check keeps a repository from appearing twice.
       if (repository.research.chart?.firstSeen !== day.date || seen.has(repository.id)) continue
       seen.add(repository.id)
-      // Charted before farmed-star removal existed; keep them out of the feed too.
-      if (isStarFarmed(repository.research.starAudit)) continue
+      if (farmed.has(repository.id)) continue
       if (entries.length >= MAX_ENTRIES) continue
       const growth = repository.signals.stars24h === null ? '' : `，24 小時 +${repository.signals.stars24h} stars`
       const categories = repository.categories.map((category) => categoryLabels[category]).join('、')

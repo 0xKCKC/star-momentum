@@ -68,6 +68,7 @@ async function run(): Promise<void> {
   const { repositories: ranked, excluded } = auditEnabled
     ? await excludeStarFarmed(allRanked, {
       size: 50,
+      now: nowIso,
       // The workflow's GITHUB_TOKEN cannot read other repositories' stargazers through GraphQL
       // ("Resource not accessible by integration"), so this needs a read-only personal token.
       audit: (batch) => auditTopStargazers(batch, { token: process.env.STAR_AUDIT_TOKEN || process.env.GITHUB_TOKEN, log }),
@@ -158,7 +159,7 @@ async function run(): Promise<void> {
     dataDate,
     status: history.length > 0 ? 'live' : 'warmup',
     source: useFixtures ? 'fixtures' : 'github-live',
-    methodologyVersion: '1.3.1',
+    methodologyVersion: '1.3.2',
     stats: {
       candidateCount: repositories.length,
       rankedCount: researched.length,
@@ -176,7 +177,7 @@ async function run(): Promise<void> {
   if (!useFixtures) {
     await writeFile(join(root, 'public', 'data', 'feed.xml'), buildFeed(document, await loadFeedDays(root, dataDate)), 'utf8')
     const periodSnapshots = await loadSnapshotHistory(root, dataDate, 40)
-    const farmed = farmedIds([{ excluded, repositories: [] }, ...(await loadChartDays(root, dataDate)).slice(-30)])
+    const farmed = farmedIds([{ date: dataDate, excluded, repositories: [] }, ...(await loadChartDays(root, dataDate)).slice(-30)])
     const periodCandidates = repositories.filter(({ id }) => !farmed.has(id))
     for (const period of ['week', 'month'] as const) {
       const ranking = buildPeriodRanking(periodCandidates, { now: nowIso, dataDate, period, snapshots: periodSnapshots, ranked: researched })
