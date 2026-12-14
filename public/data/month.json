@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T06:35:37.697Z",
+  "generatedAt": "2026-12-14T07:05:43.280Z",
   "dataDate": "2026-12-14",
   "period": "month",
   "candidateCount": 708,
@@ -25,13 +25,13 @@
         "rust",
         "step"
       ],
-      "stars": 24333,
-      "forks": 1898,
+      "stars": 24416,
+      "forks": 1909,
       "categories": [
         "creative",
         "ai"
       ],
-      "gain": 24333,
+      "gain": 24416,
       "daysCovered": 11.5,
       "startStars": 0,
       "todayRank": 2,
@@ -48,13 +48,12 @@
       "language": "HLSL",
       "license": "GPL-3.0",
       "topics": [],
-      "stars": 16800,
-      "forks": 2665,
+      "stars": 16808,
+      "forks": 2666,
       "categories": [
-        "games",
-        "creative"
+        "games"
       ],
-      "gain": 16800,
+      "gain": 16808,
       "daysCovered": 8.8,
       "startStars": 0,
       "todayRank": 12,
@@ -75,14 +74,14 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 11949,
-      "forks": 1289,
+      "stars": 11987,
+      "forks": 1294,
       "categories": [
         "mobile",
         "desktop"
       ],
-      "gain": 11949,
-      "daysCovered": 4.7,
+      "gain": 11987,
+      "daysCovered": 4.8,
       "startStars": 0,
       "todayRank": 7,
       "introduction": "iDroid 讓未經修改的 iOS 以普通應用程式形式在 Android 手機的 arm64 CPU 上原生運行，無需 root、刷機或 CPU 模擬。它以自家 ikernel 代替 Apple 的 XNU 內核，透過 seccomp 攔截系統呼叫，各 iOS 程序以 Linux 進程運行；圖形可經 Vulkan 硬件加速，並支援觸控、音效、網絡及安裝未加密的 .ipa。項目仍在開發階段，對裝置規格有要求，且不含 Apple 軟件，固件於設定時從 Apple 伺服器下載。"
@@ -106,13 +105,13 @@
         "llm-agents",
         "terminal-agent"
       ],
-      "stars": 11484,
-      "forks": 900,
+      "stars": 11499,
+      "forks": 902,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 11484,
+      "gain": 11499,
       "daysCovered": 26.9,
       "startStars": 0,
       "todayRank": 9,
@@ -120,28 +119,6 @@
     },
     {
       "rank": 5,
-      "id": 1474889702,
-      "fullName": "nvdriver/nvdriver",
-      "owner": "nvdriver",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/364642596?v=4",
-      "url": "https://github.com/nvdriver/nvdriver",
-      "description": "",
-      "language": "Rust",
-      "license": "MIT",
-      "topics": [],
-      "stars": 8636,
-      "forks": 1078,
-      "categories": [
-        "other"
-      ],
-      "gain": 8636,
-      "daysCovered": 16.4,
-      "startStars": 0,
-      "todayRank": 13,
-      "introduction": "nvdriver 是 clean-room 開發的開源 Rust Linux 內核驅動，旨在完整替代 NVIDIA 專有驅動，可直接配合未修改的 CUDA、NVML、Vulkan/OpenGL 等用戶空間程式運作，並移除原廠軟件限制。同一套代碼庫涵蓋 Maxwell 至 Blackwell、Rubin 等 GPU，並同時支援 pre-GSP 與 GSP-RM 啟動；目前僅支援 Linux。"
-    },
-    {
-      "rank": 6,
       "id": 1486230957,
       "fullName": "skuza-oss/vodka",
       "owner": "skuza-oss",
@@ -151,17 +128,39 @@
       "language": "HLSL",
       "license": "GPL-3.0",
       "topics": [],
-      "stars": 8622,
-      "forks": 874,
+      "stars": 8657,
+      "forks": 879,
       "categories": [
         "games",
         "desktop"
       ],
-      "gain": 8622,
+      "gain": 8657,
       "daysCovered": 7.4,
       "startStars": 0,
       "todayRank": 8,
       "introduction": "VODKA是skuza開發、源自larp的Windows x64相容層，用以運行自備的Xbox Series遊戲，主打高幀率、VRAM穩定與簡易設定。它只支援NVIDIA RTX顯示卡，內建MFG-Unlocker可啟用DLSS Frame Generation。"
+    },
+    {
+      "rank": 6,
+      "id": 1474889702,
+      "fullName": "nvdriver/nvdriver",
+      "owner": "nvdriver",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/364642596?v=4",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "description": "",
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [],
+      "stars": 8638,
+      "forks": 1078,
+      "categories": [
+        "other"
+      ],
+      "gain": 8638,
+      "daysCovered": 16.4,
+      "startStars": 0,
+      "todayRank": 14,
+      "introduction": "nvdriver 是 clean-room 開發的開源 Rust Linux 內核驅動，旨在完整替代 NVIDIA 專有驅動，可直接配合未修改的 CUDA、NVML、Vulkan/OpenGL 等用戶空間程式運作，並移除原廠軟件限制。同一套代碼庫涵蓋 Maxwell 至 Blackwell、Rubin 等 GPU，並同時支援 pre-GSP 與 GSP-RM 啟動；目前僅支援 Linux。"
     },
     {
       "rank": 7,
@@ -189,13 +188,13 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 7692,
-      "forks": 1157,
+      "stars": 7707,
+      "forks": 1160,
       "categories": [
         "ai",
         "desktop"
       ],
-      "gain": 7692,
+      "gain": 7707,
       "daysCovered": 19,
       "startStars": 0,
       "todayRank": 4,
@@ -233,13 +232,13 @@
         "rust",
         "typescript"
       ],
-      "stars": 7503,
+      "stars": 7506,
       "forks": 589,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 7503,
+      "gain": 7506,
       "daysCovered": 22.7,
       "startStars": 0,
       "todayRank": null
@@ -255,13 +254,13 @@
       "language": "C++",
       "license": "Apache-2.0",
       "topics": [],
-      "stars": 7358,
+      "stars": 7359,
       "forks": 474,
       "categories": [
         "desktop",
         "mobile"
       ],
-      "gain": 7358,
+      "gain": 7359,
       "daysCovered": 11.9,
       "startStars": 0,
       "todayRank": null
@@ -288,16 +287,16 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 7152,
-      "forks": 677,
+      "stars": 7157,
+      "forks": 678,
       "categories": [
         "ai",
         "games"
       ],
-      "gain": 7152,
+      "gain": 7157,
       "daysCovered": 8.1,
       "startStars": 0,
-      "todayRank": 5,
+      "todayRank": 6,
       "introduction": "Game-Anything 是把學習主題轉化為互動瀏覽器遊戲的開源工具。用戶在 AI 編碼助手中描述學習目標，系統便生成以遊戲規則承載知識的遊戲，玩家透過決策、即時回饋與重玩掌握概念，並可經 ga harness 驗證後發佈至 GameHub。每款遊戲同時是 AI agent 的訓練環境，AGX 平台則讓 agent 參與對戰；使用前須安裝 Node 與 Python。"
     },
     {
@@ -332,13 +331,13 @@
         "verification",
         "windsurf"
       ],
-      "stars": 6882,
+      "stars": 6886,
       "forks": 527,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 6882,
+      "gain": 6886,
       "daysCovered": 20.8,
       "startStars": 0,
       "todayRank": 20,
@@ -376,14 +375,14 @@
         "vibe-coding",
         "wechat-minigame"
       ],
-      "stars": 6859,
+      "stars": 6860,
       "forks": 1032,
       "categories": [
         "ai",
         "games"
       ],
-      "gain": 6859,
-      "daysCovered": 18.8,
+      "gain": 6860,
+      "daysCovered": 18.9,
       "startStars": 0,
       "todayRank": null
     },
@@ -398,13 +397,13 @@
       "language": "C",
       "license": null,
       "topics": [],
-      "stars": 6517,
+      "stars": 6519,
       "forks": 391,
       "categories": [
         "desktop"
       ],
-      "gain": 6517,
-      "daysCovered": 23.8,
+      "gain": 6519,
+      "daysCovered": 23.9,
       "startStars": 0,
       "todayRank": null
     },
@@ -425,12 +424,12 @@
         "telemetry",
         "ui-enhancement"
       ],
-      "stars": 6418,
+      "stars": 6424,
       "forks": 343,
       "categories": [
         "ai"
       ],
-      "gain": 6418,
+      "gain": 6424,
       "daysCovered": 27.4,
       "startStars": 0,
       "todayRank": null
@@ -461,13 +460,13 @@
         "privacy-tools",
         "python"
       ],
-      "stars": 6392,
-      "forks": 567,
+      "stars": 6414,
+      "forks": 569,
       "categories": [
         "security"
       ],
-      "gain": 6392,
-      "daysCovered": 17.5,
+      "gain": 6414,
+      "daysCovered": 17.6,
       "startStars": 0,
       "todayRank": 3,
       "introduction": "f*ck_data_brokers.py 是免費、無依賴的單一 Python 檔案，向數據中介商發出刪除及退出要求。它依用戶所在地法例撰寫法律函件，經電郵信箱發送，並解讀回覆及跟進未回覆者，兼作 MCP 伺服器供 AI 助理操作；須有 Python 3.8 或以上及電郵地址。"
@@ -497,16 +496,16 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 6378,
-      "forks": 649,
+      "stars": 6382,
+      "forks": 651,
       "categories": [
         "ai",
         "infra"
       ],
-      "gain": 6378,
+      "gain": 6382,
       "daysCovered": 3.6,
       "startStars": 0,
-      "todayRank": 23,
+      "todayRank": 24,
       "introduction": "51bodila/all-uncensored-ai 是一套免費、離線及私密的無審查 AI 工具，可在電腦或手機使用；透過 uai 指令檢查 GPU、RAM 與磁碟空間，自動挑選並安裝 Ollama 及合適模型，按剩餘記憶體設定 8K 至 64K 上下文，並測試速度與回答率。它以 UGI 與 NatInt 為模型排名，可比較無審查版與原廠版；Mac、Linux 及手機尚未實測，部分模型需改用 llama.cpp。"
     },
     {
@@ -520,13 +519,13 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [],
-      "stars": 5650,
-      "forks": 338,
+      "stars": 5725,
+      "forks": 342,
       "categories": [
         "devtools",
         "desktop"
       ],
-      "gain": 5650,
+      "gain": 5725,
       "daysCovered": 18.9,
       "startStars": 0,
       "todayRank": 1,
@@ -564,13 +563,13 @@
         "plugin",
         "token-optimization"
       ],
-      "stars": 5594,
+      "stars": 5596,
       "forks": 273,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 5594,
+      "gain": 5596,
       "daysCovered": 25.1,
       "startStars": 0,
       "todayRank": null
@@ -618,13 +617,13 @@
       "language": "Swift",
       "license": "AGPL-3.0",
       "topics": [],
-      "stars": 5455,
+      "stars": 5456,
       "forks": 1614,
       "categories": [
         "mobile"
       ],
-      "gain": 5455,
-      "daysCovered": 18.5,
+      "gain": 5456,
+      "daysCovered": 18.6,
       "startStars": 0,
       "todayRank": null
     },
@@ -660,14 +659,14 @@
         "rust",
         "typescript"
       ],
-      "stars": 16597,
+      "stars": 16603,
       "forks": 1415,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 14616,
-      "daysCovered": 25.9,
+      "gain": 14622,
+      "daysCovered": 26,
       "startStars": 1981,
       "todayRank": 31,
       "introduction": "Rust Anything 是配合編碼代理把應用逐部分改寫成 Rust 的工具。它本身不含翻譯器，由代理撰寫 Rust，並錄下原程式每次呼叫的回傳、錯誤與輸出，逐項對照移植版本，全部吻合且通過 clippy、測試及 unsafe 檢查後才算完成。工具在本機運行、免費開源、無需帳戶，支援 TypeScript、Python、Go、Java、C 等語言，Kotlin、PowerShell 及 Swift 目前僅在測試樣本上驗證。"
@@ -683,12 +682,12 @@
       "language": "Python",
       "license": "MIT",
       "topics": [],
-      "stars": 5128,
+      "stars": 5129,
       "forks": 409,
       "categories": [
         "other"
       ],
-      "gain": 5128,
+      "gain": 5129,
       "daysCovered": 19.1,
       "startStars": 0,
       "todayRank": null
@@ -725,16 +724,16 @@
         "worktrees",
         "yc-backed"
       ],
-      "stars": 180777,
-      "forks": 11659,
+      "stars": 180874,
+      "forks": 11666,
       "categories": [
         "ai",
-        "mobile"
+        "devtools"
       ],
-      "gain": 56043,
+      "gain": 56140,
       "daysCovered": 29.7,
       "startStars": 124734,
-      "todayRank": 24,
+      "todayRank": 23,
       "introduction": "Orca 是一個開源的 agent IDE，讓你以自己的 Claude Code 或 Codex 帳戶運行多個 bot。你可以在 Slack、Linear、GitHub 或手機上分派任務，完成後在同一處審閱已測試的 pull request。它提供桌面、手機及遠端主機版本，可把對話在聊天介面與命令列之間切換，並以並行 worktree 隔離多個 agent 的工作；凡能在終端運行的 CLI agent 皆可使用，手機 app 則需與桌面端配對。"
     },
     {
@@ -748,12 +747,12 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [],
-      "stars": 4822,
+      "stars": 4839,
       "forks": 312,
       "categories": [
         "desktop"
       ],
-      "gain": 4822,
+      "gain": 4839,
       "daysCovered": 26.7,
       "startStars": 0,
       "todayRank": 11,
@@ -770,13 +769,13 @@
       "language": "JavaScript",
       "license": "MIT",
       "topics": [],
-      "stars": 4599,
+      "stars": 4601,
       "forks": 442,
       "categories": [
         "ai",
         "games"
       ],
-      "gain": 4599,
+      "gain": 4601,
       "daysCovered": 23.3,
       "startStars": 0,
       "todayRank": null
@@ -797,12 +796,12 @@
         "rust",
         "verification"
       ],
-      "stars": 4567,
+      "stars": 4568,
       "forks": 146,
       "categories": [
         "other"
       ],
-      "gain": 4567,
+      "gain": 4568,
       "daysCovered": 19.5,
       "startStars": 0,
       "todayRank": null
@@ -821,12 +820,12 @@
         "algorithmic-trading",
         "claude"
       ],
-      "stars": 4533,
+      "stars": 4534,
       "forks": 675,
       "categories": [
         "ai"
       ],
-      "gain": 4533,
+      "gain": 4534,
       "daysCovered": 5.8,
       "startStars": 0,
       "todayRank": null
@@ -906,12 +905,12 @@
         "video-player",
         "windows"
       ],
-      "stars": 4442,
+      "stars": 4452,
       "forks": 429,
       "categories": [
         "desktop"
       ],
-      "gain": 4442,
+      "gain": 4452,
       "daysCovered": 28.6,
       "startStars": 0,
       "todayRank": 10,
@@ -939,13 +938,13 @@
         "whpx",
         "windows"
       ],
-      "stars": 4279,
+      "stars": 4283,
       "forks": 350,
       "categories": [
         "desktop"
       ],
-      "gain": 4279,
-      "daysCovered": 15.8,
+      "gain": 4283,
+      "daysCovered": 15.9,
       "startStars": 0,
       "todayRank": 15,
       "introduction": "Reims-Go 是 Windows 桌面應用，把 reims-vgpu 執行環境安裝、macOS 下載、虛擬機建立與日常操作收於同一視窗。macOS 的 Metal 圖形經 Vulkan 交由 Windows 獨立顯卡加速，安裝器取自 Apple，於 Recovery 一鍵開始安裝，並支援剪貼板、共享資料夾與拖放檔案。目前仍在早期開發，測試集中於 NVIDIA RTX 及 macOS Tahoe 26，須在 BIOS 開啟虛擬化並具備支援 Vulkan 的獨立顯卡。"
@@ -961,12 +960,12 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [],
-      "stars": 3922,
+      "stars": 3924,
       "forks": 219,
       "categories": [
         "ai"
       ],
-      "gain": 3922,
+      "gain": 3924,
       "daysCovered": 12.3,
       "startStars": 0,
       "todayRank": null
@@ -993,12 +992,12 @@
         "model-provider",
         "openai-compatible"
       ],
-      "stars": 98066,
-      "forks": 2837,
+      "stars": 98076,
+      "forks": 2839,
       "categories": [
         "ai"
       ],
-      "gain": 24154,
+      "gain": 24164,
       "daysCovered": 29.7,
       "startStars": 73912,
       "todayRank": null
@@ -1022,7 +1021,7 @@
         "quantitative-finance"
       ],
       "stars": 3823,
-      "forks": 848,
+      "forks": 849,
       "categories": [
         "learning"
       ],
@@ -1043,13 +1042,13 @@
       "language": "Python",
       "license": "MIT",
       "topics": [],
-      "stars": 8310,
+      "stars": 8313,
       "forks": 1747,
       "categories": [
         "security"
       ],
-      "gain": 7680,
-      "daysCovered": 25.9,
+      "gain": 7683,
+      "daysCovered": 26,
       "startStars": 630,
       "todayRank": null
     },
@@ -1072,16 +1071,15 @@
         "wifi",
         "windows"
       ],
-      "stars": 3633,
+      "stars": 3636,
       "forks": 251,
       "categories": [
-        "desktop",
-        "infra"
+        "desktop"
       ],
-      "gain": 3633,
+      "gain": 3636,
       "daysCovered": 27.3,
       "startStars": 0,
-      "todayRank": 46,
+      "todayRank": 49,
       "introduction": "nekodrop 是 Windows 軟件，以筆記本內置的 Intel、MediaTek、Realtek 無線網卡直接收發 AirDrop，無需 USB 網卡、虛擬機或 Mac，亦不必關閉 Secure Boot。它透過純用戶態驅動接管網卡，部分型號可同時維持 Wi-Fi 上網，並打通 OPPO 互傳、小米互傳、Google Quick Share、華為分享與 LocalSend，兼作跨生態轉發中繼。AirDrop 以外的協議多屬實驗性，支援程度視網卡型號而定。"
     },
     {
@@ -1165,13 +1163,13 @@
       "topics": [
         "krispy-tools"
       ],
-      "stars": 7379,
-      "forks": 613,
+      "stars": 7384,
+      "forks": 614,
       "categories": [
         "games"
       ],
-      "gain": 6823,
-      "daysCovered": 26.9,
+      "gain": 6828,
+      "daysCovered": 27,
       "startStars": 556,
       "todayRank": null
     },
@@ -1207,63 +1205,19 @@
         "typing-cat",
         "windows"
       ],
-      "stars": 3357,
-      "forks": 427,
+      "stars": 3356,
+      "forks": 428,
       "categories": [
         "desktop",
         "ai"
       ],
-      "gain": 3357,
+      "gain": 3356,
       "daysCovered": 22.6,
       "startStars": 0,
       "todayRank": null
     },
     {
       "rank": 40,
-      "id": 1209966933,
-      "fullName": "morluto/rea",
-      "owner": "morluto",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/76467478?v=4",
-      "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
-      "language": "TypeScript",
-      "license": "MIT",
-      "topics": [
-        "agent-skills",
-        "ai",
-        "android",
-        "claude-code",
-        "cli",
-        "cpp",
-        "dsh-plugin",
-        "html",
-        "java",
-        "javascript",
-        "linux",
-        "mcp",
-        "nodejs",
-        "python",
-        "rea",
-        "react",
-        "rust",
-        "security",
-        "touhou",
-        "typescript"
-      ],
-      "stars": 498692,
-      "forks": 119790,
-      "categories": [
-        "ai",
-        "devtools"
-      ],
-      "gain": 39719,
-      "daysCovered": 29.7,
-      "startStars": 458973,
-      "todayRank": 40,
-      "introduction": "REA 是一個讓編碼代理深入檢視本機應用程式、遊戲及網站的工具。代理可經 MCP 或命令列呼叫分析功能，把功能追溯至原生二進位、JavaScript 與 Electron、.NET、Android 等目標，並連同程式碼和證據說明運作方式，再據此重建版本。分析全程在本機進行，需先安裝 Node.js 並使用支援的代理；原生反編譯須搭配 Hopper、Ghidra 或 IDA 等工具。"
-    },
-    {
-      "rank": 41,
       "id": 1451803034,
       "fullName": "erkamyaman/unslop-anything",
       "owner": "erkamyaman",
@@ -1294,16 +1248,60 @@
         "ux",
         "vibe-coding"
       ],
-      "stars": 3847,
+      "stars": 3851,
       "forks": 363,
       "categories": [
         "ai",
         "mobile"
       ],
-      "gain": 3350,
+      "gain": 3351,
       "daysCovered": 30,
       "startStars": 0,
       "todayRank": null
+    },
+    {
+      "rank": 41,
+      "id": 1209966933,
+      "fullName": "morluto/rea",
+      "owner": "morluto",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/76467478?v=4",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "android",
+        "claude-code",
+        "cli",
+        "cpp",
+        "dsh-plugin",
+        "html",
+        "java",
+        "javascript",
+        "linux",
+        "mcp",
+        "nodejs",
+        "python",
+        "rea",
+        "react",
+        "rust",
+        "security",
+        "touhou",
+        "typescript"
+      ],
+      "stars": 498724,
+      "forks": 119789,
+      "categories": [
+        "ai",
+        "devtools"
+      ],
+      "gain": 39751,
+      "daysCovered": 29.7,
+      "startStars": 458973,
+      "todayRank": 41,
+      "introduction": "REA 是一個讓編碼代理深入檢視本機應用程式、遊戲及網站的工具。代理可經 MCP 或命令列呼叫分析功能，把功能追溯至原生二進位、JavaScript 與 Electron、.NET、Android 等目標，並連同程式碼和證據說明運作方式，再據此重建版本。分析全程在本機進行，需先安裝 Node.js 並使用支援的代理；原生反編譯須搭配 Hopper、Ghidra 或 IDA 等工具。"
     },
     {
       "rank": 42,
@@ -1334,29 +1332,6 @@
     },
     {
       "rank": 43,
-      "id": 1477558518,
-      "fullName": "ibelick/skills",
-      "owner": "ibelick",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/14288396?v=4",
-      "url": "https://github.com/ibelick/skills",
-      "description": "Making things with agents.",
-      "language": "Markdown",
-      "license": "MIT",
-      "topics": [
-        "skills"
-      ],
-      "stars": 3200,
-      "forks": 137,
-      "categories": [
-        "ai"
-      ],
-      "gain": 3200,
-      "daysCovered": 13.9,
-      "startStars": 0,
-      "todayRank": null
-    },
-    {
-      "rank": 44,
       "id": 1488390077,
       "fullName": "anshpay/simbox",
       "owner": "anshpay",
@@ -1379,17 +1354,40 @@
         "x86sim",
         "xcode"
       ],
-      "stars": 3191,
+      "stars": 3206,
       "forks": 299,
       "categories": [
         "devtools",
         "mobile"
       ],
-      "gain": 3191,
+      "gain": 3206,
       "daysCovered": 5.8,
       "startStars": 0,
       "todayRank": 18,
       "introduction": "simbox 是 Linux 上整合 Apple 生態的開源編排層，基於 x86sim、reims-vgpu 與 xtool 組成，讓未經修改的 ARM64 iOS、iPadOS、watchOS、tvOS 及 visionOS 27.2 模擬器可在 x86_64 Linux 直接運行，無需 macOS 虛擬機，並透過 Vulkan 提供硬件 Metal 加速；同時提供可即時喚醒的 macOS 26 與 27 KVM 虛擬機。項目以 Python 3.12+ 運行，本身不含 Apple 專有軟件。"
+    },
+    {
+      "rank": 44,
+      "id": 1477558518,
+      "fullName": "ibelick/skills",
+      "owner": "ibelick",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/14288396?v=4",
+      "url": "https://github.com/ibelick/skills",
+      "description": "Making things with agents.",
+      "language": "Markdown",
+      "license": "MIT",
+      "topics": [
+        "skills"
+      ],
+      "stars": 3202,
+      "forks": 137,
+      "categories": [
+        "ai"
+      ],
+      "gain": 3202,
+      "daysCovered": 14,
+      "startStars": 0,
+      "todayRank": null
     },
     {
       "rank": 45,
@@ -1402,41 +1400,19 @@
       "language": "C++",
       "license": "MIT",
       "topics": [],
-      "stars": 3167,
+      "stars": 3170,
       "forks": 325,
       "categories": [
         "other"
       ],
-      "gain": 3167,
+      "gain": 3170,
       "daysCovered": 9,
       "startStars": 0,
-      "todayRank": 45,
+      "todayRank": 44,
       "introduction": "MFlashKV 讓加速器核心直接讀寫 NVMe SSD 的 4 KiB 區塊。每個 IoLink 管理一個 NVMe I/O 隊列對，應用按連結分組請求，並在原生串流上以提交和完成兩階段處理；CUDA 可經本地 NVMe 或 RoCEv2 隊列，Ascend 950 AIV 則經 UDMA 連接 CPU URMA 端點導出的區段，兩個後端共用同一套描述符陣列、裝置端請求計數與狀態佈局。使用前須由 Linux 核心模組獨佔 SSD 控制器，寫入範例會覆蓋指定區塊，應在可覆寫的離線 SSD 上進行。"
     },
     {
       "rank": 46,
-      "id": 1488556006,
-      "fullName": "QwenLM/Qwen-SVG",
-      "owner": "QwenLM",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/141221163?v=4",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "description": "",
-      "language": null,
-      "license": null,
-      "topics": [],
-      "stars": 3145,
-      "forks": 132,
-      "categories": [
-        "ai"
-      ],
-      "gain": 3145,
-      "daysCovered": 5.7,
-      "startStars": 0,
-      "todayRank": 50,
-      "introduction": "Qwen-SVG 以純程式碼作為視覺、語言與音訊的共同表徵，三者共存於同一 SVG 檔案。圖像與影片以路徑、漸變和定時變換繪製，文字用排版元素或筆畫路徑呈現，聲音則以量化餘弦係數儲存、由 JavaScript 解碼還原。瀏覽器可直接渲染，惟 SVG 表達能力有限，屬初步探索。"
-    },
-    {
-      "rank": 47,
       "id": 1489850156,
       "fullName": "Misakago/langcore-live2d-studio",
       "owner": "Misakago",
@@ -1465,17 +1441,38 @@
         "webgl2",
         "zero-sdk"
       ],
-      "stars": 3145,
-      "forks": 357,
+      "stars": 3153,
+      "forks": 359,
       "categories": [
         "creative",
         "web"
       ],
-      "gain": 3145,
+      "gain": 3153,
       "daysCovered": 4.8,
       "startStars": 0,
-      "todayRank": 26,
+      "todayRank": 25,
       "introduction": "langcore-live2d-studio 是瀏覽器運行的零 SDK Live2D 工作台，以自研 WebGL2 引擎驅動 Nano Banana 3 從單張設定圖拆出的 47 層角色，配合 Physics3 擺錘物理及本地 MediaPipe ARKit 52 面部追蹤，並預設隱私模式。它支援桌面與移動端及五種語言，亦可經 GitHub 倉庫連結載入角色、配飾與沙箱插件；桌寵浮窗僅供本地開發使用。"
+    },
+    {
+      "rank": 47,
+      "id": 1488556006,
+      "fullName": "QwenLM/Qwen-SVG",
+      "owner": "QwenLM",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/141221163?v=4",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "description": "",
+      "language": null,
+      "license": null,
+      "topics": [],
+      "stars": 3148,
+      "forks": 132,
+      "categories": [
+        "ai"
+      ],
+      "gain": 3148,
+      "daysCovered": 5.7,
+      "startStars": 0,
+      "todayRank": null
     },
     {
       "rank": 48,
@@ -1503,12 +1500,12 @@
         "tui",
         "uploader"
       ],
-      "stars": 2976,
+      "stars": 2977,
       "forks": 61,
       "categories": [
         "devtools"
       ],
-      "gain": 2976,
+      "gain": 2977,
       "daysCovered": 17.6,
       "startStars": 0,
       "todayRank": null
@@ -1535,12 +1532,12 @@
         "prompt-engineering",
         "yagni"
       ],
-      "stars": 212410,
-      "forks": 12828,
+      "stars": 212465,
+      "forks": 12830,
       "categories": [
         "ai"
       ],
-      "gain": 21280,
+      "gain": 21311,
       "daysCovered": 30,
       "startStars": 185020,
       "todayRank": null
@@ -1556,14 +1553,14 @@
       "language": "JavaScript",
       "license": "MIT",
       "topics": [],
-      "stars": 2868,
+      "stars": 2871,
       "forks": 226,
       "categories": [
         "ai",
         "games"
       ],
-      "gain": 2868,
-      "daysCovered": 10.2,
+      "gain": 2871,
+      "daysCovered": 10.3,
       "startStars": 0,
       "todayRank": null
     }
