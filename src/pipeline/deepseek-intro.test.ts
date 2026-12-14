@@ -1,6 +1,6 @@
 // @vitest-environment node
 import { describe, expect, it } from 'vitest'
-import { addDeepSeekIntroductions, cleanIntroduction, readmeExcerpt } from './deepseek-intro'
+import { addDeepSeekIntroductions, cleanIntroduction, readmeExcerpt, updateIntroCache, type IntroCache } from './deepseek-intro'
 import { rankedRepository } from './test-repository'
 
 const now = new Date('2026-11-04T08:00:00Z')
@@ -73,6 +73,24 @@ describe('addDeepSeekIntroductions', () => {
     expect(rewritten.research.introduction?.text).toBe(intro)
   })
 
+  it('reuses a cached introduction for two weeks, even after the repository left the chart', async () => {
+    const { fetchImpl, requests } = fakeFetch(() => ok(intro))
+    const cached = (writtenAt: string): IntroCache => ({
+      1: { description: 'Same', lastSeen: writtenAt, introduction: { text: '快取介紹快取介紹快取介紹快取介紹快取介紹', writtenAt, source: 'deepseek', version: 3 } }
+    })
+
+    const [kept] = await addDeepSeekIntroductions([rankedRepository(1, 'Same')], {
+      apiKey: 'key', now, fetchImpl, previous: [], cache: cached('2026-10-25T08:00:00Z')
+    })
+    expect(kept.research.introduction?.text).toContain('快取介紹')
+    expect(requests).toHaveLength(0)
+
+    const [expired] = await addDeepSeekIntroductions([rankedRepository(1, 'Same')], {
+      apiKey: 'key', now, fetchImpl, previous: [], cache: cached('2026-10-20T08:00:00Z')
+    })
+    expect(expired.research.introduction?.text).toBe(intro)
+  })
+
   it('asks once more when the first reply is too long', async () => {
     let calls = 0
     const { fetchImpl } = fakeFetch(() => ok(calls++ === 0 ? '長'.repeat(400) : intro))
@@ -117,5 +135,19 @@ describe('addDeepSeekIntroductions', () => {
     const [result] = await addDeepSeekIntroductions(input, { apiKey: 'key', now, fetchImpl, log: (message) => logs.push(message) })
     expect(result.research.introduction).toBeUndefined()
     expect(logs.join('\n')).toContain('1 failed')
+  })
+})
+
+describe('updateIntroCache', () => {
+  it('records today\'s introductions and drops ones unseen for a month', () => {
+    const listed = rankedRepository(1, 'Tool')
+    listed.research.introduction = { text: intro, writtenAt: now.toISOString(), source: 'deepseek', version: 3 }
+    const old = { description: 'x', lastSeen: '2026-09-30T00:00:00Z', introduction: { text: intro, writtenAt: '2026-09-30T00:00:00Z', source: 'deepseek' as const, version: 3 } }
+    const recent = { ...old, lastSeen: '2026-10-20T00:00:00Z' }
+
+    const cache = updateIntroCache({ 7: old, 8: recent }, [listed, rankedRepository(2, 'No intro')], now)
+
+    expect(Object.keys(cache)).toEqual(['1', '8'])
+    expect(cache[1]).toEqual({ description: 'Tool', introduction: listed.research.introduction, lastSeen: now.toISOString() })
   })
 })

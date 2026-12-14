@@ -6,7 +6,7 @@ import { fixtureRepositories } from './fixtures'
 import { GithubClient } from './github-client'
 import { addChartHistory, loadChartDays } from './chart-history'
 import { deepSeekUsage } from './deepseek-client'
-import { addDeepSeekIntroductions } from './deepseek-intro'
+import { addDeepSeekIntroductions, updateIntroCache, type IntroCache } from './deepseek-intro'
 import { addGithubTrending, fetchTrendingNames } from './github-trending'
 import { addHackerNewsExposure } from './hacker-news'
 import { addEaseLabels } from './jev-ease'
@@ -16,7 +16,7 @@ import { researchWithJev } from './jev-research'
 import { buildMarkdownReport } from './report'
 import { auditTopStargazers } from './star-audit'
 import { buildPeriodRanking } from './period-rankings'
-import { loadCurrentRanking, loadSnapshotHistory, saveDailyOutputs, savePeriodRanking } from './storage'
+import { countSnapshots, loadCurrentRanking, loadJsonFile, loadSnapshotHistory, saveDailyOutputs, saveJsonFile, savePeriodRanking } from './storage'
 
 async function run(): Promise<void> {
   const root = resolve(process.cwd())
@@ -83,7 +83,9 @@ async function run(): Promise<void> {
     researched = await addHackerNewsExposure(researched, { now, log })
   }
   if (!useFixtures && process.env.DEEPSEEK !== 'off') {
+    const introCache = await loadJsonFile<IntroCache>(root, 'data', 'intro-cache.json') ?? {}
     researched = await addDeepSeekIntroductions(researched, {
+      cache: introCache,
       apiKey: process.env.DEEPSEEK_API_KEY,
       githubToken: process.env.GITHUB_TOKEN,
       model: process.env.DEEPSEEK_MODEL,
@@ -96,9 +98,21 @@ async function run(): Promise<void> {
   const trend = !useFixtures && process.env.DEEPSEEK !== 'off'
     ? await writeTrendSummary(researched, { apiKey: process.env.DEEPSEEK_API_KEY, model: process.env.DEEPSEEK_MODEL, now, log })
     : undefined
+  if (!useFixtures && process.env.DEEPSEEK !== 'off' && process.env.DEEPSEEK_API_KEY) {
+    const introCache = await loadJsonFile<IntroCache>(root, 'data', 'intro-cache.json') ?? {}
+    await saveJsonFile(root, updateIntroCache(introCache, researched, now), 'data', 'intro-cache.json')
+  }
   const deepseek = deepSeekUsage()
+  const earlierToday = previousDocument?.dataDate === dataDate ? previousDocument.deepseekUsageToday : undefined
+  const deepseekToday = {
+    updates: (earlierToday?.updates ?? 0) + 1,
+    calls: (earlierToday?.calls ?? 0) + deepseek.calls,
+    promptTokens: (earlierToday?.promptTokens ?? 0) + deepseek.promptTokens,
+    completionTokens: (earlierToday?.completionTokens ?? 0) + deepseek.completionTokens
+  }
   if (deepseek.calls > 0) {
-    log(`DeepSeek usage this update: ${deepseek.calls} calls, ${deepseek.promptTokens} input + ${deepseek.completionTokens} output = ${deepseek.promptTokens + deepseek.completionTokens} tokens.`)
+    log(`DeepSeek usage this update: ${deepseek.calls} calls, ${deepseek.promptTokens} input + ${deepseek.completionTokens} output = ${deepseek.promptTokens + deepseek.completionTokens} tokens. ` +
+      `Today so far (${deepseekToday.updates} updates): ${deepseekToday.promptTokens + deepseekToday.completionTokens} tokens.`)
   }
   // Last, because earlier steps rebuild the research object.
   let githubTrending: RankingDocument['githubTrending']
@@ -132,10 +146,11 @@ async function run(): Promise<void> {
     stats: {
       candidateCount: repositories.length,
       rankedCount: researched.length,
-      historyDays: history.length + 1
+      historyDays: await countSnapshots(root, dataDate) + 1
     },
     ...(trend ? { trend } : {}),
     ...(deepseek.calls > 0 ? { deepseekUsage: deepseek } : {}),
+    ...(deepseekToday.calls > 0 ? { deepseekUsageToday: deepseekToday } : {}),
     ...(githubTrending ? { githubTrending } : {}),
     repositories: researched
   }
