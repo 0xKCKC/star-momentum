@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T04:21:57.865Z",
+  "generatedAt": "2026-12-14T04:26:33.662Z",
   "dataDate": "2026-12-14",
   "period": "month",
   "candidateCount": 729,
@@ -25,13 +25,13 @@
         "rust",
         "step"
       ],
-      "stars": 24041,
+      "stars": 24052,
       "forks": 1873,
       "categories": [
         "creative",
         "ai"
       ],
-      "gain": 24041,
+      "gain": 24052,
       "daysCovered": 11.4,
       "startStars": 0,
       "todayRank": 2,
@@ -48,13 +48,13 @@
       "language": "HLSL",
       "license": "GPL-3.0",
       "topics": [],
-      "stars": 16783,
-      "forks": 2659,
+      "stars": 16786,
+      "forks": 2660,
       "categories": [
         "games",
         "creative"
       ],
-      "gain": 16783,
+      "gain": 16786,
       "daysCovered": 8.7,
       "startStars": 0,
       "todayRank": 18,
@@ -75,15 +75,16 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 11794,
-      "forks": 1273,
+      "stars": 11801,
+      "forks": 1276,
       "categories": [
-        "mobile"
+        "mobile",
+        "desktop"
       ],
-      "gain": 11794,
+      "gain": 11801,
       "daysCovered": 4.6,
       "startStars": 0,
-      "todayRank": 8,
+      "todayRank": 9,
       "introduction": "iDroid 讓未經修改的 iOS 以普通應用程式形式在 Android 手機的 arm64 CPU 上原生運行，無需 root、刷機或 CPU 模擬。它以自家 ikernel 代替 Apple 的 XNU 內核，透過 seccomp 攔截系統呼叫，各 iOS 程序以 Linux 進程運行；圖形可經 Vulkan 硬件加速，並支援觸控、音效、網絡及安裝未加密的 .ipa。項目仍在開發階段，對裝置規格有要求，且不含 Apple 軟件，固件於設定時從 Apple 伺服器下載。"
     },
     {
@@ -150,13 +151,13 @@
       "language": "HLSL",
       "license": "GPL-3.0",
       "topics": [],
-      "stars": 8465,
+      "stars": 8468,
       "forks": 858,
       "categories": [
         "games",
         "desktop"
       ],
-      "gain": 8465,
+      "gain": 8468,
       "daysCovered": 7.3,
       "startStars": 0,
       "todayRank": 10,
@@ -188,13 +189,13 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 7616,
+      "stars": 7618,
       "forks": 1147,
       "categories": [
         "ai",
         "desktop"
       ],
-      "gain": 7616,
+      "gain": 7618,
       "daysCovered": 18.9,
       "startStars": 0,
       "todayRank": 4,
@@ -241,7 +242,7 @@
       "gain": 7498,
       "daysCovered": 22.6,
       "startStars": 0,
-      "todayRank": 43,
+      "todayRank": 42,
       "introduction": "Fast Anything 是 Rust 開發的命令列工具，並提供 MCP server 及 coding agent 插件。輸入緩慢指令後，它會分析運行、在私人副本中測試改動，並展示 diff、節省時間與記憶體成本；可選原語言優化、移植或在同一負載比較。函數分析支援 15 種語言，量測不確定時標為 inconclusive，不可套用改動；需 Node 24.14 或以上及 Git，並以你的權限執行。"
     },
     {
@@ -288,13 +289,13 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 7115,
-      "forks": 673,
+      "stars": 7117,
+      "forks": 674,
       "categories": [
         "ai",
         "games"
       ],
-      "gain": 7115,
+      "gain": 7117,
       "daysCovered": 8,
       "startStars": 0,
       "todayRank": 7,
@@ -460,13 +461,13 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 6337,
-      "forks": 641,
+      "stars": 6339,
+      "forks": 642,
       "categories": [
         "ai",
         "infra"
       ],
-      "gain": 6337,
+      "gain": 6339,
       "daysCovered": 3.5,
       "startStars": 0,
       "todayRank": 34,
@@ -498,13 +499,12 @@
         "privacy-tools",
         "python"
       ],
-      "stars": 6300,
+      "stars": 6301,
       "forks": 559,
       "categories": [
-        "security",
-        "devtools"
+        "security"
       ],
-      "gain": 6300,
+      "gain": 6301,
       "daysCovered": 17.4,
       "startStars": 0,
       "todayRank": 3,
@@ -638,14 +638,14 @@
         "rust",
         "typescript"
       ],
-      "stars": 16585,
+      "stars": 16586,
       "forks": 1412,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 14604,
-      "daysCovered": 25.8,
+      "gain": 14605,
+      "daysCovered": 25.9,
       "startStars": 1981,
       "todayRank": 29,
       "introduction": "Rust Anything 是配合編碼代理把應用逐部分改寫成 Rust 的工具。它本身不含翻譯器，由代理撰寫 Rust，並錄下原程式每次呼叫的回傳、錯誤與輸出，逐項對照移植版本，全部吻合且通過 clippy、測試及 unsafe 檢查後才算完成。工具在本機運行、免費開源、無需帳戶，支援 TypeScript、Python、Go、Java、C 等語言，Kotlin、PowerShell 及 Swift 目前僅在測試樣本上驗證。"
@@ -661,13 +661,13 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [],
-      "stars": 5306,
-      "forks": 306,
+      "stars": 5315,
+      "forks": 309,
       "categories": [
         "devtools",
         "desktop"
       ],
-      "gain": 5306,
+      "gain": 5315,
       "daysCovered": 18.8,
       "startStars": 0,
       "todayRank": 1,
@@ -726,13 +726,13 @@
         "worktrees",
         "yc-backed"
       ],
-      "stars": 180436,
+      "stars": 180442,
       "forks": 11639,
       "categories": [
         "ai",
         "mobile"
       ],
-      "gain": 55702,
+      "gain": 55708,
       "daysCovered": 29.6,
       "startStars": 124734,
       "todayRank": 36,
@@ -822,12 +822,12 @@
         "algorithmic-trading",
         "claude"
       ],
-      "stars": 4525,
-      "forks": 674,
+      "stars": 4527,
+      "forks": 675,
       "categories": [
         "ai"
       ],
-      "gain": 4525,
+      "gain": 4527,
       "daysCovered": 5.7,
       "startStars": 0,
       "todayRank": null
@@ -907,15 +907,15 @@
         "video-player",
         "windows"
       ],
-      "stars": 4412,
+      "stars": 4413,
       "forks": 427,
       "categories": [
         "desktop"
       ],
-      "gain": 4412,
+      "gain": 4413,
       "daysCovered": 28.5,
       "startStars": 0,
-      "todayRank": 9,
+      "todayRank": 8,
       "introduction": "MyDouyin 是基於 Go 與 MyGo 的個人開源原生多端客戶端，在輕量窗口內整合抖音、紅果短劇、TikTok、bilibili、YouTube、番茄小說及聚合直播等十種模式，另設插件市場按需擴充。它不依賴 Electron、安卓模擬器或 FFmpeg，影片直接交由系統硬件解碼，覆蓋 macOS、Windows、Android 與 Android TV。Linux 桌面端目前仍屬實驗性質。"
     },
     {
@@ -989,7 +989,7 @@
         "security"
       ],
       "gain": 7673,
-      "daysCovered": 25.8,
+      "daysCovered": 25.9,
       "startStars": 630,
       "todayRank": null
     },
@@ -1011,12 +1011,12 @@
         "quant-interview",
         "quantitative-finance"
       ],
-      "stars": 3803,
+      "stars": 3804,
       "forks": 845,
       "categories": [
         "learning"
       ],
-      "gain": 3803,
+      "gain": 3804,
       "daysCovered": 4.3,
       "startStars": 0,
       "todayRank": null
@@ -1040,13 +1040,13 @@
         "wifi",
         "windows"
       ],
-      "stars": 3617,
+      "stars": 3618,
       "forks": 249,
       "categories": [
         "desktop",
         "learning"
       ],
-      "gain": 3617,
+      "gain": 3618,
       "daysCovered": 27.2,
       "startStars": 0,
       "todayRank": null
@@ -1112,12 +1112,12 @@
         "model-provider",
         "openai-compatible"
       ],
-      "stars": 98028,
+      "stars": 98029,
       "forks": 2836,
       "categories": [
         "ai"
       ],
-      "gain": 24116,
+      "gain": 24117,
       "daysCovered": 29.6,
       "startStars": 73912,
       "todayRank": null
@@ -1170,7 +1170,7 @@
         "games"
       ],
       "gain": 6811,
-      "daysCovered": 26.8,
+      "daysCovered": 26.9,
       "startStars": 556,
       "todayRank": null
     },
@@ -1277,16 +1277,16 @@
         "windows",
         "xbox"
       ],
-      "stars": 3231,
+      "stars": 3232,
       "forks": 272,
       "categories": [
         "games",
         "desktop"
       ],
-      "gain": 3231,
+      "gain": 3232,
       "daysCovered": 18.7,
       "startStars": 0,
-      "todayRank": 46,
+      "todayRank": 47,
       "introduction": "AmericasLauncher 是 Windows 10/11 64 位元適用的啟動器，可在電腦上為 Xbox Series X|S（GDK）相容層的多個 runner 進行設定、更新、建置與啟動。首次安裝會透過 winget 取得 Git、Visual Studio Build Tools 等建置工具，runner 的執行紀錄直接顯示於介面，另內建 Portwatch VI 的即時移植進度追蹤。程式不含遊戲、序號或主機 SDK 檔案，須自備已解壓的遊戲檔案，並僅供合法擁有的遊戲使用。"
     },
     {
@@ -1380,16 +1380,16 @@
         "touhou",
         "typescript"
       ],
-      "stars": 498597,
-      "forks": 119770,
+      "stars": 498601,
+      "forks": 119771,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 39624,
+      "gain": 39628,
       "daysCovered": 29.6,
       "startStars": 458973,
-      "todayRank": 47,
+      "todayRank": 45,
       "introduction": "REA 是一個讓編碼代理深入檢視本機應用程式、遊戲及網站的工具。代理可經 MCP 或命令列呼叫分析功能，把功能追溯至原生二進位、JavaScript 與 Electron、.NET、Android 等目標，並連同程式碼和證據說明運作方式，再據此重建版本。分析全程在本機進行，需先安裝 Node.js 並使用支援的代理；原生反編譯須搭配 Hopper、Ghidra 或 IDA 等工具。"
     },
     {
@@ -1464,13 +1464,13 @@
         "webgl2",
         "zero-sdk"
       ],
-      "stars": 3118,
+      "stars": 3121,
       "forks": 356,
       "categories": [
         "creative",
         "web"
       ],
-      "gain": 3118,
+      "gain": 3121,
       "daysCovered": 4.7,
       "startStars": 0,
       "todayRank": 32,

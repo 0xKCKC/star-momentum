@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T04:21:57.865Z",
+  "generatedAt": "2026-12-14T04:26:33.662Z",
   "dataDate": "2026-12-14",
   "status": "live",
   "source": "github-live",
@@ -11,23 +11,23 @@
     "historyDays": 104
   },
   "trend": {
-    "text": "今日榜前列可見以 Rust 重寫桌面及系統軟件的趨勢，rscode 重建 VS Code 工作台，WinRust 與 OpenIDEA 分別重寫 Windows 外殼和 IDE，nvdriver 亦以 Rust 重寫 NVIDIA 驅動。另一組是供 AI agent 操作的本地工具，sculta 經 CLI 或 MCP 驅動建模，FreeHand 只向模型提供一個 bash 工具，llm.asm 則在裸機運行推理。生成式媒體工具亦成組上升，HyperFrames 以網頁技術渲染影片，ACE Music V1 Flash 與 Mimvox 主打本機音樂及語音生成。",
-    "writtenAt": "2026-12-14T04:21:57.865Z",
+    "text": "今日榜單最明顯是 Rust 重寫桌面與系統工具，rscode 以 Rust 重建 VS Code，WinRust 與 OpenIDEA 同樣以 Rust 重做 Windows 外殼及 IDE。另一趨勢是供 AI agent 使用的框架，100x-engineer-skill 與 FreeHand 均圍繞編碼代理的流程控制。硬件底層的另類方案亦見上升，llm.asm 在裸機運行推理，nvdriver 以 Rust 重寫 NVIDIA 驅動。生成式內容工具方面，HyperFrames 與 ACE Music 分別主攻影片與音樂的本機生成。",
+    "writtenAt": "2026-12-14T04:26:33.662Z",
     "source": "deepseek"
   },
   "deepseekUsage": {
-    "calls": 3,
-    "promptTokens": 7540,
-    "completionTokens": 5149
+    "calls": 1,
+    "promptTokens": 2840,
+    "completionTokens": 1266
   },
   "deepseekUsageToday": {
-    "updates": 1,
-    "calls": 3,
-    "promptTokens": 7540,
-    "completionTokens": 5149
+    "updates": 2,
+    "calls": 4,
+    "promptTokens": 10380,
+    "completionTokens": 6415
   },
   "githubTrending": {
-    "checkedAt": "2026-12-14T04:21:57.865Z",
+    "checkedAt": "2026-12-14T04:26:33.662Z",
     "trackedSince": "2026-11-27",
     "size": 12,
     "unlisted": 49
@@ -44,11 +44,11 @@
       "description": "Visual Studio Code, rebuilt in Rust",
       "language": "Rust",
       "topics": [],
-      "stars": 5306,
-      "forks": 306,
-      "openIssues": 151,
+      "stars": 5315,
+      "forks": 309,
+      "openIssues": 152,
       "createdAt": "2026-11-25T10:08:13Z",
-      "updatedAt": "2026-12-14T04:22:02Z",
+      "updatedAt": "2026-12-14T04:25:13Z",
       "pushedAt": "2026-12-13T22:52:31Z",
       "license": "Apache-2.0",
       "archived": false,
@@ -62,30 +62,30 @@
         "desktop"
       ],
       "signals": {
-        "stars24h": 3942,
-        "forks24h": 215,
-        "starVelocity": 2621.26811292376,
-        "relativeGrowth": 35.90104608091229,
-        "acceleration7d": 40.220270369653996,
-        "forkRatio7d": 0.057760814249363863,
-        "ageDays": 18.75954704861111,
-        "hoursSincePush": 5.490795833333333,
-        "starsPerDay": 282.8426499984624
+        "stars24h": 3937,
+        "forks24h": 217,
+        "starVelocity": 2620.0139036548944,
+        "relativeGrowth": 35.853616388267355,
+        "acceleration7d": 40.17732564150126,
+        "forkRatio7d": 0.05839045443005839,
+        "ageDays": 18.76273914351852,
+        "hoursSincePush": 5.5674061111111115,
+        "starsPerDay": 283.2742042270537
       },
       "scoreBreakdown": {
         "starMomentum": 34.95882352941177,
         "relativeGrowth": 20,
         "acceleration": 9.882352941176471,
         "forkMomentum": 9.91764705882353,
-        "developmentActivity": 14.756867192836706,
-        "freshness": 8.552772798191855
+        "developmentActivity": 14.753502910632603,
+        "freshness": 8.55254529069703
       },
       "research": {
         "summary": "Visual Studio Code, rebuilt in Rust",
-        "whyNow": "過去 24 小時增加 3,942 個 stars，同時增加 215 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 3,937 個 stars，同時增加 217 個 forks，數據動能令它進入今日榜。",
         "bestFor": "希望改善開發、測試或部署流程的工程團隊",
         "evidence": [
-          "5,306 stars，306 forks",
+          "5,315 stars，309 forks",
           "主要語言：Rust",
           "授權：Apache-2.0",
           "分類：開發工具、桌面與系統",
@@ -172,11 +172,11 @@
         "rust",
         "step"
       ],
-      "stars": 24041,
+      "stars": 24052,
       "forks": 1873,
       "openIssues": 230,
       "createdAt": "2026-12-02T18:09:07Z",
-      "updatedAt": "2026-12-14T04:21:12Z",
+      "updatedAt": "2026-12-14T04:26:15Z",
       "pushedAt": "2026-12-13T12:46:48Z",
       "license": "GPL-3.0",
       "archived": false,
@@ -190,34 +190,34 @@
         "ai"
       ],
       "signals": {
-        "stars24h": 3441,
-        "forks24h": 256,
-        "starVelocity": 2818.063756418167,
-        "relativeGrowth": 18.165562828270687,
-        "acceleration7d": 2.20822385301349,
-        "forkRatio7d": 0.07408916782133834,
-        "ageDays": 11.425588715277778,
-        "hoursSincePush": 15.586073611111111,
-        "starsPerDay": 2104.136653182122
+        "stars24h": 3442,
+        "forks24h": 255,
+        "starVelocity": 2818.772774647677,
+        "relativeGrowth": 18.165982094945893,
+        "acceleration7d": 2.2082347402439457,
+        "forkRatio7d": 0.07402280130293161,
+        "ageDays": 11.428780810185184,
+        "hoursSincePush": 15.662683888888889,
+        "starsPerDay": 2104.5114434748075
       },
       "scoreBreakdown": {
         "starMomentum": 35,
         "relativeGrowth": 19.905882352941177,
         "acceleration": 8.952941176470588,
         "forkMomentum": 9.964705882352941,
-        "developmentActivity": 14.320084713462899,
-        "freshness": 9.091790410992967
+        "developmentActivity": 14.316820009272423,
+        "freshness": 9.09154856539404
       },
       "research": {
         "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-        "whyNow": "過去 24 小時增加 3,441 個 stars，同時增加 256 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 3,442 個 stars，同時增加 255 個 forks，數據動能令它進入今日榜。",
         "bestFor": "處理圖片、影片、音樂或設計工作的創作者",
         "evidence": [
-          "24,041 stars，1,873 forks",
+          "24,052 stars，1,873 forks",
           "主要語言：Rust",
           "授權：GPL-3.0",
           "分類：設計與多媒體、AI",
-          "近期加星帳戶抽樣：100 個中 5 個可疑",
+          "近期加星帳戶抽樣：100 個中 6 個可疑",
           "Hacker News：4 分、0 則評論（4 日前）",
           "本榜紀錄：2026-12-03 首次上榜，累計 12 日（連續 12 日），最高第 1 名",
           "GitHub Trending 日榜：不在榜"
@@ -233,8 +233,8 @@
         },
         "starAudit": {
           "sampled": 100,
-          "suspicious": 5,
-          "freshHollow": 4,
+          "suspicious": 6,
+          "freshHollow": 5,
           "sharedHollow": 1,
           "maxPerMinute": 6,
           "flagged": false
@@ -306,11 +306,11 @@
         "privacy-tools",
         "python"
       ],
-      "stars": 6300,
+      "stars": 6301,
       "forks": 559,
       "openIssues": 23,
       "createdAt": "2026-11-26T17:53:07Z",
-      "updatedAt": "2026-12-14T04:20:32Z",
+      "updatedAt": "2026-12-14T04:23:59Z",
       "pushedAt": "2026-12-13T21:17:06Z",
       "license": "MIT",
       "archived": false,
@@ -320,37 +320,36 @@
       "rankChange": 0,
       "score": 96.4,
       "categories": [
-        "security",
-        "devtools"
+        "security"
       ],
       "signals": {
-        "stars24h": 951,
+        "stars24h": 948,
         "forks24h": 65,
-        "starVelocity": 636.6479893539722,
-        "relativeGrowth": 8.00514323156423,
-        "acceleration7d": 9.010464874619533,
-        "forkRatio7d": 0.07574704656011119,
-        "ageDays": 17.43669982638889,
-        "hoursSincePush": 7.081073611111111,
-        "starsPerDay": 361.3069022651587
+        "starVelocity": 635.4475304269369,
+        "relativeGrowth": 7.989417240818045,
+        "acceleration7d": 8.987807206687313,
+        "forkRatio7d": 0.07569444444444444,
+        "ageDays": 17.439891921296297,
+        "hoursSincePush": 7.157683888888889,
+        "starsPerDay": 361.2981105866653
       },
       "scoreBreakdown": {
         "starMomentum": 34.09411764705882,
         "relativeGrowth": 19.576470588235296,
         "acceleration": 9.705882352941176,
         "forkMomentum": 9.705882352941176,
-        "developmentActivity": 14.687188413210196,
-        "freshness": 8.647577821609136
+        "developmentActivity": 14.683840016429148,
+        "freshness": 8.64734779225925
       },
       "research": {
         "summary": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-        "whyNow": "過去 24 小時增加 951 個 stars，同時增加 65 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 948 個 stars，同時增加 65 個 forks，數據動能令它進入今日榜。",
         "bestFor": "負責程式安全、審計或防禦工作的工程師",
         "evidence": [
-          "6,300 stars，559 forks",
+          "6,301 stars，559 forks",
           "主要語言：Python",
           "授權：MIT",
-          "分類：安全、開發工具",
+          "分類：安全",
           "近期加星帳戶抽樣：100 個中 2 個可疑",
           "本榜紀錄：2026-11-27 首次上榜，累計 13 日（連續 1 日），最高第 3 名",
           "GitHub Trending 日榜：不在榜"
@@ -433,11 +432,11 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 7616,
+      "stars": 7618,
       "forks": 1147,
       "openIssues": 51,
       "createdAt": "2026-11-25T07:28:51Z",
-      "updatedAt": "2026-12-14T04:21:14Z",
+      "updatedAt": "2026-12-14T04:25:30Z",
       "pushedAt": "2026-12-14T00:45:07Z",
       "license": "MIT",
       "archived": false,
@@ -453,28 +452,28 @@
       "signals": {
         "stars24h": 465,
         "forks24h": 94,
-        "starVelocity": 336.98214879745154,
-        "relativeGrowth": 3.855065802261415,
-        "acceleration7d": 3.702687942456577,
-        "forkRatio7d": 0.1734960767218832,
-        "ageDays": 18.870218344907407,
-        "hoursSincePush": 3.614129166666667,
-        "starsPerDay": 403.5989335574045
+        "starVelocity": 337.5192868527718,
+        "relativeGrowth": 3.8607054169643322,
+        "acceleration7d": 3.707525382790844,
+        "forkRatio7d": 0.1731940818102698,
+        "ageDays": 18.873410439814815,
+        "hoursSincePush": 3.6907394444444446,
+        "starsPerDay": 403.63664131042697
       },
       "scoreBreakdown": {
         "starMomentum": 33.22941176470589,
         "relativeGrowth": 18.988235294117647,
         "acceleration": 9.458823529411765,
         "forkMomentum": 9.776470588235295,
-        "developmentActivity": 14.839519585888485,
-        "freshness": 8.544888547314267
+        "developmentActivity": 14.836136460526724,
+        "freshness": 8.544661249543964
       },
       "research": {
         "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
         "whyNow": "過去 24 小時增加 465 個 stars，同時增加 94 個 forks，數據動能令它進入今日榜。",
         "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
         "evidence": [
-          "7,616 stars，1,147 forks",
+          "7,618 stars，1,147 forks",
           "主要語言：Assembly",
           "授權：MIT",
           "分類：AI、桌面與系統",
@@ -573,48 +572,48 @@
         "sqlite",
         "typescript"
       ],
-      "stars": 40527,
-      "forks": 14769,
+      "stars": 40530,
+      "forks": 14770,
       "openIssues": 207,
       "createdAt": "2026-10-08T21:14:39Z",
-      "updatedAt": "2026-12-14T04:21:22Z",
+      "updatedAt": "2026-12-14T04:26:48Z",
       "pushedAt": "2026-12-14T01:19:45Z",
       "license": "AGPL-3.0",
       "archived": false,
       "fork": false,
       "rank": 5,
-      "previousRank": 7,
-      "rankChange": 2,
+      "previousRank": 5,
+      "rankChange": 0,
       "score": 92.4,
       "categories": [
         "ai",
         "security"
       ],
       "signals": {
-        "stars24h": 1135,
-        "forks24h": 392,
-        "starVelocity": 1157.561351903962,
-        "relativeGrowth": 5.748279532425262,
-        "acceleration7d": 1.1505072744386817,
-        "forkRatio7d": 0.3821776420991423,
-        "ageDays": 66.29674612268518,
-        "hoursSincePush": 3.0369069444444445,
-        "starsPerDay": 611.2969696130021
+        "stars24h": 1134,
+        "forks24h": 391,
+        "starVelocity": 1157.0613560106035,
+        "relativeGrowth": 5.745584103702249,
+        "acceleration7d": 1.1497665440009581,
+        "forkRatio7d": 0.3821563498982854,
+        "ageDays": 66.2999382175926,
+        "hoursSincePush": 3.1135172222222223,
+        "starsPerDay": 611.312786853328
       },
       "scoreBreakdown": {
         "starMomentum": 34.62941176470588,
         "relativeGrowth": 19.388235294117646,
-        "acceleration": 7.800000000000001,
+        "acceleration": 7.788235294117647,
         "forkMomentum": 10,
-        "developmentActivity": 14.865034652243494,
-        "freshness": 5.755248428364988
+        "developmentActivity": 14.86164570993681,
+        "freshness": 5.75509533624119
       },
       "research": {
         "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-        "whyNow": "過去 24 小時增加 1,135 個 stars，同時增加 392 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 1,134 個 stars，同時增加 391 個 forks，數據動能令它進入今日榜。",
         "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
         "evidence": [
-          "40,527 stars，14,769 forks",
+          "40,530 stars，14,770 forks",
           "主要語言：Go",
           "授權：AGPL-3.0",
           "分類：AI、安全",
@@ -693,34 +692,34 @@
       "archived": false,
       "fork": false,
       "rank": 6,
-      "previousRank": 5,
-      "rankChange": -1,
+      "previousRank": 6,
+      "rankChange": 0,
       "score": 92.4,
       "categories": [
         "other"
       ],
       "signals": {
-        "stars24h": 274,
+        "stars24h": 273,
         "forks24h": 26,
-        "starVelocity": 251.28273812518842,
-        "relativeGrowth": 2.7013403387073973,
-        "acceleration7d": 1.665048683589013,
+        "starVelocity": 250.64144612201352,
+        "relativeGrowth": 2.6944463197628736,
+        "acceleration7d": 1.6588036917656006,
         "forkRatio7d": 0.11001642036124795,
-        "ageDays": 16.319026215277777,
-        "hoursSincePush": 2.618573611111111,
-        "starsPerDay": 528.7080176341966
+        "ageDays": 16.322218310185185,
+        "hoursSincePush": 2.695183888888889,
+        "starsPerDay": 528.6046195458655
       },
       "scoreBreakdown": {
-        "starMomentum": 32.48823529411764,
+        "starMomentum": 32.44705882352941,
         "relativeGrowth": 18.47058823529412,
         "acceleration": 8.588235294117647,
         "forkMomentum": 9.24705882352941,
-        "developmentActivity": 14.883553736372937,
-        "freshness": 8.728497155242952
+        "developmentActivity": 14.880160572070869,
+        "freshness": 8.72826497340342
       },
       "research": {
         "summary": "nvdriver/nvdriver 是一個以 Rust 建立的公開 GitHub 項目。",
-        "whyNow": "過去 24 小時增加 274 個 stars，同時增加 26 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 273 個 stars，同時增加 26 個 forks，數據動能令它進入今日榜。",
         "bestFor": "正在尋找新開源工具和技術方向的開發者",
         "evidence": [
           "8,628 stars，1,077 forks",
@@ -804,18 +803,18 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 7115,
-      "forks": 673,
+      "stars": 7117,
+      "forks": 674,
       "openIssues": 22,
       "createdAt": "2026-12-06T05:12:35Z",
-      "updatedAt": "2026-12-14T04:21:26Z",
+      "updatedAt": "2026-12-14T04:25:26Z",
       "pushedAt": "2026-12-13T09:29:44Z",
       "license": "MIT",
       "archived": false,
       "fork": false,
       "rank": 7,
-      "previousRank": 6,
-      "rankChange": -1,
+      "previousRank": 7,
+      "rankChange": 0,
       "score": 91.7,
       "categories": [
         "ai",
@@ -823,29 +822,29 @@
       ],
       "signals": {
         "stars24h": 524,
-        "forks24h": 50,
-        "starVelocity": 461.8022475846102,
-        "relativeGrowth": 5.465211032983235,
-        "acceleration7d": 0.5768215285354265,
-        "forkRatio7d": 0.09234425394669835,
-        "ageDays": 7.964847974537037,
-        "hoursSincePush": 18.870518055555557,
-        "starsPerDay": 893.3001637628325
+        "forks24h": 51,
+        "starVelocity": 462.1220586558768,
+        "relativeGrowth": 5.468230040722663,
+        "acceleration7d": 0.5772466307585269,
+        "forkRatio7d": 0.0924826064822671,
+        "ageDays": 7.968040069444444,
+        "hoursSincePush": 18.947128333333332,
+        "starsPerDay": 893.1932994780005
       },
       "scoreBreakdown": {
         "starMomentum": 33.641176470588235,
         "relativeGrowth": 19.294117647058822,
-        "acceleration": 5.588235294117647,
-        "forkMomentum": 9.594117647058823,
-        "developmentActivity": 14.180785932405053,
-        "freshness": 9.357810665514819
+        "acceleration": 5.6000000000000005,
+        "forkMomentum": 9.6,
+        "developmentActivity": 14.177552985660386,
+        "freshness": 9.357561743660844
       },
       "research": {
         "summary": "Game-Anything: Play Games. Learn Anything",
-        "whyNow": "過去 24 小時增加 524 個 stars，同時增加 50 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 524 個 stars，同時增加 51 個 forks，數據動能令它進入今日榜。",
         "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
         "evidence": [
-          "7,115 stars，673 forks",
+          "7,117 stars，674 forks",
           "主要語言：JavaScript",
           "授權：MIT",
           "分類：AI、遊戲",
@@ -906,6 +905,138 @@
       }
     },
     {
+      "id": 1458965512,
+      "nodeId": "R_kgDOVvYMCA",
+      "name": "MyDouyin",
+      "fullName": "margbug01/MyDouyin",
+      "owner": "margbug01",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/130819525?v=4",
+      "url": "https://github.com/margbug01/MyDouyin",
+      "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
+      "language": "Go",
+      "topics": [
+        "apple-silicon",
+        "avfoundation",
+        "cross-platform",
+        "danmaku",
+        "desktop-app",
+        "douyin",
+        "douyin-client",
+        "douyin-desktop",
+        "douyin-mac",
+        "golang",
+        "hongguo",
+        "live-streaming",
+        "macos",
+        "media-foundation",
+        "mygo",
+        "native-app",
+        "short-drama",
+        "tiktok-china",
+        "video-player",
+        "windows"
+      ],
+      "stars": 4413,
+      "forks": 427,
+      "openIssues": 27,
+      "createdAt": "2026-11-15T15:51:05Z",
+      "updatedAt": "2026-12-14T04:26:11Z",
+      "pushedAt": "2026-12-14T04:05:27Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "fork": false,
+      "rank": 8,
+      "previousRank": 9,
+      "rankChange": 1,
+      "score": 91.4,
+      "categories": [
+        "desktop"
+      ],
+      "signals": {
+        "stars24h": 296,
+        "forks24h": 25,
+        "starVelocity": 277.29804390421936,
+        "relativeGrowth": 4.1624895582411385,
+        "acceleration7d": 1.0450463258123284,
+        "forkRatio7d": 0.09836065573770492,
+        "ageDays": 28.524637291666668,
+        "hoursSincePush": 0.35185055555555556,
+        "starsPerDay": 154.70836508372489
+      },
+      "scoreBreakdown": {
+        "starMomentum": 32.694117647058825,
+        "relativeGrowth": 19.03529411764706,
+        "acceleration": 7.541176470588235,
+        "forkMomentum": 9.211764705882352,
+        "developmentActivity": 14.984300607347366,
+        "freshness": 7.884350001705206
+      },
+      "research": {
+        "summary": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
+        "whyNow": "過去 24 小時增加 296 個 stars，同時增加 25 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想改善 macOS、Windows 或 Linux 使用體驗的用戶",
+        "evidence": [
+          "4,413 stars，427 forks",
+          "主要語言：Go",
+          "授權：Apache-2.0",
+          "分類：桌面與系統",
+          "近期加星帳戶抽樣：63 個中 2 個可疑",
+          "本榜紀錄：2026-12-06 首次上榜，累計 9 日（連續 9 日），最高第 8 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "ready",
+          "judgedAt": "2026-12-12T07:53:22.734Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 63,
+          "suspicious": 2,
+          "freshHollow": 2,
+          "sharedHollow": 0,
+          "maxPerMinute": 2,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "MyDouyin 是基於 Go 與 MyGo 的個人開源原生多端客戶端，在輕量窗口內整合抖音、紅果短劇、TikTok、bilibili、YouTube、番茄小說及聚合直播等十種模式，另設插件市場按需擴充。它不依賴 Electron、安卓模擬器或 FFmpeg，影片直接交由系統硬件解碼，覆蓋 macOS、Windows、Android 與 Android TV。Linux 桌面端目前仍屬實驗性質。",
+          "writtenAt": "2026-12-12T07:53:22.734Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-12-06",
+          "days": 9,
+          "streak": 9,
+          "bestRank": 8,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            22,
+            24,
+            40,
+            34,
+            44,
+            50,
+            14,
+            11,
+            8
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
       "id": 1489890511,
       "nodeId": "R_kgDOWM3szw",
       "name": "iDroid",
@@ -920,51 +1051,52 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 11794,
-      "forks": 1273,
+      "stars": 11801,
+      "forks": 1276,
       "openIssues": 424,
       "createdAt": "2026-12-09T12:52:57Z",
-      "updatedAt": "2026-12-14T04:21:15Z",
+      "updatedAt": "2026-12-14T04:26:38Z",
       "pushedAt": "2026-12-14T03:58:20Z",
       "license": "GPL-3.0",
       "archived": false,
       "fork": false,
-      "rank": 8,
+      "rank": 9,
       "previousRank": 8,
-      "rankChange": 0,
+      "rankChange": -1,
       "score": 91.3,
       "categories": [
-        "mobile"
+        "mobile",
+        "desktop"
       ],
       "signals": {
-        "stars24h": 1426,
-        "forks24h": 166,
-        "starVelocity": 1743.9006727362564,
-        "relativeGrowth": 16.040997786340572,
+        "stars24h": 1429,
+        "forks24h": 169,
+        "starVelocity": 1745.412425624488,
+        "relativeGrowth": 16.050151127628542,
         "acceleration7d": null,
         "forkRatio7d": null,
-        "ageDays": 4.645148900462963,
-        "hoursSincePush": 0.3938513888888889,
-        "starsPerDay": 2538.9928832689393
+        "ageDays": 4.64834099537037,
+        "hoursSincePush": 0.47046166666666667,
+        "starsPerDay": 2538.755227242041
       },
       "scoreBreakdown": {
         "starMomentum": 34.752941176470586,
         "relativeGrowth": 19.88235294117647,
         "acceleration": 2.1941176470588237,
         "forkMomentum": 9.858823529411765,
-        "developmentActivity": 14.982427649672621,
-        "freshness": 9.620300669582175
+        "developmentActivity": 14.979011944017932,
+        "freshness": 9.620044765379358
       },
       "research": {
         "summary": "Open an app. You're in iOS.",
-        "whyNow": "過去 24 小時增加 1,426 個 stars，同時增加 166 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 1,429 個 stars，同時增加 169 個 forks，數據動能令它進入今日榜。",
         "bestFor": "使用或開發 iOS、Android 應用的人",
         "evidence": [
-          "11,794 stars，1,273 forks",
+          "11,801 stars，1,276 forks",
           "主要語言：C++",
           "授權：GPL-3.0",
-          "分類：手機應用",
-          "近期加星帳戶抽樣：100 個中 2 個可疑",
+          "分類：手機應用、桌面與系統",
+          "近期加星帳戶抽樣：100 個中 3 個可疑",
           "Hacker News：528 分、189 則評論（4 日前）",
           "本榜紀錄：2026-12-10 首次上榜，累計 5 日（連續 5 日），最高第 2 名",
           "GitHub Trending 日榜：不在榜"
@@ -980,8 +1112,8 @@
         },
         "starAudit": {
           "sampled": 100,
-          "suspicious": 2,
-          "freshHollow": 2,
+          "suspicious": 3,
+          "freshHollow": 3,
           "sharedHollow": 0,
           "maxPerMinute": 4,
           "flagged": false
@@ -1017,138 +1149,6 @@
             4,
             3,
             5,
-            8
-          ]
-        },
-        "githubTrending": {
-          "listed": false,
-          "firstListed": null,
-          "leadDays": null
-        }
-      }
-    },
-    {
-      "id": 1458965512,
-      "nodeId": "R_kgDOVvYMCA",
-      "name": "MyDouyin",
-      "fullName": "margbug01/MyDouyin",
-      "owner": "margbug01",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/130819525?v=4",
-      "url": "https://github.com/margbug01/MyDouyin",
-      "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
-      "language": "Go",
-      "topics": [
-        "apple-silicon",
-        "avfoundation",
-        "cross-platform",
-        "danmaku",
-        "desktop-app",
-        "douyin",
-        "douyin-client",
-        "douyin-desktop",
-        "douyin-mac",
-        "golang",
-        "hongguo",
-        "live-streaming",
-        "macos",
-        "media-foundation",
-        "mygo",
-        "native-app",
-        "short-drama",
-        "tiktok-china",
-        "video-player",
-        "windows"
-      ],
-      "stars": 4412,
-      "forks": 427,
-      "openIssues": 27,
-      "createdAt": "2026-11-15T15:51:05Z",
-      "updatedAt": "2026-12-14T04:16:15Z",
-      "pushedAt": "2026-12-14T04:05:27Z",
-      "license": "Apache-2.0",
-      "archived": false,
-      "fork": false,
-      "rank": 9,
-      "previousRank": 9,
-      "rankChange": 0,
-      "score": 91.3,
-      "categories": [
-        "desktop"
-      ],
-      "signals": {
-        "stars24h": 296,
-        "forks24h": 25,
-        "starVelocity": 277.235008628322,
-        "relativeGrowth": 4.162012275560045,
-        "acceleration7d": 1.0448180489521057,
-        "forkRatio7d": 0.09841107124551511,
-        "ageDays": 28.52144519675926,
-        "hoursSincePush": 0.27524027777777776,
-        "starsPerDay": 154.6906185701036
-      },
-      "scoreBreakdown": {
-        "starMomentum": 32.694117647058825,
-        "relativeGrowth": 19.03529411764706,
-        "acceleration": 7.529411764705882,
-        "forkMomentum": 9.211764705882352,
-        "developmentActivity": 14.98771751899063,
-        "freshness": 7.884559734440461
-      },
-      "research": {
-        "summary": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
-        "whyNow": "過去 24 小時增加 296 個 stars，同時增加 25 個 forks，數據動能令它進入今日榜。",
-        "bestFor": "想改善 macOS、Windows 或 Linux 使用體驗的用戶",
-        "evidence": [
-          "4,412 stars，427 forks",
-          "主要語言：Go",
-          "授權：Apache-2.0",
-          "分類：桌面與系統",
-          "近期加星帳戶抽樣：63 個中 3 個可疑",
-          "本榜紀錄：2026-12-06 首次上榜，累計 9 日（連續 9 日），最高第 9 名",
-          "GitHub Trending 日榜：不在榜"
-        ],
-        "cautions": [
-          "項目仍然很新，API、文件和維護節奏可能快速改變。"
-        ],
-        "categorySource": "jev",
-        "ease": {
-          "level": "ready",
-          "judgedAt": "2026-12-12T07:53:22.734Z",
-          "version": 2
-        },
-        "starAudit": {
-          "sampled": 63,
-          "suspicious": 3,
-          "freshHollow": 3,
-          "sharedHollow": 0,
-          "maxPerMinute": 2,
-          "flagged": false
-        },
-        "introduction": {
-          "text": "MyDouyin 是基於 Go 與 MyGo 的個人開源原生多端客戶端，在輕量窗口內整合抖音、紅果短劇、TikTok、bilibili、YouTube、番茄小說及聚合直播等十種模式，另設插件市場按需擴充。它不依賴 Electron、安卓模擬器或 FFmpeg，影片直接交由系統硬件解碼，覆蓋 macOS、Windows、Android 與 Android TV。Linux 桌面端目前仍屬實驗性質。",
-          "writtenAt": "2026-12-12T07:53:22.734Z",
-          "source": "deepseek",
-          "version": 3
-        },
-        "chart": {
-          "firstSeen": "2026-12-06",
-          "days": 9,
-          "streak": 9,
-          "bestRank": 9,
-          "recent": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            22,
-            24,
-            40,
-            34,
-            44,
-            50,
-            14,
-            11,
             9
           ]
         },
@@ -1170,11 +1170,11 @@
       "description": "VODKA - high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
       "language": "HLSL",
       "topics": [],
-      "stars": 8465,
+      "stars": 8468,
       "forks": 858,
       "openIssues": 1399,
       "createdAt": "2026-12-06T21:12:44Z",
-      "updatedAt": "2026-12-14T04:21:39Z",
+      "updatedAt": "2026-12-14T04:24:55Z",
       "pushedAt": "2026-12-14T01:22:46Z",
       "license": "GPL-3.0",
       "archived": false,
@@ -1188,34 +1188,34 @@
         "desktop"
       ],
       "signals": {
-        "stars24h": 2340,
-        "forks24h": 241,
-        "starVelocity": 2329.6117411204455,
-        "relativeGrowth": 25.2830638443529,
+        "stars24h": 2335,
+        "forks24h": 240,
+        "starVelocity": 2326.213848457347,
+        "relativeGrowth": 25.241727549769223,
         "acceleration7d": null,
         "forkRatio7d": null,
-        "ageDays": 7.298077141203704,
-        "hoursSincePush": 2.9866291666666664,
-        "starsPerDay": 1159.8945634882436
+        "ageDays": 7.301269236111111,
+        "hoursSincePush": 3.0632394444444446,
+        "starsPerDay": 1159.7983482266882
       },
       "scoreBreakdown": {
         "starMomentum": 34.83529411764706,
         "relativeGrowth": 19.976470588235294,
         "acceleration": 2.1941176470588237,
         "forkMomentum": 9.952941176470588,
-        "developmentActivity": 14.867259166616499,
-        "freshness": 9.409951349359861
+        "developmentActivity": 14.863869717163276,
+        "freshness": 9.409701040540906
       },
       "research": {
         "summary": "VODKA - high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-        "whyNow": "過去 24 小時增加 2,340 個 stars，同時增加 241 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 2,335 個 stars，同時增加 240 個 forks，數據動能令它進入今日榜。",
         "bestFor": "玩家、遊戲開發者和 mod 作者",
         "evidence": [
-          "8,465 stars，858 forks",
+          "8,468 stars，858 forks",
           "主要語言：HLSL",
           "授權：GPL-3.0",
           "分類：遊戲、桌面與系統",
-          "近期加星帳戶抽樣：51 個中 4 個可疑",
+          "近期加星帳戶抽樣：49 個中 5 個可疑",
           "本榜紀錄：2026-12-11 首次上榜，累計 4 日（連續 4 日），最高第 5 名",
           "GitHub Trending 日榜：不在榜"
         ],
@@ -1230,10 +1230,10 @@
           "version": 2
         },
         "starAudit": {
-          "sampled": 51,
-          "suspicious": 4,
+          "sampled": 49,
+          "suspicious": 5,
           "freshHollow": 4,
-          "sharedHollow": 0,
+          "sharedHollow": 1,
           "maxPerMinute": 6,
           "flagged": false
         },
@@ -1322,27 +1322,27 @@
         "devtools"
       ],
       "signals": {
-        "stars24h": 289,
+        "stars24h": 288,
         "forks24h": 11,
-        "starVelocity": 279.31508378723936,
-        "relativeGrowth": 3.3647535846904892,
-        "acceleration7d": 1.0456766838281424,
-        "forkRatio7d": 0.037309511297950605,
-        "ageDays": 20.71933871527778,
-        "hoursSincePush": 7.090518055555555,
-        "starsPerDay": 331.3812324974074
+        "starVelocity": 278.62223649244766,
+        "relativeGrowth": 3.3564072383808528,
+        "acceleration7d": 1.0417547310319246,
+        "forkRatio7d": 0.0373095112979506,
+        "ageDays": 20.722530810185184,
+        "hoursSincePush": 7.167128333333333,
+        "starsPerDay": 331.3301865921387
       },
       "scoreBreakdown": {
         "starMomentum": 32.7764705882353,
         "relativeGrowth": 18.776470588235295,
-        "acceleration": 7.541176470588235,
-        "forkMomentum": 8.5,
-        "developmentActivity": 14.686775584681815,
-        "freshness": 8.41422677604869
+        "acceleration": 7.5058823529411764,
+        "forkMomentum": 8.494117647058824,
+        "developmentActivity": 14.683427282017737,
+        "freshness": 8.414002953938613
       },
       "research": {
         "summary": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-        "whyNow": "過去 24 小時增加 289 個 stars，同時增加 11 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 288 個 stars，同時增加 11 個 forks，數據動能令它進入今日榜。",
         "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
         "evidence": [
           "6,866 stars，527 forks",
@@ -1426,34 +1426,34 @@
       "archived": false,
       "fork": false,
       "rank": 12,
-      "previousRank": 14,
-      "rankChange": 2,
-      "score": 90.7,
+      "previousRank": 12,
+      "rankChange": 0,
+      "score": 90.6,
       "categories": [
         "desktop"
       ],
       "signals": {
-        "stars24h": 276,
+        "stars24h": 275,
         "forks24h": 22,
-        "starVelocity": 259.133839406623,
-        "relativeGrowth": 3.744177016295633,
-        "acceleration7d": 1.033639772677449,
+        "starVelocity": 258.4806541052384,
+        "relativeGrowth": 3.7347392624367526,
+        "acceleration7d": 1.0297629659556113,
         "forkRatio7d": 0.07407407407407407,
-        "ageDays": 26.579766956018517,
-        "hoursSincePush": 8.324684722222223,
-        "starsPerDay": 179.27169970619514
+        "ageDays": 26.582959050925925,
+        "hoursSincePush": 8.401295,
+        "starsPerDay": 179.25017267157952
       },
       "scoreBreakdown": {
         "starMomentum": 32.529411764705884,
         "relativeGrowth": 18.894117647058824,
-        "acceleration": 7.470588235294118,
+        "acceleration": 7.447058823529412,
         "forkMomentum": 9.129411764705882,
-        "developmentActivity": 14.632928321952074,
-        "freshness": 8.013174783315536
+        "developmentActivity": 14.62959229542936,
+        "freshness": 8.012961629363764
       },
       "research": {
         "summary": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
-        "whyNow": "過去 24 小時增加 276 個 stars，同時增加 22 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 275 個 stars，同時增加 22 個 forks，數據動能令它進入今日榜。",
         "bestFor": "想改善 macOS、Windows 或 Linux 使用體驗的用戶",
         "evidence": [
           "4,765 stars，310 forks",
@@ -1537,11 +1537,11 @@
         "text-to-music",
         "vllm"
       ],
-      "stars": 2069,
-      "forks": 167,
+      "stars": 2071,
+      "forks": 168,
       "openIssues": 14,
       "createdAt": "2026-12-11T04:21:45Z",
-      "updatedAt": "2026-12-14T04:19:06Z",
+      "updatedAt": "2026-12-14T04:22:25Z",
       "pushedAt": "2026-12-14T01:59:24Z",
       "license": "Apache-2.0",
       "archived": false,
@@ -1556,29 +1556,29 @@
       ],
       "signals": {
         "stars24h": 684,
-        "forks24h": 59,
-        "starVelocity": 684.0519402800488,
-        "relativeGrowth": 14.948607551130541,
+        "forks24h": 60,
+        "starVelocity": 683.8362631224737,
+        "relativeGrowth": 14.936762929550754,
         "acceleration7d": null,
         "forkRatio7d": null,
-        "ageDays": 3.000148900462963,
-        "hoursSincePush": 2.376073611111111,
-        "starsPerDay": 689.6324378035789
+        "ageDays": 3.0033409953703702,
+        "hoursSincePush": 2.452683888888889,
+        "starsPerDay": 689.5653884099183
       },
       "scoreBreakdown": {
         "starMomentum": 34.17647058823529,
         "relativeGrowth": 19.811764705882354,
         "acceleration": 2.1941176470588237,
         "forkMomentum": 9.670588235294117,
-        "developmentActivity": 14.894299464181993,
-        "freshness": 9.753087018282717
+        "developmentActivity": 14.890903850060436,
+        "freshness": 9.752827581904983
       },
       "research": {
         "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-        "whyNow": "過去 24 小時增加 684 個 stars，同時增加 59 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 684 個 stars，同時增加 60 個 forks，數據動能令它進入今日榜。",
         "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
         "evidence": [
-          "2,069 stars，167 forks",
+          "2,071 stars，168 forks",
           "主要語言：Python",
           "授權：Apache-2.0",
           "分類：AI、設計與多媒體",
@@ -1677,8 +1677,8 @@
       "archived": false,
       "fork": false,
       "rank": 14,
-      "previousRank": 18,
-      "rankChange": 4,
+      "previousRank": 14,
+      "rankChange": 0,
       "score": 90.2,
       "categories": [
         "desktop"
@@ -1686,21 +1686,21 @@
       "signals": {
         "stars24h": 219,
         "forks24h": 13,
-        "starVelocity": 203.4391519839408,
-        "relativeGrowth": 3.1100215160544034,
-        "acceleration7d": 1.0718411924895073,
+        "starVelocity": 202.9227961682904,
+        "relativeGrowth": 3.1021278649014565,
+        "acceleration7d": 1.067821106140641,
         "forkRatio7d": 0.0777934936350778,
-        "ageDays": 15.73860954861111,
-        "hoursSincePush": 14.13135138888889,
-        "starsPerDay": 270.2907132209404
+        "ageDays": 15.741801643518519,
+        "hoursSincePush": 14.207961666666666,
+        "starsPerDay": 270.2359041445252
       },
       "scoreBreakdown": {
         "starMomentum": 32.076470588235296,
         "relativeGrowth": 18.682352941176468,
-        "acceleration": 7.623529411764705,
+        "acceleration": 7.588235294117647,
         "forkMomentum": 8.658823529411764,
-        "developmentActivity": 14.382218363601032,
-        "freshness": 8.770817463821066
+        "developmentActivity": 14.378939494132066,
+        "freshness": 8.77058415624283
       },
       "research": {
         "summary": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
@@ -1796,35 +1796,35 @@
       "archived": false,
       "fork": false,
       "rank": 15,
-      "previousRank": 22,
-      "rankChange": 7,
+      "previousRank": 15,
+      "rankChange": 0,
       "score": 90.1,
       "categories": [
         "ai",
         "devtools"
       ],
       "signals": {
-        "stars24h": 422,
+        "stars24h": 421,
         "forks24h": 46,
-        "starVelocity": 464.81280526545004,
-        "relativeGrowth": 4.341959570187103,
-        "acceleration7d": 0.36149708505717515,
-        "forkRatio7d": 0.08172685310887864,
-        "ageDays": 26.801584085648148,
-        "hoursSincePush": 0.8196847222222222,
-        "starsPerDay": 426.6538859590495
+        "starVelocity": 463.7369498715577,
+        "relativeGrowth": 4.3319096736035085,
+        "acceleration7d": 0.36014124101332207,
+        "forkRatio7d": 0.08172685310887863,
+        "ageDays": 26.804776180555557,
+        "hoursSincePush": 0.896295,
+        "starsPerDay": 426.6030771148561
       },
       "scoreBreakdown": {
         "starMomentum": 33.682352941176475,
         "relativeGrowth": 19.058823529411764,
-        "acceleration": 4.858823529411765,
+        "acceleration": 4.847058823529411,
         "forkMomentum": 9.552941176470588,
-        "developmentActivity": 14.963451530856863,
-        "freshness": 7.998376302933944
+        "developmentActivity": 14.960040151392686,
+        "freshness": 7.998163542628218
       },
       "research": {
         "summary": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
-        "whyNow": "過去 24 小時增加 422 個 stars，同時增加 46 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 421 個 stars，同時增加 46 個 forks，數據動能令它進入今日榜。",
         "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
         "evidence": [
           "11,435 stars，896 forks",
@@ -1933,35 +1933,35 @@
       "archived": false,
       "fork": false,
       "rank": 16,
-      "previousRank": 12,
-      "rankChange": -4,
+      "previousRank": 16,
+      "rankChange": 0,
       "score": 89.9,
       "categories": [
         "ai",
         "creative"
       ],
       "signals": {
-        "stars24h": 185,
+        "stars24h": 184,
         "forks24h": 31,
-        "starVelocity": 158.2464792268344,
-        "relativeGrowth": 3.2595246150370825,
-        "acceleration7d": 1.1633546954186065,
-        "forkRatio7d": 0.09892086330935253,
-        "ageDays": 31.542151215277777,
-        "hoursSincePush": 1.568573611111111,
-        "starsPerDay": 73.93281403300327
+        "starVelocity": 157.8257159422646,
+        "relativeGrowth": 3.250857829590354,
+        "acceleration7d": 1.158991375215285,
+        "forkRatio7d": 0.09892086330935251,
+        "ageDays": 31.545343310185185,
+        "hoursSincePush": 1.6451838888888888,
+        "starsPerDay": 73.92533272088552
       },
       "scoreBreakdown": {
         "starMomentum": 31.376470588235293,
         "relativeGrowth": 18.729411764705883,
-        "acceleration": 7.858823529411765,
+        "acceleration": 7.811764705882353,
         "forkMomentum": 9.341176470588234,
-        "developmentActivity": 14.930137591162179,
-        "freshness": 7.688562483871656
+        "developmentActivity": 14.92673380663621,
+        "freshness": 7.688357964748935
       },
       "research": {
         "summary": "Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your voice. Fully local. Early version.",
-        "whyNow": "過去 24 小時增加 185 個 stars，同時增加 31 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 184 個 stars，同時增加 31 個 forks，數據動能令它進入今日榜。",
         "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
         "evidence": [
           "2,332 stars，230 forks",
@@ -2045,35 +2045,35 @@
       "archived": false,
       "fork": false,
       "rank": 17,
-      "previousRank": 16,
-      "rankChange": -1,
+      "previousRank": 17,
+      "rankChange": 0,
       "score": 89.8,
       "categories": [
         "creative",
         "learning"
       ],
       "signals": {
-        "stars24h": 732,
-        "forks24h": 97,
-        "starVelocity": 732.4073360584661,
-        "relativeGrowth": 19.701471473695598,
+        "stars24h": 730,
+        "forks24h": 96,
+        "starVelocity": 729.6603426100621,
+        "relativeGrowth": 19.62757842211393,
         "acceleration7d": null,
         "forkRatio7d": null,
-        "ageDays": 2.4932044560185185,
-        "hoursSincePush": 29.294406944444443,
-        "starsPerDay": 544.2794700307245
+        "ageDays": 2.496396550925926,
+        "hoursSincePush": 29.37101722222222,
+        "starsPerDay": 543.5835101986028
       },
       "scoreBreakdown": {
         "starMomentum": 34.34117647058824,
         "relativeGrowth": 19.929411764705883,
         "acceleration": 2.1941176470588237,
         "forkMomentum": 9.794117647058822,
-        "developmentActivity": 13.747602786986647,
-        "freshness": 9.794376448573948
+        "developmentActivity": 13.744468597676615,
+        "freshness": 9.79411591387932
       },
       "research": {
         "summary": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-        "whyNow": "過去 24 小時增加 732 個 stars，同時增加 97 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 730 個 stars，同時增加 96 個 forks，數據動能令它進入今日榜。",
         "bestFor": "處理圖片、影片、音樂或設計工作的創作者",
         "evidence": [
           "1,357 stars，154 forks",
@@ -2147,52 +2147,52 @@
       "description": "LarpCity main repository.",
       "language": "HLSL",
       "topics": [],
-      "stars": 16783,
-      "forks": 2659,
+      "stars": 16786,
+      "forks": 2660,
       "openIssues": 470,
       "createdAt": "2026-12-05T11:09:19Z",
-      "updatedAt": "2026-12-14T04:15:35Z",
+      "updatedAt": "2026-12-14T04:26:36Z",
       "pushedAt": "2026-12-14T02:52:57Z",
       "license": "GPL-3.0",
       "archived": false,
       "fork": false,
       "rank": 18,
-      "previousRank": 17,
-      "rankChange": -1,
-      "score": 89.5,
+      "previousRank": 18,
+      "rankChange": 0,
+      "score": 89.6,
       "categories": [
         "games",
         "creative"
       ],
       "signals": {
-        "stars24h": 264,
-        "forks24h": 38,
-        "starVelocity": 311.70201257948156,
-        "relativeGrowth": 2.404260861616479,
-        "acceleration7d": 0.16455168138448464,
-        "forkRatio7d": 0.14294410063913968,
-        "ageDays": 8.717116493055556,
-        "hoursSincePush": 1.483573611111111,
-        "starsPerDay": 1925.2926140622403
+        "stars24h": 267,
+        "forks24h": 39,
+        "starVelocity": 313.29407389774826,
+        "relativeGrowth": 2.4163253268443534,
+        "acceleration7d": 0.16613005934089725,
+        "forkRatio7d": 0.14300202839756593,
+        "ageDays": 8.720308587962963,
+        "hoursSincePush": 1.5601838888888888,
+        "starsPerDay": 1924.9318794945486
       },
       "scoreBreakdown": {
         "starMomentum": 33.06470588235294,
         "relativeGrowth": 18.32941176470588,
         "acceleration": 4.458823529411765,
-        "forkMomentum": 9.447058823529412,
-        "developmentActivity": 14.933915038275222,
-        "freshness": 9.29933093922011
+        "forkMomentum": 9.476470588235294,
+        "developmentActivity": 14.930510392563885,
+        "freshness": 9.299083572952416
       },
       "research": {
         "summary": "LarpCity main repository.",
-        "whyNow": "過去 24 小時增加 264 個 stars，同時增加 38 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 267 個 stars，同時增加 39 個 forks，數據動能令它進入今日榜。",
         "bestFor": "玩家、遊戲開發者和 mod 作者",
         "evidence": [
-          "16,783 stars，2,659 forks",
+          "16,786 stars，2,660 forks",
           "主要語言：HLSL",
           "授權：GPL-3.0",
           "分類：遊戲、設計與多媒體",
-          "近期加星帳戶抽樣：21 個中 2 個可疑",
+          "近期加星帳戶抽樣：24 個中 4 個可疑",
           "本榜紀錄：2026-12-06 首次上榜，累計 9 日（連續 9 日），最高第 2 名",
           "GitHub Trending 日榜：不在榜"
         ],
@@ -2206,10 +2206,10 @@
           "version": 2
         },
         "starAudit": {
-          "sampled": 21,
-          "suspicious": 2,
-          "freshHollow": 1,
-          "sharedHollow": 1,
+          "sampled": 24,
+          "suspicious": 4,
+          "freshHollow": 2,
+          "sharedHollow": 2,
           "maxPerMinute": 2,
           "flagged": false
         },
@@ -2282,43 +2282,43 @@
       ],
       "stars": 102196,
       "forks": 9692,
-      "openIssues": 276,
+      "openIssues": 277,
       "createdAt": "2026-03-10T01:51:06Z",
       "updatedAt": "2026-12-14T04:13:40Z",
-      "pushedAt": "2026-12-14T04:10:01Z",
+      "pushedAt": "2026-12-14T04:24:19Z",
       "license": "Apache-2.0",
       "archived": false,
       "fork": false,
       "rank": 19,
-      "previousRank": 20,
-      "rankChange": 1,
+      "previousRank": 19,
+      "rankChange": 0,
       "score": 89.3,
       "categories": [
         "ai",
         "creative"
       ],
       "signals": {
-        "stars24h": 1922,
+        "stars24h": 1915,
         "forks24h": 120,
-        "starVelocity": 1922.4218321663438,
-        "relativeGrowth": 6.012825874919492,
-        "acceleration7d": 3.0808292616353863,
-        "forkRatio7d": 0.0876442128768143,
-        "ageDays": 279.1047669560185,
-        "hoursSincePush": 0.19912916666666666,
-        "starsPerDay": 366.156411854134
+        "starVelocity": 1915.2115273017735,
+        "relativeGrowth": 5.990273952687684,
+        "acceleration7d": 3.0692741919621254,
+        "forkRatio7d": 0.08764421287681429,
+        "ageDays": 279.1079590509259,
+        "hoursSincePush": 0.03740611111111111,
+        "starsPerDay": 366.1522242056643
       },
       "scoreBreakdown": {
         "starMomentum": 34.794117647058826,
         "relativeGrowth": 19.43529411764706,
         "acceleration": 9.258823529411766,
         "forkMomentum": 9.823529411764705,
-        "developmentActivity": 14.991112938761752,
-        "freshness": 0.9769811069240255
+        "developmentActivity": 14.998330177275893,
+        "freshness": 0.9769551187995462
       },
       "research": {
         "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-        "whyNow": "過去 24 小時增加 1,922 個 stars，同時增加 120 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 1,915 個 stars，同時增加 120 個 forks，數據動能令它進入今日榜。",
         "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
         "evidence": [
           "102,196 stars，9,692 forks",
@@ -2399,18 +2399,18 @@
         "tauri",
         "terminal"
       ],
-      "stars": 14507,
+      "stars": 14508,
       "forks": 1416,
-      "openIssues": 514,
+      "openIssues": 512,
       "createdAt": "2026-10-21T12:23:14Z",
-      "updatedAt": "2026-12-14T04:19:35Z",
-      "pushedAt": "2026-12-14T04:15:22Z",
+      "updatedAt": "2026-12-14T04:23:58Z",
+      "pushedAt": "2026-12-14T04:26:16Z",
       "license": "Apache-2.0",
       "archived": false,
       "fork": false,
       "rank": 20,
-      "previousRank": null,
-      "rankChange": null,
+      "previousRank": 20,
+      "rankChange": 0,
       "score": 89.2,
       "categories": [
         "desktop",
@@ -2419,32 +2419,32 @@
       "signals": {
         "stars24h": 288,
         "forks24h": 14,
-        "starVelocity": 220.26021118069067,
-        "relativeGrowth": 1.8271464425661281,
-        "acceleration7d": 1.6491456398107036,
-        "forkRatio7d": 0.12161115414407436,
-        "ageDays": 53.66578547453704,
-        "hoursSincePush": 0.1099625,
-        "starsPerDay": 270.32120878736004
+        "starVelocity": 220.39789737172146,
+        "relativeGrowth": 1.8282257021623227,
+        "acceleration7d": 1.6496937383485495,
+        "forkRatio7d": 0.12151702786377709,
+        "ageDays": 53.66897756944444,
+        "hoursSincePush": 0.004906111111111111,
+        "starsPerDay": 270.3237635042985
       },
       "scoreBreakdown": {
         "starMomentum": 32.32352941176471,
         "relativeGrowth": 18.188235294117646,
         "acceleration": 8.564705882352941,
         "forkMomentum": 8.735294117647058,
-        "developmentActivity": 14.995091763022987,
-        "freshness": 6.394064985122116
+        "developmentActivity": 14.999780978781565,
+        "freshness": 6.393894900198683
       },
       "research": {
         "summary": "The IDE you know, rebuilt in Rust. IntelliJ IDEA - style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
         "whyNow": "過去 24 小時增加 288 個 stars，同時增加 14 個 forks，數據動能令它進入今日榜。",
         "bestFor": "想改善 macOS、Windows 或 Linux 使用體驗的用戶",
         "evidence": [
-          "14,507 stars，1,416 forks",
+          "14,508 stars，1,416 forks",
           "主要語言：TypeScript",
           "授權：Apache-2.0",
           "分類：桌面與系統、開發工具",
-          "近期加星帳戶抽樣：92 個中 1 個可疑",
+          "近期加星帳戶抽樣：90 個中 1 個可疑",
           "本榜紀錄：2026-11-01 首次上榜，累計 33 日（連續 1 日），最高第 1 名",
           "GitHub Trending 日榜：不在榜"
         ],
@@ -2458,7 +2458,7 @@
           "version": 2
         },
         "starAudit": {
-          "sampled": 92,
+          "sampled": 90,
           "suspicious": 1,
           "freshHollow": 1,
           "sharedHollow": 0,
@@ -2521,34 +2521,34 @@
       "archived": false,
       "fork": false,
       "rank": 21,
-      "previousRank": 15,
-      "rankChange": -6,
+      "previousRank": 21,
+      "rankChange": 0,
       "score": 89.2,
       "categories": [
         "web"
       ],
       "signals": {
-        "stars24h": 158,
+        "stars24h": 157,
         "forks24h": 8,
-        "starVelocity": 147.31694674688424,
-        "relativeGrowth": 3.6589898248626045,
-        "acceleration7d": 0.9816203160496305,
-        "forkRatio7d": 0.052727272727272734,
-        "ageDays": 8.833470659722222,
-        "hoursSincePush": 8.973573611111112,
-        "starsPerDay": 180.6764364178222
+        "starVelocity": 146.9441051067697,
+        "relativeGrowth": 3.6497293575668213,
+        "acceleration7d": 0.9779386153835503,
+        "forkRatio7d": 0.05272727272727273,
+        "ageDays": 8.83666275462963,
+        "hoursSincePush": 9.050183888888888,
+        "starsPerDay": 180.6111701121373
       },
       "scoreBreakdown": {
         "starMomentum": 31.129411764705882,
         "relativeGrowth": 18.870588235294118,
-        "acceleration": 7.199999999999999,
-        "forkMomentum": 8.141176470588235,
-        "developmentActivity": 14.604696232942116,
-        "freshness": 9.290318510049973
+        "acceleration": 7.188235294117647,
+        "forkMomentum": 8.135294117647058,
+        "developmentActivity": 14.601366642793288,
+        "freshness": 9.290071383516834
       },
       "research": {
         "summary": "我将如闪电般空降！",
-        "whyNow": "過去 24 小時增加 158 個 stars，同時增加 8 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 157 個 stars，同時增加 8 個 forks，數據動能令它進入今日榜。",
         "bestFor": "建立網站、服務或前端產品的開發者",
         "evidence": [
           "1,596 stars，94 forks",
@@ -2632,41 +2632,41 @@
       "archived": false,
       "fork": false,
       "rank": 22,
-      "previousRank": 19,
-      "rankChange": -3,
+      "previousRank": 22,
+      "rankChange": 0,
       "score": 89.2,
       "categories": [
         "creative",
-        "games"
+        "web"
       ],
       "signals": {
-        "stars24h": 342,
+        "stars24h": 341,
         "forks24h": 35,
-        "starVelocity": 342.0259701400244,
-        "relativeGrowth": 14.18962823628709,
+        "starVelocity": 340.7431551641192,
+        "relativeGrowth": 14.136408103334658,
         "acceleration7d": null,
         "forkRatio7d": null,
-        "ageDays": 1.4390725115740741,
-        "hoursSincePush": 6.800518055555556,
-        "starsPerDay": 386.3599613836281
+        "ageDays": 1.4422646064814815,
+        "hoursSincePush": 6.877128333333333,
+        "starsPerDay": 385.50484945783006
       },
       "scoreBreakdown": {
         "starMomentum": 33.27058823529412,
         "relativeGrowth": 19.788235294117648,
         "acceleration": 2.1941176470588237,
-        "forkMomentum": 9.399999999999999,
-        "developmentActivity": 14.699457142660835,
-        "freshness": 9.880793497670908
+        "forkMomentum": 9.394117647058824,
+        "developmentActivity": 14.696105948845183,
+        "freshness": 9.880530664245002
       },
       "research": {
         "summary": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
-        "whyNow": "過去 24 小時增加 342 個 stars，同時增加 35 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 341 個 stars，同時增加 35 個 forks，數據動能令它進入今日榜。",
         "bestFor": "處理圖片、影片、音樂或設計工作的創作者",
         "evidence": [
           "556 stars，60 forks",
           "主要語言：JavaScript",
           "授權：未標示",
-          "分類：設計與多媒體、遊戲",
+          "分類：設計與多媒體、Web",
           "近期加星帳戶抽樣：100 個中 1 個可疑",
           "本榜紀錄：2026-12-13 首次上榜，累計 2 日（連續 2 日），最高第 20 名",
           "GitHub Trending 日榜：不在榜"
@@ -2735,18 +2735,18 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "topics": [],
-      "stars": 62772,
+      "stars": 62775,
       "forks": 7066,
       "openIssues": 2672,
       "createdAt": "2026-09-24T16:40:20Z",
-      "updatedAt": "2026-12-14T04:20:57Z",
+      "updatedAt": "2026-12-14T04:26:10Z",
       "pushedAt": "2026-12-12T19:06:05Z",
       "license": "MIT",
       "archived": false,
       "fork": false,
       "rank": 23,
-      "previousRank": 24,
-      "rankChange": 1,
+      "previousRank": 23,
+      "rankChange": 0,
       "score": 89.1,
       "categories": [
         "ai",
@@ -2754,29 +2754,29 @@
       ],
       "signals": {
         "stars24h": 1061,
-        "forks24h": 97,
-        "starVelocity": 997.7490505735539,
-        "relativeGrowth": 3.981547258050729,
-        "acceleration7d": 0.9208807424418703,
-        "forkRatio7d": 0.0928863868986694,
-        "ageDays": 80.48724380787037,
-        "hoursSincePush": 33.26468472222222,
-        "starsPerDay": 779.8999820374256
+        "forks24h": 96,
+        "starVelocity": 997.5241778723966,
+        "relativeGrowth": 3.980554816496536,
+        "acceleration7d": 0.920484943330456,
+        "forkRatio7d": 0.09285074817751632,
+        "ageDays": 80.49043590277778,
+        "hoursSincePush": 33.341295,
+        "starsPerDay": 779.9063242224731
       },
       "scoreBreakdown": {
         "starMomentum": 34.58823529411765,
         "relativeGrowth": 19.011764705882353,
-        "acceleration": 6.976470588235294,
+        "acceleration": 7,
         "forkMomentum": 9.794117647058822,
-        "developmentActivity": 13.586112933677875,
-        "freshness": 5.113366846182739
+        "developmentActivity": 13.58301556095178,
+        "freshness": 5.113230828389592
       },
       "research": {
         "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-        "whyNow": "過去 24 小時增加 1,061 個 stars，同時增加 97 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 1,061 個 stars，同時增加 96 個 forks，數據動能令它進入今日榜。",
         "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
         "evidence": [
-          "62,772 stars，7,066 forks",
+          "62,775 stars，7,066 forks",
           "主要語言：C++",
           "授權：MIT",
           "分類：AI、桌面與系統",
@@ -2861,35 +2861,35 @@
       "archived": false,
       "fork": false,
       "rank": 24,
-      "previousRank": 23,
-      "rankChange": -1,
+      "previousRank": 24,
+      "rankChange": 0,
       "score": 89.1,
       "categories": [
         "devtools",
         "mobile"
       ],
       "signals": {
-        "stars24h": 234,
-        "forks24h": 17,
-        "starVelocity": 501.26127485473694,
-        "relativeGrowth": 8.875009217514682,
+        "stars24h": 233,
+        "forks24h": 16,
+        "starVelocity": 500.39285209293166,
+        "relativeGrowth": 8.85963348353652,
         "acceleration7d": null,
         "forkRatio7d": null,
-        "ageDays": 5.689327141203703,
-        "hoursSincePush": 0.1799625,
-        "starsPerDay": 556.3048004531471
+        "ageDays": 5.692519236111111,
+        "hoursSincePush": 0.25657277777777776,
+        "starsPerDay": 555.9928510952551
       },
       "scoreBreakdown": {
         "starMomentum": 33.88823529411765,
         "relativeGrowth": 19.623529411764707,
         "acceleration": 2.1941176470588237,
-        "forkMomentum": 8.876470588235295,
-        "developmentActivity": 14.991968110964079,
-        "freshness": 9.536952914871836
+        "forkMomentum": 8.864705882352942,
+        "developmentActivity": 14.988550230267512,
+        "freshness": 9.536699227755726
       },
       "research": {
         "summary": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
-        "whyNow": "過去 24 小時增加 234 個 stars，同時增加 17 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 233 個 stars，同時增加 16 個 forks，數據動能令它進入今日榜。",
         "bestFor": "希望改善開發、測試或部署流程的工程團隊",
         "evidence": [
           "3,165 stars，298 forks",
@@ -2981,18 +2981,18 @@
         "region-spoofing",
         "xposed"
       ],
-      "stars": 831,
+      "stars": 832,
       "forks": 64,
       "openIssues": 0,
       "createdAt": "2026-12-11T22:53:47Z",
-      "updatedAt": "2026-12-14T04:01:22Z",
+      "updatedAt": "2026-12-14T04:23:13Z",
       "pushedAt": "2026-12-13T16:28:42Z",
       "license": "GPL-3.0",
       "archived": false,
       "fork": false,
       "rank": 25,
-      "previousRank": 21,
-      "rankChange": -4,
+      "previousRank": 25,
+      "rankChange": 0,
       "score": 89.1,
       "categories": [
         "mobile",
@@ -3001,28 +3001,28 @@
       "signals": {
         "stars24h": 389,
         "forks24h": 31,
-        "starVelocity": 389.20196602140703,
-        "relativeGrowth": 13.302649337128251,
+        "starVelocity": 388.91718744594294,
+        "relativeGrowth": 13.28515804861711,
         "acceleration7d": null,
         "forkRatio7d": null,
-        "ageDays": 2.2279035300925925,
-        "hoursSincePush": 11.887740277777779,
-        "starsPerDay": 372.9964016733989
+        "ageDays": 2.231095625,
+        "hoursSincePush": 11.964350555555555,
+        "starsPerDay": 372.91095490360254
       },
       "scoreBreakdown": {
         "starMomentum": 33.476470588235294,
         "relativeGrowth": 19.764705882352942,
         "acceleration": 2.1941176470588237,
         "forkMomentum": 9.341176470588234,
-        "developmentActivity": 14.478575741179135,
-        "freshness": 9.816054212294762
+        "developmentActivity": 14.475274904079345,
+        "freshness": 9.815793100962146
       },
       "research": {
         "summary": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
         "whyNow": "過去 24 小時增加 389 個 stars，同時增加 31 個 forks，數據動能令它進入今日榜。",
         "bestFor": "使用或開發 iOS、Android 應用的人",
         "evidence": [
-          "831 stars，64 forks",
+          "832 stars，64 forks",
           "主要語言：Kotlin",
           "授權：GPL-3.0",
           "分類：手機應用、安全",
@@ -3093,18 +3093,18 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "topics": [],
-      "stars": 6851,
+      "stars": 6852,
       "forks": 1149,
       "openIssues": 505,
       "createdAt": "2026-10-06T22:17:02Z",
-      "updatedAt": "2026-12-14T04:18:06Z",
+      "updatedAt": "2026-12-14T04:23:08Z",
       "pushedAt": "2026-12-14T04:10:02Z",
       "license": "MIT",
       "archived": false,
       "fork": false,
       "rank": 26,
-      "previousRank": 25,
-      "rankChange": -1,
+      "previousRank": 26,
+      "rankChange": 0,
       "score": 89,
       "categories": [
         "ai",
@@ -3112,33 +3112,33 @@
       ],
       "signals": {
         "stars24h": 368,
-        "forks24h": 44,
-        "starVelocity": 364.122321316192,
-        "relativeGrowth": 4.391161082075399,
-        "acceleration7d": 0.7584522687870254,
-        "forkRatio7d": 0.14458578963698418,
-        "ageDays": 68.25342436342592,
-        "hoursSincePush": 0.1988513888888889,
-        "starsPerDay": 100.37591613749356
+        "forks24h": 43,
+        "starVelocity": 363.9934334892312,
+        "relativeGrowth": 4.389287586547205,
+        "acceleration7d": 0.758029409471381,
+        "forkRatio7d": 0.1445409429280397,
+        "ageDays": 68.25661645833334,
+        "hoursSincePush": 0.27546166666666666,
+        "starsPerDay": 100.38587254296064
       },
       "scoreBreakdown": {
         "starMomentum": 33.35294117647059,
         "relativeGrowth": 19.129411764705882,
-        "acceleration": 6.376470588235295,
+        "acceleration": 6.388235294117647,
         "forkMomentum": 9.51764705882353,
-        "developmentActivity": 14.991125332213416,
-        "freshness": 5.662166295056207
+        "developmentActivity": 14.987707643654215,
+        "freshness": 5.662015678957841
       },
       "research": {
         "summary": "Local inference engine optimized for NVIDIA Blackwell",
-        "whyNow": "過去 24 小時增加 368 個 stars，同時增加 44 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 368 個 stars，同時增加 43 個 forks，數據動能令它進入今日榜。",
         "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
         "evidence": [
-          "6,851 stars，1,149 forks",
+          "6,852 stars，1,149 forks",
           "主要語言：C++",
           "授權：MIT",
           "分類：AI、開發工具",
-          "近期加星帳戶抽樣：48 個中 4 個可疑",
+          "近期加星帳戶抽樣：49 個中 4 個可疑",
           "本榜紀錄：2026-12-08 首次上榜，累計 5 日（連續 1 日），最高第 26 名",
           "GitHub Trending 日榜：今日不在榜（2026-12-08 曾上榜）"
         ],
@@ -3152,7 +3152,7 @@
           "version": 2
         },
         "starAudit": {
-          "sampled": 48,
+          "sampled": 49,
           "suspicious": 4,
           "freshHollow": 4,
           "sharedHollow": 0,
@@ -3215,35 +3215,35 @@
       "archived": false,
       "fork": false,
       "rank": 27,
-      "previousRank": 28,
-      "rankChange": 1,
+      "previousRank": 27,
+      "rankChange": 0,
       "score": 88.4,
       "categories": [
         "infra",
         "security"
       ],
       "signals": {
-        "stars24h": 288,
+        "stars24h": 287,
         "forks24h": 38,
-        "starVelocity": 287.77357487643434,
-        "relativeGrowth": 9.929131645552776,
+        "starVelocity": 286.6942408967072,
+        "relativeGrowth": 9.891891085230895,
         "acceleration7d": null,
         "forkRatio7d": null,
-        "ageDays": 4.536456770833333,
-        "hoursSincePush": 10.857740277777777,
-        "starsPerDay": 179.65563019137664
+        "ageDays": 4.539648865740741,
+        "hoursSincePush": 10.934350555555556,
+        "starsPerDay": 179.52930372006102
       },
       "scoreBreakdown": {
         "starMomentum": 32.9,
         "relativeGrowth": 19.67058823529412,
         "acceleration": 2.1941176470588237,
-        "forkMomentum": 9.447058823529412,
-        "developmentActivity": 14.52302756858498,
-        "freshness": 9.629018375156551
+        "forkMomentum": 9.441176470588236,
+        "developmentActivity": 14.51971659732257,
+        "freshness": 9.628762239058956
       },
       "research": {
         "summary": "把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班",
-        "whyNow": "過去 24 小時增加 288 個 stars，同時增加 38 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 287 個 stars，同時增加 38 個 forks，數據動能令它進入今日榜。",
         "bestFor": "負責部署、伺服器、網絡或自託管服務的工程師",
         "evidence": [
           "815 stars，112 forks",
@@ -3327,40 +3327,41 @@
       "archived": false,
       "fork": false,
       "rank": 28,
-      "previousRank": 29,
-      "rankChange": 1,
+      "previousRank": 28,
+      "rankChange": 0,
       "score": 88.4,
       "categories": [
-        "mobile"
+        "mobile",
+        "creative"
       ],
       "signals": {
-        "stars24h": 324,
+        "stars24h": 323,
         "forks24h": 21,
-        "starVelocity": 324.3349716845059,
-        "relativeGrowth": 11.703430200603696,
+        "starVelocity": 323.1185092073544,
+        "relativeGrowth": 11.65953489193854,
         "acceleration7d": null,
         "forkRatio7d": null,
-        "ageDays": 1.6970586226851851,
-        "hoursSincePush": 14.204684722222222,
-        "starsPerDay": 437.81634297604995
+        "ageDays": 1.7002507175925925,
+        "hoursSincePush": 14.281295,
+        "starsPerDay": 436.9943751895741
       },
       "scoreBreakdown": {
         "starMomentum": 33.188235294117646,
         "relativeGrowth": 19.741176470588236,
         "acceleration": 2.1941176470588237,
         "forkMomentum": 9.076470588235294,
-        "developmentActivity": 14.379079729892972,
-        "freshness": 9.859573753431478
+        "developmentActivity": 14.37580157597219,
+        "freshness": 9.859311484460045
       },
       "research": {
         "summary": "iOS Wallet card face, status bar & system customization utility (iOS 16.0 - 27.3 RC)",
-        "whyNow": "過去 24 小時增加 324 個 stars，同時增加 21 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 323 個 stars，同時增加 21 個 forks，數據動能令它進入今日榜。",
         "bestFor": "使用或開發 iOS、Android 應用的人",
         "evidence": [
           "743 stars，55 forks",
           "主要語言：Swift",
           "授權：GPL-3.0",
-          "分類：手機應用",
+          "分類：手機應用、設計與多媒體",
           "近期加星帳戶抽樣：100 個中 6 個可疑",
           "本榜紀錄：2026-12-13 首次上榜，累計 2 日（連續 2 日），最高第 16 名",
           "GitHub Trending 日榜：不在榜"
@@ -3449,18 +3450,18 @@
         "rust",
         "typescript"
       ],
-      "stars": 16585,
+      "stars": 16586,
       "forks": 1412,
       "openIssues": 29,
       "createdAt": "2026-11-16T12:10:36Z",
-      "updatedAt": "2026-12-14T04:15:06Z",
+      "updatedAt": "2026-12-14T04:23:16Z",
       "pushedAt": "2026-12-13T20:08:20Z",
       "license": "MIT",
       "archived": false,
       "fork": false,
       "rank": 29,
-      "previousRank": 27,
-      "rankChange": -2,
+      "previousRank": 29,
+      "rankChange": 0,
       "score": 88.2,
       "categories": [
         "ai",
@@ -3469,32 +3470,32 @@
       "signals": {
         "stars24h": 228,
         "forks24h": 15,
-        "starVelocity": 212.30747102826703,
-        "relativeGrowth": 1.647329443636296,
-        "acceleration7d": 0.8472432895247446,
-        "forkRatio7d": 0.08698060941828256,
-        "ageDays": 27.674558622685186,
-        "hoursSincePush": 8.227184722222223,
-        "starsPerDay": 599.2868838892724
+        "starVelocity": 212.53318818862948,
+        "relativeGrowth": 1.6490311821557757,
+        "acceleration7d": 0.8484389850252715,
+        "forkRatio7d": 0.08693244739756367,
+        "ageDays": 27.67775071759259,
+        "hoursSincePush": 8.303795,
+        "starsPerDay": 599.2538978052711
       },
       "scoreBreakdown": {
         "starMomentum": 32.15882352941176,
         "relativeGrowth": 17.976470588235294,
-        "acceleration": 6.729411764705882,
-        "forkMomentum": 8.805882352941177,
-        "developmentActivity": 14.637175100320595,
-        "freshness": 7.9404009474045845
+        "acceleration": 6.741176470588234,
+        "forkMomentum": 8.794117647058822,
+        "developmentActivity": 14.633838105614004,
+        "freshness": 7.940189729268657
       },
       "research": {
         "summary": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
         "whyNow": "過去 24 小時增加 228 個 stars，同時增加 15 個 forks，數據動能令它進入今日榜。",
         "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
         "evidence": [
-          "16,585 stars，1,412 forks",
+          "16,586 stars，1,412 forks",
           "主要語言：Rust",
           "授權：MIT",
           "分類：AI、開發工具",
-          "近期加星帳戶抽樣：93 個中 3 個可疑",
+          "近期加星帳戶抽樣：94 個中 3 個可疑",
           "Hacker News：13 分、2 則評論（9 日前）",
           "本榜紀錄：2026-11-19 首次上榜，累計 26 日（連續 26 日），最高第 1 名",
           "GitHub Trending 日榜：不在榜"
@@ -3509,7 +3510,7 @@
           "version": 2
         },
         "starAudit": {
-          "sampled": 93,
+          "sampled": 94,
           "suspicious": 3,
           "freshHollow": 1,
           "sharedHollow": 2,
@@ -3576,11 +3577,11 @@
         "refinement-types",
         "systems-programming"
       ],
-      "stars": 1608,
+      "stars": 1609,
       "forks": 21,
       "openIssues": 9,
       "createdAt": "2026-12-12T01:26:58Z",
-      "updatedAt": "2026-12-14T04:19:44Z",
+      "updatedAt": "2026-12-14T04:24:54Z",
       "pushedAt": "2026-12-13T22:36:04Z",
       "license": "MIT",
       "archived": false,
@@ -3595,28 +3596,28 @@
       "signals": {
         "stars24h": 429,
         "forks24h": 6,
-        "starVelocity": 429.3015625205823,
-        "relativeGrowth": 10.62354291965329,
+        "starVelocity": 428.8663849479431,
+        "relativeGrowth": 10.609525988483963,
         "acceleration7d": null,
         "forkRatio7d": null,
-        "ageDays": 2.1215262152777776,
-        "hoursSincePush": 5.7649625,
-        "starsPerDay": 757.9449117433884
+        "ageDays": 2.124718310185185,
+        "hoursSincePush": 5.8415727777777775,
+        "starsPerDay": 757.2768551421593
       },
       "scoreBreakdown": {
         "starMomentum": 33.55882352941177,
         "relativeGrowth": 19.694117647058825,
         "acceleration": 2.1941176470588237,
         "forkMomentum": 7.776470588235293,
-        "developmentActivity": 14.744830910424207,
-        "freshness": 9.824759782781218
+        "developmentActivity": 14.741469372261248,
+        "freshness": 9.82449843987662
       },
       "research": {
         "summary": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
         "whyNow": "過去 24 小時增加 429 個 stars，同時增加 6 個 forks，數據動能令它進入今日榜。",
         "bestFor": "希望改善開發、測試或部署流程的工程團隊",
         "evidence": [
-          "1,608 stars，21 forks",
+          "1,609 stars，21 forks",
           "GitHub 尚未識別主要語言",
           "授權：MIT",
           "分類：開發工具",
@@ -3700,48 +3701,48 @@
         "pentest",
         "pentesting"
       ],
-      "stars": 12195,
-      "forks": 2144,
+      "stars": 12201,
+      "forks": 2147,
       "openIssues": 14,
       "createdAt": "2025-06-06T12:55:02Z",
-      "updatedAt": "2026-12-14T04:20:59Z",
+      "updatedAt": "2026-12-14T04:26:45Z",
       "pushedAt": "2026-12-14T03:55:53Z",
       "license": "Apache-2.0",
       "archived": false,
       "fork": false,
       "rank": 31,
-      "previousRank": 46,
-      "rankChange": 15,
+      "previousRank": 31,
+      "rankChange": 0,
       "score": 87.7,
       "categories": [
         "ai",
         "security"
       ],
       "signals": {
-        "stars24h": 1011,
-        "forks24h": 218,
-        "starVelocity": 753.9815179927429,
-        "relativeGrowth": 6.820639524628882,
-        "acceleration7d": 1.8500682025021606,
-        "forkRatio7d": 0.12575574365175335,
-        "ageDays": 555.6437021412037,
-        "hoursSincePush": 0.4346847222222222,
-        "starsPerDay": 21.947517722248797
+        "stars24h": 1014,
+        "forks24h": 221,
+        "starVelocity": 756.3848762890159,
+        "relativeGrowth": 6.840701514400697,
+        "acceleration7d": 1.8560333253426726,
+        "forkRatio7d": 0.12629799565322386,
+        "ageDays": 555.6468942361112,
+        "hoursSincePush": 0.511295,
+        "starsPerDay": 21.958189862239067
       },
       "scoreBreakdown": {
         "starMomentum": 34.38235294117647,
         "relativeGrowth": 19.50588235294118,
-        "acceleration": 8.764705882352942,
+        "acceleration": 8.776470588235295,
         "forkMomentum": 9.929411764705883,
-        "developmentActivity": 14.980606979167902,
-        "freshness": 0.0975120721698882
+        "developmentActivity": 14.977191688591107,
+        "freshness": 0.09750947830614613
       },
       "research": {
         "summary": "Autonomous Hacking Agent for Red Team",
-        "whyNow": "過去 24 小時增加 1,011 個 stars，同時增加 218 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 1,014 個 stars，同時增加 221 個 forks，數據動能令它進入今日榜。",
         "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
         "evidence": [
-          "12,195 stars，2,144 forks",
+          "12,201 stars，2,147 forks",
           "主要語言：Python",
           "授權：Apache-2.0",
           "分類：AI、安全",
@@ -3835,48 +3836,48 @@
         "webgl2",
         "zero-sdk"
       ],
-      "stars": 3118,
+      "stars": 3121,
       "forks": 356,
       "openIssues": 36,
       "createdAt": "2026-12-09T12:17:22Z",
-      "updatedAt": "2026-12-14T04:21:31Z",
+      "updatedAt": "2026-12-14T04:24:35Z",
       "pushedAt": "2026-12-14T02:24:58Z",
       "license": "AGPL-3.0",
       "archived": false,
       "fork": false,
       "rank": 32,
-      "previousRank": 37,
-      "rankChange": 5,
+      "previousRank": 32,
+      "rankChange": 0,
       "score": 87.5,
       "categories": [
         "creative",
         "web"
       ],
       "signals": {
-        "stars24h": 155,
+        "stars24h": 157,
         "forks24h": 22,
-        "starVelocity": 250.89050033922686,
-        "relativeGrowth": 4.4751956521330305,
+        "starVelocity": 252.69493790736573,
+        "relativeGrowth": 4.505232235579633,
         "acceleration7d": null,
         "forkRatio7d": null,
-        "ageDays": 4.669859548611111,
-        "hoursSincePush": 1.9499625,
-        "starsPerDay": 667.686033711087
+        "ageDays": 4.6730516435185185,
+        "hoursSincePush": 2.0265727777777776,
+        "starsPerDay": 667.8719256888161
       },
       "scoreBreakdown": {
-        "starMomentum": 32.44705882352941,
+        "starMomentum": 32.48823529411764,
         "relativeGrowth": 19.176470588235293,
         "acceleration": 2.1941176470588237,
         "forkMomentum": 9.129411764705882,
-        "developmentActivity": 14.913200215827528,
-        "freshness": 9.618319841329587
+        "developmentActivity": 14.909800292697726,
+        "freshness": 9.618063989817669
       },
       "research": {
         "summary": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-        "whyNow": "過去 24 小時增加 155 個 stars，同時增加 22 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 157 個 stars，同時增加 22 個 forks，數據動能令它進入今日榜。",
         "bestFor": "處理圖片、影片、音樂或設計工作的創作者",
         "evidence": [
-          "3,118 stars，356 forks",
+          "3,121 stars，356 forks",
           "主要語言：TypeScript",
           "授權：AGPL-3.0",
           "分類：設計與多媒體、Web",
@@ -3985,35 +3986,35 @@
       "archived": false,
       "fork": false,
       "rank": 33,
-      "previousRank": 26,
-      "rankChange": -7,
+      "previousRank": 33,
+      "rankChange": 0,
       "score": 87.5,
       "categories": [
         "creative",
         "desktop"
       ],
       "signals": {
-        "stars24h": 250,
+        "stars24h": 249,
         "forks24h": 4,
-        "starVelocity": 250.03277817132818,
-        "relativeGrowth": 4.705053870719369,
-        "acceleration7d": 0.6335341486122047,
-        "forkRatio7d": 0.09728682170542637,
-        "ageDays": 11.64962806712963,
-        "hoursSincePush": 29.5474625,
-        "starsPerDay": 240.26518133206378
+        "starVelocity": 249.0949961889423,
+        "relativeGrowth": 4.687406925473286,
+        "acceleration7d": 0.6311579925172323,
+        "forkRatio7d": 0.09728682170542635,
+        "ageDays": 11.652820162037036,
+        "hoursSincePush": 29.624072777777776,
+        "starsPerDay": 240.19936470989913
       },
       "scoreBreakdown": {
         "starMomentum": 32.40588235294118,
         "relativeGrowth": 19.223529411764705,
         "acceleration": 5.8235294117647065,
         "forkMomentum": 7.223529411764707,
-        "developmentActivity": 13.737252794323357,
-        "freshness": 9.074831923031223
+        "developmentActivity": 13.734120964612805,
+        "freshness": 9.074590528535488
       },
       "research": {
         "summary": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-        "whyNow": "過去 24 小時增加 250 個 stars，同時增加 4 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 249 個 stars，同時增加 4 個 forks，數據動能令它進入今日榜。",
         "bestFor": "處理圖片、影片、音樂或設計工作的創作者",
         "evidence": [
           "2,799 stars，251 forks",
@@ -4105,18 +4106,18 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 6337,
-      "forks": 641,
+      "stars": 6339,
+      "forks": 642,
       "openIssues": 40,
       "createdAt": "2026-12-10T16:25:28Z",
-      "updatedAt": "2026-12-14T04:21:14Z",
+      "updatedAt": "2026-12-14T04:25:07Z",
       "pushedAt": "2026-12-10T23:26:39Z",
       "license": "MIT",
       "archived": false,
       "fork": false,
       "rank": 34,
-      "previousRank": 31,
-      "rankChange": -3,
+      "previousRank": 34,
+      "rankChange": 0,
       "score": 87.4,
       "categories": [
         "ai",
@@ -4124,29 +4125,29 @@
       ],
       "signals": {
         "stars24h": 445,
-        "forks24h": 34,
-        "starVelocity": 887.2045948731932,
-        "relativeGrowth": 11.123128386087417,
+        "forks24h": 35,
+        "starVelocity": 887.1520661948538,
+        "relativeGrowth": 11.120721965427329,
         "acceleration7d": null,
         "forkRatio7d": null,
-        "ageDays": 3.4975678819444442,
-        "hoursSincePush": 76.92190694444444,
-        "starsPerDay": 1811.8304530166822
+        "ageDays": 3.500759976851852,
+        "hoursSincePush": 76.99851722222222,
+        "starsPerDay": 1810.7496777601154
       },
       "scoreBreakdown": {
         "starMomentum": 34.464705882352945,
         "relativeGrowth": 19.71764705882353,
         "acceleration": 2.1941176470588237,
-        "forkMomentum": 9.388235294117647,
-        "developmentActivity": 11.930712458610799,
-        "freshness": 9.712742604614
+        "forkMomentum": 9.394117647058824,
+        "developmentActivity": 11.927992485388689,
+        "freshness": 9.712484241415305
       },
       "research": {
         "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-        "whyNow": "過去 24 小時增加 445 個 stars，同時增加 34 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 445 個 stars，同時增加 35 個 forks，數據動能令它進入今日榜。",
         "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
         "evidence": [
-          "6,337 stars，641 forks",
+          "6,339 stars，642 forks",
           "主要語言：Python",
           "授權：MIT",
           "分類：AI、雲端與基建",
@@ -4224,47 +4225,47 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "topics": [],
-      "stars": 12358,
+      "stars": 12368,
       "forks": 1582,
       "openIssues": 37,
       "createdAt": "2026-10-11T04:00:54Z",
-      "updatedAt": "2026-12-14T04:21:51Z",
+      "updatedAt": "2026-12-14T04:26:55Z",
       "pushedAt": "2026-12-13T13:30:23Z",
       "license": "AGPL-3.0",
       "archived": false,
       "fork": false,
       "rank": 35,
-      "previousRank": 32,
-      "rankChange": -3,
+      "previousRank": 35,
+      "rankChange": 0,
       "score": 87.3,
       "categories": [
         "other"
       ],
       "signals": {
-        "stars24h": 2439,
-        "forks24h": 363,
-        "starVelocity": 2438.9989870674844,
-        "relativeGrowth": 21.917886996795136,
+        "stars24h": 2442,
+        "forks24h": 362,
+        "starVelocity": 2441.6009532104817,
+        "relativeGrowth": 21.932415306526316,
         "acceleration7d": null,
         "forkRatio7d": null,
-        "ageDays": 64.01462806712964,
-        "hoursSincePush": 14.859684722222223,
-        "starsPerDay": 193.0496258923921
+        "ageDays": 64.01782016203704,
+        "hoursSincePush": 14.936295,
+        "starsPerDay": 193.19620644212907
       },
       "scoreBreakdown": {
         "starMomentum": 34.91764705882353,
         "relativeGrowth": 19.95294117647059,
         "acceleration": 2.1941176470588237,
         "forkMomentum": 9.988235294117647,
-        "developmentActivity": 14.35107638718866,
-        "freshness": 5.865747113662255
+        "developmentActivity": 14.347804617492002,
+        "freshness": 5.865591082225131
       },
       "research": {
         "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-        "whyNow": "過去 24 小時增加 2,439 個 stars，同時增加 363 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 2,442 個 stars，同時增加 362 個 forks，數據動能令它進入今日榜。",
         "bestFor": "正在尋找新開源工具和技術方向的開發者",
         "evidence": [
-          "12,358 stars，1,582 forks",
+          "12,368 stars，1,582 forks",
           "主要語言：TypeScript",
           "授權：AGPL-3.0",
           "分類：其他",
@@ -4360,48 +4361,48 @@
         "worktrees",
         "yc-backed"
       ],
-      "stars": 180436,
+      "stars": 180442,
       "forks": 11639,
-      "openIssues": 12783,
+      "openIssues": 12772,
       "createdAt": "2026-03-17T03:28:57Z",
-      "updatedAt": "2026-12-14T04:21:22Z",
-      "pushedAt": "2026-12-14T04:21:59Z",
+      "updatedAt": "2026-12-14T04:26:20Z",
+      "pushedAt": "2026-12-14T04:25:29Z",
       "license": "MIT",
       "archived": false,
       "fork": false,
       "rank": 36,
-      "previousRank": 42,
-      "rankChange": 6,
+      "previousRank": 36,
+      "rankChange": 0,
       "score": 87,
       "categories": [
         "ai",
         "mobile"
       ],
       "signals": {
-        "stars24h": 2480,
+        "stars24h": 2478,
         "forks24h": 159,
-        "starVelocity": 2353.084125303202,
-        "relativeGrowth": 5.539183775623233,
-        "acceleration7d": 0.8831922179078755,
-        "forkRatio7d": 0.06595261963805202,
-        "ageDays": 272.0368155671296,
-        "hoursSincePush": 0,
-        "starsPerDay": 663.277871503662
+        "starVelocity": 2351.763911125045,
+        "relativeGrowth": 5.535983948192403,
+        "acceleration7d": 0.8823900409624937,
+        "forkRatio7d": 0.06593174745503455,
+        "ageDays": 272.04000766203706,
+        "hoursSincePush": 0.017961666666666667,
+        "starsPerDay": 663.2921442355206
       },
       "scoreBreakdown": {
         "starMomentum": 34.87647058823529,
         "relativeGrowth": 19.341176470588234,
-        "acceleration": 6.870588235294117,
+        "acceleration": 6.929411764705883,
         "forkMomentum": 9.83529411764706,
-        "developmentActivity": 15,
-        "freshness": 1.0362533185620166
+        "developmentActivity": 14.999198161313226,
+        "freshness": 1.036225753770799
       },
       "research": {
         "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "whyNow": "過去 24 小時增加 2,480 個 stars，同時增加 159 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 2,478 個 stars，同時增加 159 個 forks，數據動能令它進入今日榜。",
         "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
         "evidence": [
-          "180,436 stars，11,639 forks",
+          "180,442 stars，11,639 forks",
           "主要語言：TypeScript",
           "授權：MIT",
           "分類：AI、手機應用",
@@ -4481,34 +4482,34 @@
       "archived": false,
       "fork": false,
       "rank": 37,
-      "previousRank": 34,
-      "rankChange": -3,
+      "previousRank": 37,
+      "rankChange": 0,
       "score": 86.8,
       "categories": [
         "ai"
       ],
       "signals": {
-        "stars24h": 149,
+        "stars24h": 148,
         "forks24h": 9,
-        "starVelocity": 240.56801485598783,
-        "relativeGrowth": 6.731974090418995,
+        "starVelocity": 240.1031791248208,
+        "relativeGrowth": 6.718966284288198,
         "acceleration7d": null,
         "forkRatio7d": null,
-        "ageDays": 4.256827141203703,
-        "hoursSincePush": 4.560240277777778,
-        "starsPerDay": 294.11577178724053
+        "ageDays": 4.260019236111111,
+        "hoursSincePush": 4.636850555555555,
+        "starsPerDay": 293.8953865248098
       },
       "scoreBreakdown": {
         "starMomentum": 32.36470588235294,
         "relativeGrowth": 19.482352941176472,
         "acceleration": 2.1941176470588237,
         "forkMomentum": 8.341176470588236,
-        "developmentActivity": 14.797793138945867,
-        "freshness": 9.651482528853352
+        "developmentActivity": 14.794419526412339,
+        "freshness": 9.65122579519945
       },
       "research": {
         "summary": "Open Factory Spec is an open, declarative specification for building software factories.",
-        "whyNow": "過去 24 小時增加 149 個 stars，同時增加 9 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 148 個 stars，同時增加 9 個 forks，數據動能令它進入今日榜。",
         "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
         "evidence": [
           "1,252 stars，83 forks",
@@ -4609,34 +4610,34 @@
       "archived": false,
       "fork": false,
       "rank": 38,
-      "previousRank": 35,
-      "rankChange": -3,
+      "previousRank": 38,
+      "rankChange": 0,
       "score": 86.8,
       "categories": [
         "desktop"
       ],
       "signals": {
-        "stars24h": 255,
+        "stars24h": 254,
         "forks24h": 15,
-        "starVelocity": 217.61872865819618,
-        "relativeGrowth": 7.3568557773634025,
+        "starVelocity": 217.03995181657768,
+        "relativeGrowth": 7.337289548954114,
         "acceleration7d": null,
         "forkRatio7d": null,
-        "ageDays": 6.7816188078703705,
-        "hoursSincePush": 10.610240277777777,
-        "starsPerDay": 125.33880539164737
+        "ageDays": 6.784810902777778,
+        "hoursSincePush": 10.686850555555555,
+        "starsPerDay": 125.27983641401124
       },
       "scoreBreakdown": {
         "starMomentum": 32.241176470588236,
         "relativeGrowth": 19.55294117647059,
         "acceleration": 2.1941176470588237,
-        "forkMomentum": 8.805882352941177,
-        "developmentActivity": 14.533729275420873,
-        "freshness": 9.450537355722796
+        "forkMomentum": 8.794117647058822,
+        "developmentActivity": 14.53041586437491,
+        "freshness": 9.45028596729833
       },
       "research": {
         "summary": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
-        "whyNow": "過去 24 小時增加 255 個 stars，同時增加 15 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 254 個 stars，同時增加 15 個 forks，數據動能令它進入今日榜。",
         "bestFor": "想改善 macOS、Windows 或 Linux 使用體驗的用戶",
         "evidence": [
           "850 stars，65 forks",
@@ -4710,51 +4711,51 @@
       "description": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
       "language": "Rust",
       "topics": [],
-      "stars": 479,
+      "stars": 480,
       "forks": 27,
       "openIssues": 5,
       "createdAt": "2026-12-08T14:52:28Z",
-      "updatedAt": "2026-12-14T04:00:45Z",
+      "updatedAt": "2026-12-14T04:22:22Z",
       "pushedAt": "2026-12-14T04:19:04Z",
       "license": null,
       "archived": false,
       "fork": false,
       "rank": 39,
-      "previousRank": 33,
-      "rankChange": -6,
-      "score": 86.8,
+      "previousRank": 39,
+      "rankChange": 0,
+      "score": 86.7,
       "categories": [
-        "ai",
-        "creative"
+        "creative",
+        "devtools"
       ],
       "signals": {
         "stars24h": 196,
         "forks24h": 12,
-        "starVelocity": 195.7803829077381,
-        "relativeGrowth": 8.720751379668679,
+        "starVelocity": 196.22105831864795,
+        "relativeGrowth": 8.731722492074203,
         "acceleration7d": null,
         "forkRatio7d": null,
-        "ageDays": 5.562151215277778,
-        "hoursSincePush": 0.048295833333333336,
-        "starsPerDay": 86.11775938135446
+        "ageDays": 5.5653433101851855,
+        "hoursSincePush": 0.1249061111111111,
+        "starsPerDay": 86.24804854743599
       },
       "scoreBreakdown": {
         "starMomentum": 31.82941176470588,
         "relativeGrowth": 19.6,
         "acceleration": 2.1941176470588237,
-        "forkMomentum": 8.588235294117647,
-        "developmentActivity": 14.997844090958212,
-        "freshness": 9.547065529408812
+        "forkMomentum": 8.58235294117647,
+        "developmentActivity": 14.994424870651098,
+        "freshness": 9.546811573292734
       },
       "research": {
         "summary": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
         "whyNow": "過去 24 小時增加 196 個 stars，同時增加 12 個 forks，數據動能令它進入今日榜。",
-        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "bestFor": "處理圖片、影片、音樂或設計工作的創作者",
         "evidence": [
-          "479 stars，27 forks",
+          "480 stars，27 forks",
           "主要語言：Rust",
           "授權：未標示",
-          "分類：AI、設計與多媒體",
+          "分類：設計與多媒體、開發工具",
           "近期加星帳戶抽樣：100 個中 0 個可疑",
           "本榜紀錄：今日首次上榜",
           "GitHub Trending 日榜：不在榜"
@@ -4836,8 +4837,8 @@
       "archived": false,
       "fork": false,
       "rank": 40,
-      "previousRank": 38,
-      "rankChange": -2,
+      "previousRank": 40,
+      "rankChange": 0,
       "score": 86.4,
       "categories": [
         "learning",
@@ -4845,26 +4846,26 @@
       ],
       "signals": {
         "stars24h": 167,
-        "forks24h": 24,
-        "starVelocity": 470.52050189559014,
-        "relativeGrowth": 8.927141752245168,
+        "forks24h": 23,
+        "starVelocity": 469.77338167414774,
+        "relativeGrowth": 8.912966709721164,
         "acceleration7d": null,
         "forkRatio7d": null,
-        "ageDays": 3.5421049189814813,
-        "hoursSincePush": 78.46024027777777,
-        "starsPerDay": 777.221472251481
+        "ageDays": 3.545297013888889,
+        "hoursSincePush": 78.53685055555556,
+        "starsPerDay": 776.5216818830627
       },
       "scoreBreakdown": {
         "starMomentum": 33.76470588235294,
         "relativeGrowth": 19.64705882352941,
         "acceleration": 2.1941176470588237,
         "forkMomentum": 9.176470588235293,
-        "developmentActivity": 11.876214058828957,
-        "freshness": 9.709138467002807
+        "developmentActivity": 11.873506510194945,
+        "freshness": 9.708880199675749
       },
       "research": {
         "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-        "whyNow": "過去 24 小時增加 167 個 stars，同時增加 24 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 167 個 stars，同時增加 23 個 forks，數據動能令它進入今日榜。",
         "bestFor": "想系統學習或查找參考資料的人",
         "evidence": [
           "2,753 stars，333 forks",
@@ -4929,6 +4930,262 @@
       }
     },
     {
+      "id": 1206390571,
+      "nodeId": "R_kgDOR-gPKw",
+      "name": "VoiceStudio",
+      "fullName": "debpalash/VoiceStudio",
+      "owner": "debpalash",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/4178343?v=4",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative - voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "audiobook",
+        "cuda",
+        "dubbing",
+        "elevenlabs-alternative",
+        "huggingface",
+        "local-first",
+        "mlx",
+        "omnivoice-studio",
+        "speech-to-text",
+        "text-to-speech",
+        "transcription",
+        "translate",
+        "tts",
+        "voice-ai",
+        "voice-cloning",
+        "voice-generation",
+        "voicestudio",
+        "workflow"
+      ],
+      "stars": 127190,
+      "forks": 14302,
+      "openIssues": 51,
+      "createdAt": "2026-04-09T21:40:26Z",
+      "updatedAt": "2026-12-14T04:24:52Z",
+      "pushedAt": "2026-12-13T18:42:08Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "fork": false,
+      "rank": 41,
+      "previousRank": 42,
+      "rankChange": 1,
+      "score": 86.3,
+      "categories": [
+        "ai",
+        "creative"
+      ],
+      "signals": {
+        "stars24h": 703,
+        "forks24h": 87,
+        "starVelocity": 592.1071524151571,
+        "relativeGrowth": 1.660088136896047,
+        "acceleration7d": 1.689018271357007,
+        "forkRatio7d": 0.12421652421652421,
+        "ageDays": 248.282033125,
+        "hoursSincePush": 9.740461666666667,
+        "starsPerDay": 512.2803224990708
+      },
+      "scoreBreakdown": {
+        "starMomentum": 34.05294117647059,
+        "relativeGrowth": 18.023529411764706,
+        "acceleration": 8.611764705882353,
+        "forkMomentum": 9.76470588235294,
+        "developmentActivity": 14.571400414023847,
+        "freshness": 1.263098905509066
+      },
+      "research": {
+        "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative - voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+        "whyNow": "過去 24 小時增加 703 個 stars，同時增加 87 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "127,190 stars，14,302 forks",
+          "主要語言：Python",
+          "授權：AGPL-3.0",
+          "分類：AI、設計與多媒體",
+          "本榜紀錄：2026-11-07 首次上榜，累計 21 日（連續 1 日），最高第 27 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "熱門度不等於適合生產環境，採用前仍要檢查文件、測試和安全紀錄。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "ready",
+          "judgedAt": "2026-12-13T23:12:47.151Z",
+          "version": 2
+        },
+        "introduction": {
+          "text": "VoiceStudio 是一套開源的本地 AI 語音工作室，可在自己的電腦或手機上運行，無須帳號。它集合聲音複製、聲音設計、影片配音、聽寫轉錄與有聲書製作，支援 646 種語言，並可自選引擎、只下載所需模型。手機版仍屬預覽階段，預設模型權重為非商用授權。",
+          "writtenAt": "2026-12-13T23:12:47.151Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-07",
+          "days": 21,
+          "streak": 1,
+          "bestRank": 27,
+          "recent": [
+            41,
+            49,
+            null,
+            null,
+            30,
+            38,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            41
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1466635339,
+      "nodeId": "R_kgDOV2sUSw",
+      "name": "fast-anything",
+      "fullName": "EL4CTEO/fast-anything",
+      "owner": "EL4CTEO",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/215285446?v=4",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+      "language": "Rust",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "developer-tools",
+        "ffi",
+        "mcp",
+        "mcp-server",
+        "napi-rs",
+        "nodejs",
+        "optimization",
+        "performance",
+        "profiler",
+        "pyo3",
+        "python",
+        "rewrite-it-in-rust",
+        "ruby",
+        "rust",
+        "typescript"
+      ],
+      "stars": 7498,
+      "forks": 588,
+      "openIssues": 1,
+      "createdAt": "2026-11-21T14:40:27Z",
+      "updatedAt": "2026-12-14T04:15:52Z",
+      "pushedAt": "2026-12-13T01:03:27Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "fork": false,
+      "rank": 42,
+      "previousRank": 43,
+      "rankChange": 1,
+      "score": 86.3,
+      "categories": [
+        "ai",
+        "devtools"
+      ],
+      "signals": {
+        "stars24h": 130,
+        "forks24h": 9,
+        "starVelocity": 111.15931308108469,
+        "relativeGrowth": 1.2815935807276229,
+        "acceleration7d": 1.4991200030467855,
+        "forkRatio7d": 0.07424960505529225,
+        "ageDays": 22.573688217592593,
+        "hoursSincePush": 27.38518388888889,
+        "starsPerDay": 332.15662091746725
+      },
+      "scoreBreakdown": {
+        "starMomentum": 30.058823529411764,
+        "relativeGrowth": 17.31764705882353,
+        "acceleration": 8.423529411764706,
+        "forkMomentum": 8.341176470588236,
+        "developmentActivity": 13.8259419323087,
+        "freshness": 8.285201938031761
+      },
+      "research": {
+        "summary": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+        "whyNow": "過去 24 小時增加 130 個 stars，同時增加 9 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "7,498 stars，588 forks",
+          "主要語言：Rust",
+          "授權：Apache-2.0",
+          "分類：AI、開發工具",
+          "近期加星帳戶抽樣：100 個中 1 個可疑",
+          "本榜紀錄：2026-11-23 首次上榜，累計 16 日（連續 1 日），最高第 1 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-13T23:12:47.151Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 100,
+          "suspicious": 1,
+          "freshHollow": 1,
+          "sharedHollow": 0,
+          "maxPerMinute": 3,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "Fast Anything 是 Rust 開發的命令列工具，並提供 MCP server 及 coding agent 插件。輸入緩慢指令後，它會分析運行、在私人副本中測試改動，並展示 diff、節省時間與記憶體成本；可選原語言優化、移植或在同一負載比較。函數分析支援 15 種語言，量測不確定時標為 inconclusive，不可套用改動；需 Node 24.14 或以上及 Git，並以你的權限執行。",
+          "writtenAt": "2026-12-13T23:12:47.151Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-11-23",
+          "days": 16,
+          "streak": 1,
+          "bestRank": 1,
+          "recent": [
+            23,
+            20,
+            16,
+            1,
+            2,
+            16,
+            37,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            42
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
       "id": 1488346047,
       "nodeId": "R_kgDOWLZbvw",
       "name": "sleepytoken",
@@ -4963,10 +5220,10 @@
       "license": "MIT",
       "archived": false,
       "fork": false,
-      "rank": 41,
-      "previousRank": 40,
-      "rankChange": -1,
-      "score": 86.4,
+      "rank": 43,
+      "previousRank": 41,
+      "rankChange": -2,
+      "score": 86.3,
       "categories": [
         "ai",
         "devtools"
@@ -4974,21 +5231,21 @@
       "signals": {
         "stars24h": 160,
         "forks24h": 20,
-        "starVelocity": 164.64888683772926,
-        "relativeGrowth": 4.620159176528375,
+        "starVelocity": 164.25353692288377,
+        "relativeGrowth": 4.609065390399026,
         "acceleration7d": null,
         "forkRatio7d": null,
-        "ageDays": 5.718216030092592,
-        "hoursSincePush": 3.3530180555555558,
-        "starsPerDay": 217.72524742823336
+        "ageDays": 5.721408125,
+        "hoursSincePush": 3.4296283333333335,
+        "starsPerDay": 217.6037738961333
       },
       "scoreBreakdown": {
-        "starMomentum": 31.541176470588233,
+        "starMomentum": 31.5,
         "relativeGrowth": 19.2,
         "acceleration": 2.1941176470588237,
         "forkMomentum": 9.041176470588235,
-        "developmentActivity": 14.851056101985563,
-        "freshness": 9.534657258102841
+        "developmentActivity": 14.847670346519777,
+        "freshness": 9.534403632052205
       },
       "research": {
         "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
@@ -5045,262 +5302,6 @@
             null,
             38,
             36,
-            41
-          ]
-        },
-        "githubTrending": {
-          "listed": false,
-          "firstListed": null,
-          "leadDays": null
-        }
-      }
-    },
-    {
-      "id": 1206390571,
-      "nodeId": "R_kgDOR-gPKw",
-      "name": "VoiceStudio",
-      "fullName": "debpalash/VoiceStudio",
-      "owner": "debpalash",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/4178343?v=4",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative - voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "audiobook",
-        "cuda",
-        "dubbing",
-        "elevenlabs-alternative",
-        "huggingface",
-        "local-first",
-        "mlx",
-        "omnivoice-studio",
-        "speech-to-text",
-        "text-to-speech",
-        "transcription",
-        "translate",
-        "tts",
-        "voice-ai",
-        "voice-cloning",
-        "voice-generation",
-        "voicestudio",
-        "workflow"
-      ],
-      "stars": 127187,
-      "forks": 14302,
-      "openIssues": 51,
-      "createdAt": "2026-04-09T21:40:26Z",
-      "updatedAt": "2026-12-14T04:21:47Z",
-      "pushedAt": "2026-12-13T18:42:08Z",
-      "license": "AGPL-3.0",
-      "archived": false,
-      "fork": false,
-      "rank": 42,
-      "previousRank": 43,
-      "rankChange": 1,
-      "score": 86.3,
-      "categories": [
-        "ai",
-        "creative"
-      ],
-      "signals": {
-        "stars24h": 702,
-        "forks24h": 87,
-        "starVelocity": 591.4038613843094,
-        "relativeGrowth": 1.6581358743224055,
-        "acceleration7d": 1.6868717778577194,
-        "forkRatio7d": 0.12432278300541773,
-        "ageDays": 248.2788410300926,
-        "hoursSincePush": 9.663851388888888,
-        "starsPerDay": 512.2748256448657
-      },
-      "scoreBreakdown": {
-        "starMomentum": 34.05294117647059,
-        "relativeGrowth": 18,
-        "acceleration": 8.611764705882353,
-        "forkMomentum": 9.76470588235294,
-        "developmentActivity": 14.574723170890383,
-        "freshness": 1.2631325053858204
-      },
-      "research": {
-        "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative - voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-        "whyNow": "過去 24 小時增加 702 個 stars，同時增加 87 個 forks，數據動能令它進入今日榜。",
-        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
-        "evidence": [
-          "127,187 stars，14,302 forks",
-          "主要語言：Python",
-          "授權：AGPL-3.0",
-          "分類：AI、設計與多媒體",
-          "本榜紀錄：2026-11-07 首次上榜，累計 21 日（連續 1 日），最高第 27 名",
-          "GitHub Trending 日榜：不在榜"
-        ],
-        "cautions": [
-          "熱門度不等於適合生產環境，採用前仍要檢查文件、測試和安全紀錄。"
-        ],
-        "categorySource": "jev",
-        "ease": {
-          "level": "ready",
-          "judgedAt": "2026-12-13T23:12:47.151Z",
-          "version": 2
-        },
-        "introduction": {
-          "text": "VoiceStudio 是一套開源的本地 AI 語音工作室，可在自己的電腦或手機上運行，無須帳號。它集合聲音複製、聲音設計、影片配音、聽寫轉錄與有聲書製作，支援 646 種語言，並可自選引擎、只下載所需模型。手機版仍屬預覽階段，預設模型權重為非商用授權。",
-          "writtenAt": "2026-12-13T23:12:47.151Z",
-          "source": "deepseek",
-          "version": 3
-        },
-        "chart": {
-          "firstSeen": "2026-11-07",
-          "days": 21,
-          "streak": 1,
-          "bestRank": 27,
-          "recent": [
-            41,
-            49,
-            null,
-            null,
-            30,
-            38,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            42
-          ]
-        },
-        "githubTrending": {
-          "listed": false,
-          "firstListed": null,
-          "leadDays": null
-        }
-      }
-    },
-    {
-      "id": 1466635339,
-      "nodeId": "R_kgDOV2sUSw",
-      "name": "fast-anything",
-      "fullName": "EL4CTEO/fast-anything",
-      "owner": "EL4CTEO",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/215285446?v=4",
-      "url": "https://github.com/EL4CTEO/fast-anything",
-      "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
-      "language": "Rust",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "claude-code-plugin",
-        "codex",
-        "developer-tools",
-        "ffi",
-        "mcp",
-        "mcp-server",
-        "napi-rs",
-        "nodejs",
-        "optimization",
-        "performance",
-        "profiler",
-        "pyo3",
-        "python",
-        "rewrite-it-in-rust",
-        "ruby",
-        "rust",
-        "typescript"
-      ],
-      "stars": 7498,
-      "forks": 588,
-      "openIssues": 1,
-      "createdAt": "2026-11-21T14:40:27Z",
-      "updatedAt": "2026-12-14T04:15:52Z",
-      "pushedAt": "2026-12-13T01:03:27Z",
-      "license": "Apache-2.0",
-      "archived": false,
-      "fork": false,
-      "rank": 43,
-      "previousRank": 36,
-      "rankChange": -7,
-      "score": 86.2,
-      "categories": [
-        "ai",
-        "devtools"
-      ],
-      "signals": {
-        "stars24h": 131,
-        "forks24h": 9,
-        "starVelocity": 111.45631961996571,
-        "relativeGrowth": 1.2850178702730826,
-        "acceleration7d": 1.5047638246803008,
-        "forkRatio7d": 0.07424960505529227,
-        "ageDays": 22.570496122685185,
-        "hoursSincePush": 27.30857361111111,
-        "starsPerDay": 332.20359708725675
-      },
-      "scoreBreakdown": {
-        "starMomentum": 30.058823529411764,
-        "relativeGrowth": 17.294117647058826,
-        "acceleration": 8.423529411764706,
-        "forkMomentum": 8.341176470588236,
-        "developmentActivity": 13.829094700209284,
-        "freshness": 8.285422333887379
-      },
-      "research": {
-        "summary": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
-        "whyNow": "過去 24 小時增加 131 個 stars，同時增加 9 個 forks，數據動能令它進入今日榜。",
-        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
-        "evidence": [
-          "7,498 stars，588 forks",
-          "主要語言：Rust",
-          "授權：Apache-2.0",
-          "分類：AI、開發工具",
-          "近期加星帳戶抽樣：100 個中 1 個可疑",
-          "本榜紀錄：2026-11-23 首次上榜，累計 16 日（連續 1 日），最高第 1 名",
-          "GitHub Trending 日榜：不在榜"
-        ],
-        "cautions": [
-          "項目仍然很新，API、文件和維護節奏可能快速改變。"
-        ],
-        "categorySource": "jev",
-        "ease": {
-          "level": "cli",
-          "judgedAt": "2026-12-13T23:12:47.151Z",
-          "version": 2
-        },
-        "starAudit": {
-          "sampled": 100,
-          "suspicious": 1,
-          "freshHollow": 1,
-          "sharedHollow": 0,
-          "maxPerMinute": 3,
-          "flagged": false
-        },
-        "introduction": {
-          "text": "Fast Anything 是 Rust 開發的命令列工具，並提供 MCP server 及 coding agent 插件。輸入緩慢指令後，它會分析運行、在私人副本中測試改動，並展示 diff、節省時間與記憶體成本；可選原語言優化、移植或在同一負載比較。函數分析支援 15 種語言，量測不確定時標為 inconclusive，不可套用改動；需 Node 24.14 或以上及 Git，並以你的權限執行。",
-          "writtenAt": "2026-12-13T23:12:47.151Z",
-          "source": "deepseek",
-          "version": 3
-        },
-        "chart": {
-          "firstSeen": "2026-11-23",
-          "days": 16,
-          "streak": 1,
-          "bestRank": 1,
-          "recent": [
-            23,
-            20,
-            16,
-            1,
-            2,
-            16,
-            37,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
             43
           ]
         },
@@ -5344,35 +5345,35 @@
       "archived": false,
       "fork": false,
       "rank": 44,
-      "previousRank": 39,
-      "rankChange": -5,
+      "previousRank": 44,
+      "rankChange": 0,
       "score": 86.1,
       "categories": [
         "ai",
         "devtools"
       ],
       "signals": {
-        "stars24h": 155,
+        "stars24h": 154,
         "forks24h": 22,
-        "starVelocity": 154.50138651152827,
-        "relativeGrowth": 5.691131718390591,
+        "starVelocity": 153.92190802241245,
+        "relativeGrowth": 5.669786353899082,
         "acceleration7d": null,
         "forkRatio7d": null,
-        "ageDays": 2.020912789351852,
-        "hoursSincePush": 18.165240277777777,
-        "starsPerDay": 352.31604438920544
+        "ageDays": 2.024104884259259,
+        "hoursSincePush": 18.241850555555555,
+        "starsPerDay": 351.76042780044145
       },
       "scoreBreakdown": {
         "starMomentum": 31.33529411764706,
         "relativeGrowth": 19.364705882352943,
         "acceleration": 2.1941176470588237,
         "forkMomentum": 9.129411764705882,
-        "developmentActivity": 14.210583245514947,
-        "freshness": 9.833000759941084
+        "developmentActivity": 14.207343505555368,
+        "freshness": 9.832739197822894
       },
       "research": {
         "summary": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-        "whyNow": "過去 24 小時增加 155 個 stars，同時增加 22 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 154 個 stars，同時增加 22 個 forks，數據動能令它進入今日榜。",
         "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
         "evidence": [
           "712 stars，90 forks",
@@ -5436,247 +5437,6 @@
       }
     },
     {
-      "id": 1211139949,
-      "nodeId": "R_kgDOSDCHbQ",
-      "name": "archify",
-      "fullName": "tt-a1i/archify",
-      "owner": "tt-a1i",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/53142663?v=4",
-      "url": "https://github.com/tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "language": "JavaScript",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "architecture-diagram",
-        "claude-code",
-        "claude-skills",
-        "code-analysis",
-        "codex",
-        "coding-agents",
-        "deepseek-harness",
-        "developer-tools",
-        "diagrams",
-        "diagrams-as-code",
-        "dsh-plugin",
-        "flowchart",
-        "llm",
-        "mermaid",
-        "opencode",
-        "software-architecture",
-        "system-design",
-        "visualization"
-      ],
-      "stars": 109760,
-      "forks": 7580,
-      "openIssues": 394,
-      "createdAt": "2026-04-15T05:27:37Z",
-      "updatedAt": "2026-12-14T04:15:40Z",
-      "pushedAt": "2026-12-14T02:06:35Z",
-      "license": "Apache-2.0",
-      "archived": false,
-      "fork": false,
-      "rank": 45,
-      "previousRank": 47,
-      "rankChange": 2,
-      "score": 85.5,
-      "categories": [
-        "ai",
-        "creative"
-      ],
-      "signals": {
-        "stars24h": 689,
-        "forks24h": 61,
-        "starVelocity": 717.4733341933031,
-        "relativeGrowth": 2.1653806994630522,
-        "acceleration7d": 0.9311966725254462,
-        "forkRatio7d": 0.07984866587017125,
-        "ageDays": 242.95440815972222,
-        "hoursSincePush": 2.256351388888889,
-        "starsPerDay": 451.77200459701874
-      },
-      "scoreBreakdown": {
-        "starMomentum": 34.258823529411764,
-        "relativeGrowth": 18.28235294117647,
-        "acceleration": 7.011764705882353,
-        "forkMomentum": 9.694117647058823,
-        "developmentActivity": 14.899607489050123,
-        "freshness": 1.3204400140071755
-      },
-      "research": {
-        "summary": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-        "whyNow": "過去 24 小時增加 689 個 stars，同時增加 61 個 forks，數據動能令它進入今日榜。",
-        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
-        "evidence": [
-          "109,760 stars，7,580 forks",
-          "主要語言：JavaScript",
-          "授權：Apache-2.0",
-          "分類：AI、設計與多媒體",
-          "本榜紀錄：2026-09-02 首次上榜，累計 55 日（連續 2 日），最高第 5 名",
-          "GitHub Trending 日榜：今日不在榜（2026-12-08 曾上榜）"
-        ],
-        "cautions": [
-          "熱門度不等於適合生產環境，採用前仍要檢查文件、測試和安全紀錄。"
-        ],
-        "categorySource": "jev",
-        "ease": {
-          "level": "cli",
-          "judgedAt": "2026-12-12T16:01:05.178Z",
-          "version": 2
-        },
-        "introduction": {
-          "text": "Archify 是供 AI 編程代理使用的 Agent Skill，可把構想、計劃或程式碼庫轉成可互動的 HTML 視覺化內容，涵蓋十種圖表、一頁式解說、架構診斷、故事影片及 PR 導覽。它以單一 HTML 檔輸出，毋須安裝 Archify 亦可在瀏覽器檢視和分享；架構診斷目前支援 JS/TS、Python、Java、Go、Rust 及 C/C++。",
-          "writtenAt": "2026-12-12T16:01:05.178Z",
-          "source": "deepseek",
-          "version": 3
-        },
-        "chart": {
-          "firstSeen": "2026-09-02",
-          "days": 55,
-          "streak": 2,
-          "bestRank": 5,
-          "recent": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            42,
-            33,
-            23,
-            null,
-            null,
-            null,
-            null,
-            25,
-            45
-          ]
-        },
-        "githubTrending": {
-          "listed": false,
-          "firstListed": "2026-12-08",
-          "leadDays": null
-        }
-      }
-    },
-    {
-      "id": 1471654666,
-      "nodeId": "R_kgDOV7erCg",
-      "name": "AmericasLauncher",
-      "fullName": "isaac-btw/AmericasLauncher",
-      "owner": "isaac-btw",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/350540076?v=4",
-      "url": "https://github.com/isaac-btw/AmericasLauncher",
-      "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows - with live port progress tracking built in.",
-      "language": "C#",
-      "topics": [
-        "launcher",
-        "port",
-        "windows",
-        "xbox"
-      ],
-      "stars": 3231,
-      "forks": 272,
-      "openIssues": 19,
-      "createdAt": "2026-11-25T11:02:41Z",
-      "updatedAt": "2026-12-14T03:47:43Z",
-      "pushedAt": "2026-12-14T00:27:47Z",
-      "license": "GPL-3.0",
-      "archived": false,
-      "fork": false,
-      "rank": 46,
-      "previousRank": 41,
-      "rankChange": -5,
-      "score": 85.5,
-      "categories": [
-        "games",
-        "desktop"
-      ],
-      "signals": {
-        "stars24h": 99,
-        "forks24h": 8,
-        "starVelocity": 98.16798734594643,
-        "relativeGrowth": 1.7203930879345186,
-        "acceleration7d": 0.7205119758076093,
-        "forkRatio7d": 0.1078107810781078,
-        "ageDays": 18.721722974537037,
-        "hoursSincePush": 3.9030180555555556,
-        "starsPerDay": 172.58026968962233
-      },
-      "scoreBreakdown": {
-        "starMomentum": 29.688235294117646,
-        "relativeGrowth": 18.094117647058823,
-        "acceleration": 6.188235294117646,
-        "forkMomentum": 8.141176470588235,
-        "developmentActivity": 14.826766223065786,
-        "freshness": 8.555469062367077
-      },
-      "research": {
-        "summary": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows - with live port progress tracking built in.",
-        "whyNow": "過去 24 小時增加 99 個 stars，同時增加 8 個 forks，數據動能令它進入今日榜。",
-        "bestFor": "玩家、遊戲開發者和 mod 作者",
-        "evidence": [
-          "3,231 stars，272 forks",
-          "主要語言：C#",
-          "授權：GPL-3.0",
-          "分類：遊戲、桌面與系統",
-          "近期加星帳戶抽樣：52 個中 4 個可疑",
-          "本榜紀錄：2026-12-04 首次上榜，累計 9 日（連續 3 日），最高第 2 名",
-          "GitHub Trending 日榜：不在榜"
-        ],
-        "cautions": [
-          "項目仍然很新，API、文件和維護節奏可能快速改變。"
-        ],
-        "categorySource": "jev",
-        "ease": {
-          "level": "ready",
-          "judgedAt": "2026-12-12T00:01:02.844Z",
-          "version": 2
-        },
-        "starAudit": {
-          "sampled": 52,
-          "suspicious": 4,
-          "freshHollow": 4,
-          "sharedHollow": 0,
-          "maxPerMinute": 2,
-          "flagged": false
-        },
-        "introduction": {
-          "text": "AmericasLauncher 是 Windows 10/11 64 位元適用的啟動器，可在電腦上為 Xbox Series X|S（GDK）相容層的多個 runner 進行設定、更新、建置與啟動。首次安裝會透過 winget 取得 Git、Visual Studio Build Tools 等建置工具，runner 的執行紀錄直接顯示於介面，另內建 Portwatch VI 的即時移植進度追蹤。程式不含遊戲、序號或主機 SDK 檔案，須自備已解壓的遊戲檔案，並僅供合法擁有的遊戲使用。",
-          "writtenAt": "2026-12-12T00:01:02.844Z",
-          "source": "deepseek",
-          "version": 3
-        },
-        "chart": {
-          "firstSeen": "2026-12-04",
-          "days": 9,
-          "streak": 3,
-          "bestRank": 2,
-          "recent": [
-            null,
-            null,
-            null,
-            18,
-            18,
-            2,
-            4,
-            null,
-            28,
-            41,
-            null,
-            44,
-            45,
-            46
-          ]
-        },
-        "githubTrending": {
-          "listed": false,
-          "firstListed": null,
-          "leadDays": null
-        }
-      }
-    },
-    {
       "id": 1209966933,
       "nodeId": "R_kgDOSB6hVQ",
       "name": "rea",
@@ -5708,48 +5468,48 @@
         "touhou",
         "typescript"
       ],
-      "stars": 498597,
-      "forks": 119770,
-      "openIssues": 1132,
+      "stars": 498601,
+      "forks": 119771,
+      "openIssues": 1133,
       "createdAt": "2026-04-14T00:51:32Z",
-      "updatedAt": "2026-12-14T04:21:20Z",
-      "pushedAt": "2026-12-14T04:10:17Z",
+      "updatedAt": "2026-12-14T04:25:45Z",
+      "pushedAt": "2026-12-14T04:24:51Z",
       "license": "MIT",
       "archived": false,
       "fork": false,
-      "rank": 47,
-      "previousRank": 45,
-      "rankChange": -2,
-      "score": 85.4,
+      "rank": 45,
+      "previousRank": 47,
+      "rankChange": 2,
+      "score": 85.5,
       "categories": [
         "ai",
         "devtools"
       ],
       "signals": {
-        "stars24h": 1002,
-        "forks24h": 165,
-        "starVelocity": 947.7222357273004,
-        "relativeGrowth": 1.3421323735747144,
-        "acceleration7d": 1.0080422941956275,
-        "forkRatio7d": 0.16150799471908464,
-        "ageDays": 244.14613269675925,
-        "hoursSincePush": 0.19468472222222222,
-        "starsPerDay": 2042.2072407728058
+        "stars24h": 1003,
+        "forks24h": 166,
+        "starVelocity": 948.3938123538446,
+        "relativeGrowth": 1.343078050670492,
+        "acceleration7d": 1.0089874307463125,
+        "forkRatio7d": 0.1615598885793872,
+        "ageDays": 244.14932479166666,
+        "hoursSincePush": 0.02851722222222222,
+        "starsPerDay": 2042.1969236468613
       },
       "scoreBreakdown": {
         "starMomentum": 34.54705882352941,
         "relativeGrowth": 17.458823529411763,
-        "acceleration": 7.294117647058823,
+        "acceleration": 7.364705882352941,
         "forkMomentum": 9.847058823529412,
-        "developmentActivity": 14.991311235217925,
-        "freshness": 1.3073915738226827
+        "developmentActivity": 14.99872696374599,
+        "freshness": 1.307356796635362
       },
       "research": {
         "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
-        "whyNow": "過去 24 小時增加 1,002 個 stars，同時增加 165 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 1,003 個 stars，同時增加 166 個 forks，數據動能令它進入今日榜。",
         "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
         "evidence": [
-          "498,597 stars，119,770 forks",
+          "498,601 stars，119,771 forks",
           "主要語言：TypeScript",
           "授權：MIT",
           "分類：AI、開發工具",
@@ -5790,6 +5550,247 @@
             null,
             47,
             50,
+            45
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": null,
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1211139949,
+      "nodeId": "R_kgDOSDCHbQ",
+      "name": "archify",
+      "fullName": "tt-a1i/archify",
+      "owner": "tt-a1i",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/53142663?v=4",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "architecture-diagram",
+        "claude-code",
+        "claude-skills",
+        "code-analysis",
+        "codex",
+        "coding-agents",
+        "deepseek-harness",
+        "developer-tools",
+        "diagrams",
+        "diagrams-as-code",
+        "dsh-plugin",
+        "flowchart",
+        "llm",
+        "mermaid",
+        "opencode",
+        "software-architecture",
+        "system-design",
+        "visualization"
+      ],
+      "stars": 109763,
+      "forks": 7580,
+      "openIssues": 394,
+      "createdAt": "2026-04-15T05:27:37Z",
+      "updatedAt": "2026-12-14T04:25:35Z",
+      "pushedAt": "2026-12-14T02:06:35Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "fork": false,
+      "rank": 46,
+      "previousRank": 45,
+      "rankChange": -1,
+      "score": 85.5,
+      "categories": [
+        "ai",
+        "creative"
+      ],
+      "signals": {
+        "stars24h": 690,
+        "forks24h": 61,
+        "starVelocity": 718.0525413760349,
+        "relativeGrowth": 2.167099174995852,
+        "acceleration7d": 0.9324696958161856,
+        "forkRatio7d": 0.07980099502487562,
+        "ageDays": 242.95760025462963,
+        "hoursSincePush": 2.332961666666667,
+        "starsPerDay": 451.7784168306068
+      },
+      "scoreBreakdown": {
+        "starMomentum": 34.258823529411764,
+        "relativeGrowth": 18.28235294117647,
+        "acceleration": 7.011764705882353,
+        "forkMomentum": 9.688235294117648,
+        "developmentActivity": 14.896210664800877,
+        "freshness": 1.3204048897256424
+      },
+      "research": {
+        "summary": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+        "whyNow": "過去 24 小時增加 690 個 stars，同時增加 61 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "想試驗 AI 模型、代理或生成式工作流的開發者",
+        "evidence": [
+          "109,763 stars，7,580 forks",
+          "主要語言：JavaScript",
+          "授權：Apache-2.0",
+          "分類：AI、設計與多媒體",
+          "本榜紀錄：2026-09-02 首次上榜，累計 55 日（連續 2 日），最高第 5 名",
+          "GitHub Trending 日榜：今日不在榜（2026-12-08 曾上榜）"
+        ],
+        "cautions": [
+          "熱門度不等於適合生產環境，採用前仍要檢查文件、測試和安全紀錄。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "cli",
+          "judgedAt": "2026-12-12T16:01:05.178Z",
+          "version": 2
+        },
+        "introduction": {
+          "text": "Archify 是供 AI 編程代理使用的 Agent Skill，可把構想、計劃或程式碼庫轉成可互動的 HTML 視覺化內容，涵蓋十種圖表、一頁式解說、架構診斷、故事影片及 PR 導覽。它以單一 HTML 檔輸出，毋須安裝 Archify 亦可在瀏覽器檢視和分享；架構診斷目前支援 JS/TS、Python、Java、Go、Rust 及 C/C++。",
+          "writtenAt": "2026-12-12T16:01:05.178Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-09-02",
+          "days": 55,
+          "streak": 2,
+          "bestRank": 5,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            42,
+            33,
+            23,
+            null,
+            null,
+            null,
+            null,
+            25,
+            46
+          ]
+        },
+        "githubTrending": {
+          "listed": false,
+          "firstListed": "2026-12-08",
+          "leadDays": null
+        }
+      }
+    },
+    {
+      "id": 1471654666,
+      "nodeId": "R_kgDOV7erCg",
+      "name": "AmericasLauncher",
+      "fullName": "isaac-btw/AmericasLauncher",
+      "owner": "isaac-btw",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/350540076?v=4",
+      "url": "https://github.com/isaac-btw/AmericasLauncher",
+      "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows - with live port progress tracking built in.",
+      "language": "C#",
+      "topics": [
+        "launcher",
+        "port",
+        "windows",
+        "xbox"
+      ],
+      "stars": 3232,
+      "forks": 272,
+      "openIssues": 19,
+      "createdAt": "2026-11-25T11:02:41Z",
+      "updatedAt": "2026-12-14T04:23:58Z",
+      "pushedAt": "2026-12-14T00:27:47Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "fork": false,
+      "rank": 47,
+      "previousRank": 46,
+      "rankChange": -1,
+      "score": 85.5,
+      "categories": [
+        "games",
+        "desktop"
+      ],
+      "signals": {
+        "stars24h": 100,
+        "forks24h": 8,
+        "starVelocity": 98.6906121653372,
+        "relativeGrowth": 1.7292865497096646,
+        "acceleration7d": 0.7263549498791797,
+        "forkRatio7d": 0.1076923076923077,
+        "ageDays": 18.724915069444446,
+        "hoursSincePush": 3.9796283333333333,
+        "starsPerDay": 172.60425417224022
+      },
+      "scoreBreakdown": {
+        "starMomentum": 29.688235294117646,
+        "relativeGrowth": 18.094117647058823,
+        "acceleration": 6.2,
+        "forkMomentum": 8.135294117647058,
+        "developmentActivity": 14.823386005225723,
+        "freshness": 8.555241483150448
+      },
+      "research": {
+        "summary": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows - with live port progress tracking built in.",
+        "whyNow": "過去 24 小時增加 100 個 stars，同時增加 8 個 forks，數據動能令它進入今日榜。",
+        "bestFor": "玩家、遊戲開發者和 mod 作者",
+        "evidence": [
+          "3,232 stars，272 forks",
+          "主要語言：C#",
+          "授權：GPL-3.0",
+          "分類：遊戲、桌面與系統",
+          "近期加星帳戶抽樣：52 個中 5 個可疑",
+          "本榜紀錄：2026-12-04 首次上榜，累計 9 日（連續 3 日），最高第 2 名",
+          "GitHub Trending 日榜：不在榜"
+        ],
+        "cautions": [
+          "項目仍然很新，API、文件和維護節奏可能快速改變。"
+        ],
+        "categorySource": "jev",
+        "ease": {
+          "level": "ready",
+          "judgedAt": "2026-12-12T00:01:02.844Z",
+          "version": 2
+        },
+        "starAudit": {
+          "sampled": 52,
+          "suspicious": 5,
+          "freshHollow": 4,
+          "sharedHollow": 1,
+          "maxPerMinute": 2,
+          "flagged": false
+        },
+        "introduction": {
+          "text": "AmericasLauncher 是 Windows 10/11 64 位元適用的啟動器，可在電腦上為 Xbox Series X|S（GDK）相容層的多個 runner 進行設定、更新、建置與啟動。首次安裝會透過 winget 取得 Git、Visual Studio Build Tools 等建置工具，runner 的執行紀錄直接顯示於介面，另內建 Portwatch VI 的即時移植進度追蹤。程式不含遊戲、序號或主機 SDK 檔案，須自備已解壓的遊戲檔案，並僅供合法擁有的遊戲使用。",
+          "writtenAt": "2026-12-12T00:01:02.844Z",
+          "source": "deepseek",
+          "version": 3
+        },
+        "chart": {
+          "firstSeen": "2026-12-04",
+          "days": 9,
+          "streak": 3,
+          "bestRank": 2,
+          "recent": [
+            null,
+            null,
+            null,
+            18,
+            18,
+            2,
+            4,
+            null,
+            28,
+            41,
+            null,
+            44,
+            45,
             47
           ]
         },
@@ -5842,8 +5843,8 @@
       "archived": false,
       "fork": false,
       "rank": 48,
-      "previousRank": null,
-      "rankChange": null,
+      "previousRank": 48,
+      "rankChange": 0,
       "score": 85.4,
       "categories": [
         "ai",
@@ -5852,21 +5853,21 @@
       "signals": {
         "stars24h": 87,
         "forks24h": 11,
-        "starVelocity": 97.53812053266833,
-        "relativeGrowth": 1.5699315978833188,
-        "acceleration7d": 0.9733416561129082,
-        "forkRatio7d": 0.12745098039215685,
-        "ageDays": 34.36070445601852,
-        "hoursSincePush": 7.819684722222222,
-        "starsPerDay": 111.6100516771644
+        "starVelocity": 97.31410292848247,
+        "relativeGrowth": 1.5663259069660358,
+        "acceleration7d": 0.9696910056882554,
+        "forkRatio7d": 0.12745098039215688,
+        "ageDays": 34.36389655092593,
+        "hoursSincePush": 7.896295,
+        "starsPerDay": 111.59968411372331
       },
       "scoreBreakdown": {
         "starMomentum": 29.605882352941176,
         "relativeGrowth": 17.95294117647059,
-        "acceleration": 7.176470588235294,
-        "forkMomentum": 8.5,
-        "developmentActivity": 14.65493780053488,
-        "freshness": 7.510078280276011
+        "acceleration": 7.164705882352941,
+        "forkMomentum": 8.494117647058824,
+        "developmentActivity": 14.651596756273907,
+        "freshness": 7.509878508911122
       },
       "research": {
         "summary": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
@@ -5954,8 +5955,8 @@
       "archived": false,
       "fork": false,
       "rank": 49,
-      "previousRank": 44,
-      "rankChange": -5,
+      "previousRank": 49,
+      "rankChange": 0,
       "score": 85.4,
       "categories": [
         "ai",
@@ -5964,21 +5965,21 @@
       "signals": {
         "stars24h": 87,
         "forks24h": 13,
-        "starVelocity": 92.97327221702622,
-        "relativeGrowth": 2.0670937551442203,
-        "acceleration7d": 0.48447693995962154,
-        "forkRatio7d": 0.11685393258426965,
-        "ageDays": 14.32536880787037,
-        "hoursSincePush": 2.009684722222222,
-        "starsPerDay": 139.4728489574591
+        "starVelocity": 92.75436552746174,
+        "relativeGrowth": 2.0622267579936655,
+        "acceleration7d": 0.48265984322335187,
+        "forkRatio7d": 0.11685393258426968,
+        "ageDays": 14.328560902777777,
+        "hoursSincePush": 2.086295,
+        "starsPerDay": 139.44177740924852
       },
       "scoreBreakdown": {
         "starMomentum": 29.482352941176472,
         "relativeGrowth": 18.258823529411764,
-        "acceleration": 5.258823529411765,
+        "acceleration": 5.247058823529411,
         "forkMomentum": 8.658823529411764,
-        "developmentActivity": 14.910549708958749,
-        "freshness": 8.874722076925321
+        "developmentActivity": 14.907150390093593,
+        "freshness": 8.87448600543896
       },
       "research": {
         "summary": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 - +81% faster than ComfyUI, 3 GB VRAM streaming, native 4 - 16 MP stills, FL2VA & decoder-free pi-H3 1.5",
@@ -6057,47 +6058,47 @@
       "description": "",
       "language": "Objective-C",
       "topics": [],
-      "stars": 552,
+      "stars": 553,
       "forks": 146,
       "openIssues": 1,
       "createdAt": "2026-12-11T20:58:48Z",
-      "updatedAt": "2026-12-14T04:17:01Z",
+      "updatedAt": "2026-12-14T04:25:59Z",
       "pushedAt": "2026-12-11T23:09:26Z",
       "license": "GPL-3.0",
       "archived": false,
       "fork": false,
       "rank": 50,
-      "previousRank": 49,
-      "rankChange": -1,
+      "previousRank": 50,
+      "rankChange": 0,
       "score": 85.4,
       "categories": [
         "other"
       ],
       "signals": {
-        "stars24h": 165,
+        "stars24h": 166,
         "forks24h": 38,
-        "starVelocity": 165.11598558483936,
-        "relativeGrowth": 6.873868420585543,
+        "starVelocity": 165.671671993589,
+        "relativeGrowth": 6.891033101010601,
         "acceleration7d": null,
         "forkRatio7d": null,
-        "ageDays": 2.30775306712963,
-        "hoursSincePush": 53.20885138888889,
-        "starsPerDay": 239.1937022476042
+        "ageDays": 2.310945162037037,
+        "hoursSincePush": 53.28546166666667,
+        "starsPerDay": 239.2960287783485
       },
       "scoreBreakdown": {
-        "starMomentum": 31.58235294117647,
+        "starMomentum": 31.623529411764707,
         "relativeGrowth": 19.52941176470588,
         "acceleration": 2.1941176470588237,
-        "forkMomentum": 9.447058823529412,
-        "developmentActivity": 12.80314090912776,
-        "freshness": 9.809524656757448
+        "forkMomentum": 9.441176470588236,
+        "developmentActivity": 12.800222038980435,
+        "freshness": 9.809263719113863
       },
       "research": {
         "summary": "lostfnm/hotd0g 是一個以 Objective-C 建立的公開 GitHub 項目。",
-        "whyNow": "過去 24 小時增加 165 個 stars，同時增加 38 個 forks，數據動能令它進入今日榜。",
+        "whyNow": "過去 24 小時增加 166 個 stars，同時增加 38 個 forks，數據動能令它進入今日榜。",
         "bestFor": "正在尋找新開源工具和技術方向的開發者",
         "evidence": [
-          "552 stars，146 forks",
+          "553 stars，146 forks",
           "主要語言：Objective-C",
           "授權：GPL-3.0",
           "分類：其他",
