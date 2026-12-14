@@ -3,7 +3,7 @@ import type { ExcludedRepository } from '../domain/repository'
 
 function evidence(repository: ExcludedRepository): string {
   if (repository.reason === 'coordinatedBatch') {
-    return `與另外 ${(repository.batchSize ?? 3) - 1} 個不同帳戶的項目在相近時間建立，star 數幾乎相同`
+    return `與另外 ${(repository.batchSize ?? 3) - 1} 個項目在相近時間建立，star 數幾乎相同`
   }
   const audit = repository.audit
   if (!audit) return '加星帳戶異常'
@@ -28,7 +28,7 @@ export function ExcludedNote({ excluded }: ExcludedNoteProps) {
         今日有 {excluded.length} 個項目因疑似刷星被移出榜單
       </summary>
       <p>
-        這些項目的 star 增長足以上榜，但有明確的刷星跡象：加星帳戶大多是空白新帳戶、stars 在極短時間內湧入，或多個不同帳戶的項目同時建立而 star 數幾乎相同。
+        這些項目的 star 增長足以上榜，但有明確的刷星跡象：加星帳戶大多是空白新帳戶、stars 在極短時間內湧入，或多個項目同時建立而 star 數幾乎相同。
         這類項目常見於惡意軟件和釣魚，請勿下載其執行檔。
       </p>
       <ul>
