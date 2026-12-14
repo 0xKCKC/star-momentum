@@ -29,6 +29,7 @@ export function RepositoryMeta({ repository, compact = false }: RepositoryMetaPr
       <span className="momentum" title="star 動能"><TrendUp size={16} />{momentum}</span>
       {!compact && <RankMovement change={repository.rankChange} />}
       {!compact && chart?.recent && <RankSparkline ranks={chart.recent} />}
+      {chart?.days === 1 && <span className="trending-badge" title="今日首次進入本榜">新上榜</span>}
       {chart && chart.streak >= 3 && (
         <span
           className="chart-badge"

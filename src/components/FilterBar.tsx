@@ -6,6 +6,10 @@ interface FilterBarProps {
   onCategoryChange: (category: RepositoryCategory | 'all') => void
   ease?: EaseLevel | 'all'
   onEaseChange?: (ease: EaseLevel | 'all') => void
+  /** Repositories on the chart for the first time today; the toggle is hidden when there are none. */
+  newCount?: number
+  newOnly?: boolean
+  onNewOnlyChange?: (newOnly: boolean) => void
   query: string
   onQueryChange: (query: string) => void
   resultCount: number
@@ -19,10 +23,15 @@ export function FilterBar({
   onCategoryChange,
   ease = 'all',
   onEaseChange,
+  newCount = 0,
+  newOnly = false,
+  onNewOnlyChange,
   query,
   onQueryChange,
   resultCount
 }: FilterBarProps) {
+  const showNewToggle = Boolean(onNewOnlyChange) && (newCount > 0 || newOnly)
+
   return (
     <div className="filter-shell">
       <div className="container filter-row">
@@ -50,20 +59,35 @@ export function FilterBar({
           <span className="result-count">{resultCount}</span>
         </label>
       </div>
-      {onEaseChange && (
-        <div className="container ease-row" role="group" aria-label="上手難度">
-          <span className="ease-row-label">上手難度</span>
-          {eases.map((item) => (
+      {(onEaseChange || showNewToggle) && (
+        <div className="container ease-row">
+          {showNewToggle && (
             <button
-              className={item === ease ? 'ease-tab is-active' : 'ease-tab'}
-              key={item}
-              onClick={() => onEaseChange(item)}
+              className={newOnly ? 'ease-tab new-toggle is-active' : 'ease-tab new-toggle'}
+              onClick={() => onNewOnlyChange!(!newOnly)}
               type="button"
-              aria-pressed={item === ease}
+              aria-pressed={newOnly}
+              title="只看今日首次上榜的項目"
             >
-              {item === 'all' ? '不限' : easeLabels[item]}
+              新上榜 {newCount}
             </button>
-          ))}
+          )}
+          {onEaseChange && (
+            <div className="ease-group" role="group" aria-label="上手難度">
+              <span className="ease-row-label">上手難度</span>
+              {eases.map((item) => (
+                <button
+                  className={item === ease ? 'ease-tab is-active' : 'ease-tab'}
+                  key={item}
+                  onClick={() => onEaseChange(item)}
+                  type="button"
+                  aria-pressed={item === ease}
+                >
+                  {item === 'all' ? '不限' : easeLabels[item]}
+                </button>
+              ))}
+            </div>
+          )}
         </div>
       )}
     </div>

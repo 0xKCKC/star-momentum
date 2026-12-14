@@ -17,6 +17,7 @@ export function App() {
   const [category, setCategory] = useState<RepositoryCategory | 'all'>('all')
   const [ease, setEase] = useState<EaseLevel | 'all'>('all')
   const [query, setQuery] = useState('')
+  const [newOnly, setNewOnly] = useState(false)
   const [view, setView] = useState<ChartView>('today')
   const periodRanking = usePeriodRanking(view === 'today' ? null : view)
 
@@ -40,12 +41,13 @@ export function App() {
       .filter(({ repository, searchFields }) => {
         const matchesCategory = category === 'all' || repository.categories.includes(category)
         const matchesEase = ease === 'all' || repository.research.ease?.level === ease
+        const matchesNew = !newOnly || repository.research.chart?.days === 1
         const matchesQuery = !normalizedQuery || searchFields.some((value) => value.includes(normalizedQuery))
 
-        return matchesCategory && matchesEase && matchesQuery
+        return matchesCategory && matchesEase && matchesNew && matchesQuery
       })
       .map(({ repository }) => repository)
-  }, [category, ease, deferredQuery, searchIndex])
+  }, [category, ease, newOnly, deferredQuery, searchIndex])
   const filteredPeriod = useMemo(() => {
     const normalizedQuery = deferredQuery.trim().toLowerCase()
 
@@ -62,6 +64,7 @@ export function App() {
       return matchesCategory && matchesQuery
     })
   }, [category, deferredQuery, periodRanking.data])
+  const newCount = useMemo(() => (data?.repositories ?? []).filter(({ research }) => research.chart?.days === 1).length, [data])
   const hasEase = useMemo(() => (data?.repositories ?? []).some(({ research }) => research.ease), [data])
 
   if (loading) return <PageState type="loading" />
@@ -86,6 +89,7 @@ export function App() {
             category={category}
             onCategoryChange={setCategory}
             {...(hasEase && view === 'today' ? { ease, onEaseChange: setEase } : {})}
+            {...(view === 'today' ? { newCount, newOnly, onNewOnlyChange: setNewOnly } : {})}
             query={query}
             onQueryChange={setQuery}
             resultCount={view === 'today' ? filteredRepositories.length : filteredPeriod.length}
@@ -115,6 +119,7 @@ export function App() {
       </main>
       <footer className="site-footer container">
         <p>星勢只使用 GitHub 公開資料，與 GitHub 並無關聯。熱門度不是安全或品質保證。</p>
+        <a href={`${import.meta.env.BASE_URL}data/feed.xml`}>訂閱新上榜（Atom）</a>
         <a href="https://github.com" target="_blank" rel="noreferrer">資料來源 GitHub</a>
       </footer>
     </div>

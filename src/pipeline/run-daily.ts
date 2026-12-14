@@ -1,7 +1,9 @@
-import { resolve } from 'node:path'
+import { writeFile } from 'node:fs/promises'
+import { join, resolve } from 'node:path'
 import { scoreRepositories } from '../domain/scoring'
 import type { GithubRepository, RankingDocument, RepositorySnapshot } from '../domain/repository'
 import { addNamedRepositories, discoverRepositories } from './discovery'
+import { buildFeed, loadFeedDays } from './feed'
 import { fixtureRepositories } from './fixtures'
 import { GithubClient } from './github-client'
 import { addChartHistory, loadChartDays } from './chart-history'
@@ -157,6 +159,7 @@ async function run(): Promise<void> {
 
   await saveDailyOutputs(root, document, snapshot, buildMarkdownReport(document))
   if (!useFixtures) {
+    await writeFile(join(root, 'public', 'data', 'feed.xml'), buildFeed(document, await loadFeedDays(root, dataDate)), 'utf8')
     const periodSnapshots = await loadSnapshotHistory(root, dataDate, 40)
     for (const period of ['week', 'month'] as const) {
       const ranking = buildPeriodRanking(repositories, { now: nowIso, dataDate, period, snapshots: periodSnapshots, ranked: researched })
