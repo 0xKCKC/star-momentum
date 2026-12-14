@@ -10,8 +10,9 @@ import type { ExcludedRepository, ExclusionReason, RankedRepository, StarAudit }
 // - star burst: stars arriving faster than any organic spike in the history (the fastest real
 //   one, a repository gaining 6,000 stars in a day, peaked at 16 of 100 sampled stars in one
 //   minute; farmed ones ran at 30 to 99). This catches farms that use aged, realistic accounts;
-// - coordinated batch: several repositories by different owners created within hours of each
-//   other with almost identical star counts, which needs no API call.
+// - coordinated batch: several repositories created within hours of each other with almost
+//   identical star counts, by different owners or, when the fork counts match as well, by one
+//   owner. This needs no API call.
 
 /** At least half of the sampled stargazers are suspicious. */
 const FARMED_SHARE = 0.5
@@ -42,7 +43,7 @@ export function isStarFarmed(audit: StarAudit | undefined): boolean {
   return farmedReason(audit) !== null
 }
 
-type BatchCandidate = Pick<RankedRepository, 'id' | 'owner' | 'stars' | 'createdAt'>
+type BatchCandidate = Pick<RankedRepository, 'id' | 'owner' | 'stars' | 'forks' | 'createdAt'>
 
 /** Ids of repositories in a coordinated batch, mapped to the batch size. */
 export function coordinatedBatches(repositories: BatchCandidate[], now: string): Map<number, number> {
@@ -51,18 +52,28 @@ export function coordinatedBatches(repositories: BatchCandidate[], now: string):
       Date.parse(now) - Date.parse(createdAt) <= BATCH_MAX_AGE_DAYS * 86_400_000)
     .sort((left, right) => left.stars - right.stars)
   const batches = new Map<number, number>()
+  const near = (value: number, base: number) => value <= base * (1 + BATCH_STAR_SPREAD) + 2
   for (const [index, smallest] of young.entries()) {
     if (batches.has(smallest.id)) continue
-    const owners = new Set([smallest.owner])
     const group = [smallest]
     for (const other of young.slice(index + 1)) {
-      if (other.stars > smallest.stars * (1 + BATCH_STAR_SPREAD) + 2) break
-      if (batches.has(other.id) || owners.has(other.owner)) continue
+      if (!near(other.stars, smallest.stars)) break
+      if (batches.has(other.id)) continue
       if (Math.abs(Date.parse(other.createdAt) - Date.parse(smallest.createdAt)) > BATCH_CREATED_WITHIN_MS) continue
-      owners.add(other.owner)
       group.push(other)
     }
-    if (group.length >= BATCH_MIN_SIZE) for (const { id } of group) batches.set(id, group.length)
+    const owners = new Set(group.map(({ owner }) => owner))
+    if (owners.size >= BATCH_MIN_SIZE) {
+      for (const { id } of group) batches.set(id, group.length)
+      continue
+    }
+    // One owner publishing several repositories at once can be honest, and then interest in
+    // each differs. Matching fork counts as well as star counts is not organic.
+    for (const owner of owners) {
+      const own = group.filter((repository) => repository.owner === owner).sort((left, right) => left.forks - right.forks)
+      const matching = own.filter(({ forks }) => near(forks, own[0].forks))
+      if (matching.length >= BATCH_MIN_SIZE) for (const { id } of matching) batches.set(id, matching.length)
+    }
   }
   return batches
 }
@@ -142,7 +153,8 @@ export function farmedIds(days: PastDay[]): Set<number> {
     for (const { id } of day.excluded ?? []) ids.add(id)
     for (const { id, research } of day.repositories) if (isStarFarmed(research?.starAudit)) ids.add(id)
     const complete = day.repositories.filter((repository): repository is BatchCandidate =>
-      repository.owner !== undefined && repository.stars !== undefined && repository.createdAt !== undefined)
+      repository.owner !== undefined && repository.stars !== undefined && repository.forks !== undefined &&
+      repository.createdAt !== undefined)
     // History files are named by Hong Kong date; the end of that day is a safe "now" for ages.
     for (const id of coordinatedBatches(complete, `${day.date}T16:00:00Z`).keys()) ids.add(id)
   }

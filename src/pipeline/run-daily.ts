@@ -159,7 +159,7 @@ async function run(): Promise<void> {
     dataDate,
     status: history.length > 0 ? 'live' : 'warmup',
     source: useFixtures ? 'fixtures' : 'github-live',
-    methodologyVersion: '1.3.2',
+    methodologyVersion: '1.3.3',
     stats: {
       candidateCount: repositories.length,
       rankedCount: researched.length,

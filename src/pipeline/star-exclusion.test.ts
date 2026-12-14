@@ -29,7 +29,7 @@ describe('isStarFarmed', () => {
 })
 
 describe('coordinatedBatches', () => {
-  const repo = (id: number, owner: string, stars: number, createdAt: string) => ({ id, owner, stars, createdAt })
+  const repo = (id: number, owner: string, stars: number, createdAt: string, forks = id * 7) => ({ id, owner, stars, forks, createdAt })
 
   it('finds repositories by different owners created together with near-identical stars', () => {
     const batches = coordinatedBatches([
@@ -41,6 +41,23 @@ describe('coordinatedBatches', () => {
     ], now)
 
     expect([...batches]).toEqual([[1, 3], [2, 3], [3, 3]])
+  })
+
+  it('counts one owner\'s repositories only when their fork counts match too', () => {
+    const published = (forks: number[]) => forks.map((count, index) =>
+      repo(index + 1, 'vendor', 242 + (index === 0 ? 1 : 0), `2026-12-10T00:4${index}:00Z`, count))
+
+    expect([...coordinatedBatches(published([109, 108, 108, 108]), now).keys()]).toEqual([2, 3, 4, 1])
+    expect(coordinatedBatches(published([109, 40, 12, 75]), now).size).toBe(0)
+  })
+
+  it('includes every repository of a multi-owner batch, also two by the same owner', () => {
+    const batches = coordinatedBatches([
+      repo(1, 'a', 650, '2026-12-10T02:00:00Z'), repo(2, 'b', 651, '2026-12-10T02:10:00Z'),
+      repo(3, 'c', 652, '2026-12-10T02:20:00Z'), repo(4, 'a', 653, '2026-12-10T02:30:00Z')
+    ], now)
+
+    expect([...batches.values()]).toEqual([4, 4, 4, 4])
   })
 
   it('ignores pairs, one owner\'s own repositories, small star counts and older repositories', () => {
@@ -115,11 +132,11 @@ describe('farmedIds', () => {
       date: '2026-12-10',
       excluded: [{ id: 9 }],
       repositories: [
-        { id: 1, owner: 'a', stars: 586, createdAt: '2026-12-10T02:00:00Z' },
-        { id: 2, owner: 'b', stars: 587, createdAt: '2026-12-10T02:10:00Z' },
-        { id: 3, owner: 'c', stars: 588, createdAt: '2026-12-10T02:20:00Z' },
-        { id: 4, owner: 'd', stars: 4000, createdAt: '2026-12-01T00:00:00Z', research: { starAudit: audit(97) } },
-        { id: 5, owner: 'e', stars: 9000, createdAt: '2026-12-01T00:00:00Z', research: { starAudit: audit(2) } }
+        { id: 1, owner: 'a', stars: 586, forks: 3, createdAt: '2026-12-10T02:00:00Z' },
+        { id: 2, owner: 'b', stars: 587, forks: 9, createdAt: '2026-12-10T02:10:00Z' },
+        { id: 3, owner: 'c', stars: 588, forks: 40, createdAt: '2026-12-10T02:20:00Z' },
+        { id: 4, owner: 'd', stars: 4000, forks: 1, createdAt: '2026-12-01T00:00:00Z', research: { starAudit: audit(97) } },
+        { id: 5, owner: 'e', stars: 9000, forks: 1, createdAt: '2026-12-01T00:00:00Z', research: { starAudit: audit(2) } }
       ]
     }])
 
