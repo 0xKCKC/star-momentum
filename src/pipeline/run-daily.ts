@@ -16,7 +16,8 @@ import { fetchReadmes } from './readme'
 import { writeTrendSummary } from './trend-summary'
 import { researchWithJev } from './jev-research'
 import { buildMarkdownReport } from './report'
-import { auditTopStargazers } from './star-audit'
+import { applyStarAudit, auditTopStargazers } from './star-audit'
+import { excludeStarFarmed, farmedIds } from './star-exclusion'
 import { buildPeriodRanking } from './period-rankings'
 import { countSnapshots, loadCurrentRanking, loadJsonFile, loadSnapshotHistory, saveDailyOutputs, saveJsonFile, savePeriodRanking } from './storage'
 
@@ -55,13 +56,26 @@ async function run(): Promise<void> {
     const gain = trending?.dailyGains.get(repository.fullName.toLowerCase())
     return gain === undefined ? [] : [[repository.id, gain] as const]
   }))
-  const ranked = scoreRepositories(repositories, {
+  const allRanked = scoreRepositories(repositories, {
     now: nowIso,
     history,
     dailyGainHints,
     previousRanking: previousDocument?.repositories
-  }).slice(0, 50)
-  // Each step only adds research and warnings; scores and ranks are already final.
+  })
+  // Stargazers are sampled first: repositories with farmed stars leave the Top 50 and the next
+  // ranked ones move up. Without a token nothing is sampled and nothing is removed.
+  const auditEnabled = !useFixtures && process.env.STAR_AUDIT !== 'off'
+  const { repositories: ranked, excluded } = auditEnabled
+    ? await excludeStarFarmed(allRanked, {
+      size: 50,
+      // The workflow's GITHUB_TOKEN cannot read other repositories' stargazers through GraphQL
+      // ("Resource not accessible by integration"), so this needs a read-only personal token.
+      audit: (batch) => auditTopStargazers(batch, { token: process.env.STAR_AUDIT_TOKEN || process.env.GITHUB_TOKEN, log }),
+      log
+    })
+    : { repositories: allRanked.slice(0, 50), excluded: [] }
+  const audits = new Map(ranked.flatMap(({ id, research }) => research.starAudit ? [[id, research.starAudit] as const] : []))
+  // Each later step only adds research and warnings; scores and ranks are already final.
   let researched = ranked
   if (!useFixtures && process.env.JEV !== 'off') {
     researched = await researchWithJev(researched, { apiKey: process.env.TYPESAFE_API_KEY, log })
@@ -76,11 +90,11 @@ async function run(): Promise<void> {
       log
     })
   }
-  if (!useFixtures && process.env.STAR_AUDIT !== 'off') {
-    // The workflow's GITHUB_TOKEN cannot read other repositories' stargazers through GraphQL
-    // ("Resource not accessible by integration"), so this needs a read-only personal token.
-    researched = await auditTopStargazers(researched, { token: process.env.STAR_AUDIT_TOKEN || process.env.GITHUB_TOKEN, log })
-  }
+  // The Jev step rebuilds the research object, so the audit results are attached again here.
+  researched = researched.map((repository) => {
+    const audit = audits.get(repository.id)
+    return audit && !repository.research.starAudit ? applyStarAudit(repository, audit) : repository
+  })
   if (!useFixtures && process.env.HACKER_NEWS !== 'off') {
     researched = await addHackerNewsExposure(researched, { now, log })
   }
@@ -144,7 +158,7 @@ async function run(): Promise<void> {
     dataDate,
     status: history.length > 0 ? 'live' : 'warmup',
     source: useFixtures ? 'fixtures' : 'github-live',
-    methodologyVersion: '1.3.0',
+    methodologyVersion: '1.3.1',
     stats: {
       candidateCount: repositories.length,
       rankedCount: researched.length,
@@ -153,6 +167,7 @@ async function run(): Promise<void> {
     ...(trend ? { trend } : {}),
     ...(deepseek.calls > 0 ? { deepseekUsage: deepseek } : {}),
     ...(deepseekToday.calls > 0 ? { deepseekUsageToday: deepseekToday } : {}),
+    ...(excluded.length > 0 ? { excluded } : {}),
     ...(githubTrending ? { githubTrending } : {}),
     repositories: researched
   }
@@ -161,8 +176,10 @@ async function run(): Promise<void> {
   if (!useFixtures) {
     await writeFile(join(root, 'public', 'data', 'feed.xml'), buildFeed(document, await loadFeedDays(root, dataDate)), 'utf8')
     const periodSnapshots = await loadSnapshotHistory(root, dataDate, 40)
+    const farmed = farmedIds([{ excluded, repositories: [] }, ...(await loadChartDays(root, dataDate)).slice(-30)])
+    const periodCandidates = repositories.filter(({ id }) => !farmed.has(id))
     for (const period of ['week', 'month'] as const) {
-      const ranking = buildPeriodRanking(repositories, { now: nowIso, dataDate, period, snapshots: periodSnapshots, ranked: researched })
+      const ranking = buildPeriodRanking(periodCandidates, { now: nowIso, dataDate, period, snapshots: periodSnapshots, ranked: researched })
       await savePeriodRanking(root, ranking)
       log(`${period} chart: ${ranking.repositories.length} repositories from ${ranking.candidateCount} with a baseline.`)
     }

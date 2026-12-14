@@ -199,6 +199,29 @@ export function starInflationCaution(audit: StarAudit): string {
   return `最近 ${audit.sampled} 個加星帳戶中有 ${audit.suspicious} 個（${percent}%）是資料空白的新帳戶或同時為多個上榜項目加星，可能有刷星。`
 }
 
+/** Attaches an audit result to a repository's research: evidence, caution and risk flag. */
+export function applyStarAudit(repository: RankedRepository, audit: StarAudit): RankedRepository {
+  // A clean sample outweighs the coarse fork-share screen, so that caution is dropped.
+  const clean = audit.suspicious / audit.sampled < 0.1
+  const kept = repository.research.cautions.filter((caution) =>
+    !(clean && caution.startsWith(FORK_SHARE_CAUTION_PREFIX)))
+  const cautions = kept.length > 0 ? kept : [DEFAULT_CAUTION]
+  const risks = (repository.research.risks ?? []).filter((risk) => risk !== 'starInflation')
+  return {
+    ...repository,
+    research: {
+      ...repository.research,
+      starAudit: audit,
+      evidence: [
+        ...repository.research.evidence,
+        `近期加星帳戶抽樣：${audit.sampled} 個中 ${audit.suspicious} 個可疑`
+      ],
+      cautions: audit.flagged ? [starInflationCaution(audit), ...cautions] : cautions,
+      ...(audit.flagged ? { risks: [...risks, 'starInflation' as const] } : {})
+    }
+  }
+}
+
 export async function auditTopStargazers(
   repositories: RankedRepository[],
   options: AuditOptions = {}
@@ -295,25 +318,7 @@ export async function auditTopStargazers(
       (audit.flagged ? ' FLAGGED' : ''))
     if (audit.flagged) flagged += 1
 
-    // A clean sample outweighs the coarse fork-share screen, so that caution is dropped.
-    const clean = audit.suspicious / audit.sampled < 0.1
-    const kept = repository.research.cautions.filter((caution) =>
-      !(clean && caution.startsWith(FORK_SHARE_CAUTION_PREFIX)))
-    const cautions = kept.length > 0 ? kept : [DEFAULT_CAUTION]
-    const risks = repository.research.risks ?? []
-    return {
-      ...repository,
-      research: {
-        ...repository.research,
-        starAudit: audit,
-        evidence: [
-          ...repository.research.evidence,
-          `近期加星帳戶抽樣：${audit.sampled} 個中 ${audit.suspicious} 個可疑`
-        ],
-        cautions: audit.flagged ? [starInflationCaution(audit), ...cautions] : cautions,
-        ...(audit.flagged ? { risks: [...risks, 'starInflation' as const] } : {})
-      }
-    }
+    return applyStarAudit(repository, audit)
   })
   log(`Star audit sampled ${samples.size}/${targets.length} repositories from ${source.useEvents ? 'events' : 'stargazers'} (${tooLarge} above ${MAX_STARS_TO_AUDIT} stars skipped); ` +
     `${profiles.size} profiles fetched (${candidates.size} candidates); ${sharedLogins.size} hollow accounts starred 3+ of the Top 50; ` +

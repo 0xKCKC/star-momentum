@@ -187,6 +187,8 @@ export interface RankingDocument {
   deepseekUsage?: { calls: number, promptTokens: number, completionTokens: number }
   /** The same totals added up over every update of this date (Hong Kong time). */
   deepseekUsageToday?: { updates: number, calls: number, promptTokens: number, completionTokens: number }
+  /** Repositories that ranked in the Top 50 but were removed because their stars look farmed. */
+  excluded?: ExcludedRepository[]
   /** How today's Top 50 compares with GitHub's own daily Trending page. */
   githubTrending?: GithubTrendingComparison
   repositories: RankedRepository[]
@@ -260,6 +262,16 @@ export interface StarAudit {
   sharedHollow: number
   maxPerMinute: number
   flagged: boolean
+}
+
+export interface ExcludedRepository {
+  id: number
+  fullName: string
+  stars: number
+  stars24h: number | null
+  /** Rank it would have held. */
+  rank: number
+  audit: StarAudit
 }
 
 export interface HackerNewsExposure {
