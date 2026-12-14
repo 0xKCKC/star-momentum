@@ -7,12 +7,14 @@ export { readmeExcerpt } from './readme'
 // Writes a short Traditional Chinese introduction for every Top 50 repository with the DeepSeek
 // chat API, summarising each repository's README; the one-line description is only context, even
 // when it is already in Chinese. Without a readable README there is no introduction. One is reused
-// for a few days while the description is unchanged, which keeps the text stable and the cost
-// low. Any failure leaves the repository without one; nothing here changes scores or ranks.
+// for two weeks while the description is unchanged, also when the repository drops off the chart
+// and returns (see IntroCache), which keeps the text stable and the cost low. Any failure leaves the repository without one; nothing here changes scores or ranks.
 
 const TOP = 50
 const CONCURRENCY = 4
-const REUSE_DAYS = 3
+const REUSE_DAYS = 14
+/** Cached introductions of repositories that left the chart are dropped after this long. */
+const CACHE_KEEP_DAYS = 30
 const MAX_INTRO_CHARS = 260
 /** Room for the model's thinking as well as the short answer. */
 const MAX_TOKENS = 4000
@@ -29,10 +31,33 @@ interface IntroOptions {
   model?: string
   now: Date
   previous?: RankedRepository[]
+  /** Introductions kept across updates, including for repositories no longer on the chart. */
+  cache?: IntroCache
   /** READMEs already fetched this run, by repository id; others are fetched here. */
   readmes?: Map<number, string>
   fetchImpl?: Fetch
   log?: (message: string) => void
+}
+
+export interface IntroCacheEntry {
+  description: string
+  introduction: RepositoryIntroduction
+  /** Last update the repository was on the chart with this introduction. */
+  lastSeen: string
+}
+
+export type IntroCache = Record<string, IntroCacheEntry>
+
+/** Records today's introductions and drops entries not seen on the chart for a month. */
+export function updateIntroCache(cache: IntroCache, repositories: RankedRepository[], now: Date): IntroCache {
+  const kept = Object.fromEntries(Object.entries(cache).filter(([, entry]) =>
+    now.getTime() - Date.parse(entry.lastSeen) < CACHE_KEEP_DAYS * DAY
+  ))
+  for (const repository of repositories) {
+    const introduction = repository.research.introduction
+    if (introduction) kept[repository.id] = { description: repository.description, introduction, lastSeen: now.toISOString() }
+  }
+  return kept
 }
 
 const SYSTEM_PROMPT = [
@@ -117,15 +142,22 @@ export async function addDeepSeekIntroductions(
   const nowIso = options.now.toISOString()
 
   // Reuse a recent introduction while the description it was written from is unchanged.
-  const previous = new Map((options.previous ?? []).map((repository) => [repository.id, repository]))
+  const earlier = new Map<number, { description: string, introduction: RepositoryIntroduction }>()
+  for (const [id, entry] of Object.entries(options.cache ?? {})) earlier.set(Number(id), entry)
+  for (const repository of options.previous ?? []) {
+    const introduction = repository.research.introduction
+    const cached = earlier.get(repository.id)
+    if (introduction && (!cached || introduction.writtenAt >= cached.introduction.writtenAt)) {
+      earlier.set(repository.id, { description: repository.description, introduction })
+    }
+  }
   const introductions = new Map<number, RepositoryIntroduction>()
   const pending: RankedRepository[] = []
   for (const repository of repositories.slice(0, TOP)) {
-    const earlier = previous.get(repository.id)
-    const intro = earlier?.research.introduction
-    if (intro && intro.version === PROMPT_VERSION && earlier.description === repository.description &&
-      options.now.getTime() - Date.parse(intro.writtenAt) < REUSE_DAYS * DAY) {
-      introductions.set(repository.id, intro)
+    const known = earlier.get(repository.id)
+    if (known && known.introduction.version === PROMPT_VERSION && known.description === repository.description &&
+      options.now.getTime() - Date.parse(known.introduction.writtenAt) < REUSE_DAYS * DAY) {
+      introductions.set(repository.id, known.introduction)
     } else {
       pending.push(repository)
     }

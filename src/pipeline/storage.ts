@@ -68,3 +68,22 @@ export async function saveDailyOutputs(
 export async function savePeriodRanking(root: string, ranking: PeriodRanking): Promise<void> {
   await writeJsonAtomic(join(root, 'public', 'data', `${ranking.period}.json`), ranking)
 }
+
+/** Number of stored daily snapshots dated before the given day. */
+export async function countSnapshots(root: string, beforeDate: string): Promise<number> {
+  try {
+    const names = await readdir(join(root, 'data', 'snapshots'))
+    return names.filter((name) => /^\d{4}-\d{2}-\d{2}\.json$/.test(name) && name.slice(0, 10) < beforeDate).length
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === 'ENOENT') return 0
+    throw error
+  }
+}
+
+export async function loadJsonFile<T>(root: string, ...path: string[]): Promise<T | null> {
+  return readJson<T>(join(root, ...path))
+}
+
+export async function saveJsonFile(root: string, value: unknown, ...path: string[]): Promise<void> {
+  await writeJsonAtomic(join(root, ...path), value)
+}

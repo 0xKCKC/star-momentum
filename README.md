@@ -177,7 +177,8 @@ Top 50 的分類和風險提示交由 TypeSafe 的 [Jev](https://docs.typesafe.a
 ## DeepSeek 中文介紹
 
 - 為 Top 50 每個項目各寫一段兩至三句的香港繁體中文介紹：DeepSeek 先讀 README（去掉圖片、連結和程式碼，最多約 12,000 字），再整理成介紹；一句話描述只作參考，原本是中文的項目也一樣重新整理。讀不到 README 就不寫。網站顯示中文介紹，原文簡介放在「研究摘要」內。
-- 同一項目三日內、描述沒變就沿用舊介紹，減少費用，內容也較穩定。按過去 30 日的上榜紀錄推算，平均每日約新寫 23 篇，最多約 39 篇；榜單全部換新的一次運行最多約 50 次 API 呼叫。
+- 同一項目 14 日內、描述沒變就沿用舊介紹；介紹另存於 `data/intro-cache.json`，項目跌出榜再回來也不用重寫（30 日未上榜才刪除）。按過去 45 日的上榜紀錄推算，每日新寫的介紹由約 25 篇減至約 13 篇。
+- 每次更新會記錄 DeepSeek 回報的 token 用量（`deepseekUsage`），並累計當日所有更新的總數（`deepseekUsageToday`）。
 - 需要 repository secret `DEEPSEEK_API_KEY`；沒有就略過。可用 `DEEPSEEK_MODEL` 改模型（預設 `deepseek-flash`，即 DeepSeek-V4.1-Flash-1017），設 `DEEPSEEK=off` 可停用。只是說明文字，不影響分數和排名。
 
 ## 今日趨勢與上手難度
