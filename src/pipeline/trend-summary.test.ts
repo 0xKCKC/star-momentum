@@ -51,10 +51,11 @@ describe('writeTrendSummary', () => {
     expect(bodies).toHaveLength(1)
   })
 
-  it('retries an empty reply with a bigger budget and gives up quietly on failure', async () => {
+  it('retries an empty reply once and gives up quietly on failure', async () => {
     const { fetchImpl, bodies } = fakeFetch((call) => call === 1 ? ok('') : ok(summary))
     expect((await writeTrendSummary(repositories, { apiKey: 'key', now, fetchImpl }))?.text).toBe(summary)
-    expect(bodies[1].max_tokens).toBeGreaterThan(bodies[0].max_tokens)
+    expect(bodies).toHaveLength(2)
+    expect(bodies[0].max_tokens).toBeGreaterThanOrEqual(12000)
 
     const failing = fakeFetch(() => new Response('busy', { status: 503 }))
     const logs: string[] = []

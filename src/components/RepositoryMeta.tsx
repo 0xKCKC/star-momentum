@@ -65,7 +65,7 @@ export function RepositoryMeta({ repository, compact = false }: RepositoryMetaPr
         </a>
       )}
       {repository.research.risks?.length ? (
-        <span className="risk-badge" title="由 Jev 判斷，詳情見研究摘要的「採用前注意」">
+        <span className="risk-badge" title="詳情見研究摘要的「採用前注意」">
           <Warning size={13} weight="bold" aria-hidden="true" />
           {repository.research.risks.map((risk) => riskLabels[risk]).join('、')}
         </span>
