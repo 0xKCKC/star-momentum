@@ -27,6 +27,14 @@ describe('isNewPublisher', () => {
     expect(isNewPublisher({ createdAt: '2026-12-10T00:00:00Z' }, profile)).toBe(true)
     expect(isNewPublisher({ createdAt: '2027-03-01T00:00:00Z' }, profile)).toBe(false)
   })
+
+  it('does not count a repository moved to a newer account, or an account with a following', () => {
+    const organization = { type: 'Organization' as const, createdAt: '2026-10-27T00:00:00Z', publicRepos: 16, followers: 317 }
+
+    expect(isNewPublisher({ createdAt: '2026-10-03T00:00:00Z' }, organization)).toBe(false)
+    expect(isNewPublisher({ createdAt: '2026-11-01T00:00:00Z' }, organization)).toBe(false)
+    expect(isNewPublisher({ createdAt: '2026-11-01T00:00:00Z' }, { ...organization, followers: 3 })).toBe(true)
+  })
 })
 
 describe('addPublisherProfiles', () => {
