@@ -8,6 +8,8 @@ import { riskCautions, type PublisherProfile, type RankedRepository } from '../d
 const CONCURRENCY = 5
 /** The account was registered at most this many days before the repository was created. */
 const NEW_ACCOUNT_DAYS = 30
+/** An account with this many followers has a reputation of its own. */
+const ESTABLISHED_FOLLOWERS = 100
 const DAY = 86_400_000
 
 type Fetch = typeof fetch
@@ -46,9 +48,15 @@ async function lookup(fetchImpl: Fetch, owner: string, token?: string): Promise<
   }
 }
 
-/** True when the account was registered shortly before it created this repository. */
+/**
+ * True when a little-known account was registered shortly before it created this repository.
+ * An account newer than the repository means the repository was transferred to it, which is
+ * what projects do when they move to their own organization, so that does not count.
+ */
 export function isNewPublisher(repository: Pick<RankedRepository, 'createdAt'>, publisher: PublisherProfile): boolean {
-  return Date.parse(repository.createdAt) - Date.parse(publisher.createdAt) <= NEW_ACCOUNT_DAYS * DAY
+  const accountAgeAtCreation = Date.parse(repository.createdAt) - Date.parse(publisher.createdAt)
+  return accountAgeAtCreation >= 0 && accountAgeAtCreation <= NEW_ACCOUNT_DAYS * DAY &&
+    publisher.followers < ESTABLISHED_FOLLOWERS
 }
 
 export function publisherEvidence(publisher: PublisherProfile): string {
