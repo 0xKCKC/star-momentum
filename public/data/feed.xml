@@ -5,8 +5,15 @@
   <subtitle>每日首次進入 Top 50 的 GitHub 開源項目</subtitle>
   <link href="https://0xkckc.github.io/star-momentum/" />
   <link rel="self" href="https://0xkckc.github.io/star-momentum/data/feed.xml" />
-  <updated>2026-12-16T08:07:00.438Z</updated>
+  <updated>2026-12-16T16:01:18.998Z</updated>
   <author><name>星勢 StarMomentum</name></author>
+  <entry>
+    <id>tag:star-momentum,2026-12-17:1497743556</id>
+    <title>geohot0199/JEPA 新上榜（第 42 名）</title>
+    <link href="https://github.com/geohot0199/JEPA" />
+    <updated>2026-12-16T16:01:18.998Z</updated>
+    <summary>JEPA 項目提出 INTACT，一套端到端世界模型，可把有動作標籤、無獎勵的軌跡轉化為可部署的意圖到動作介面。它用同一輸入語法與共享參數，把局部物理變化及目標意圖映射至動作分佈，直接輸出動作，無需大範圍搜尋。完整訓練與評估需 CUDA。（AI，448 stars，24 小時 +388 stars）</summary>
+  </entry>
   <entry>
     <id>tag:star-momentum,2026-12-16:1497050842</id>
     <title>walidboulanouar/freefall 新上榜（第 5 名）</title>
@@ -265,54 +272,5 @@
     <link href="https://github.com/google/anneal" />
     <updated>2026-12-11T08:01:03.687Z</updated>
     <summary>Anneal 是為 Rust 而設的形式化驗證器，將編譯期保證延伸至 unsafe 程式碼及自訂契約。它要求程式、規格與證明互相對照，以 Lean 4 的內核檢查證明，並輸出可讀的驗證收據，列明已證、假設與不正確之處。現時屬 alpha 階段，規格置於程式外的 Lean 模組；Rust 抽象機器以外的 FFI 及內嵌組譯不受檢查，須另行公理化。（開發工具，4130 stars，24 小時 +1119 stars）</summary>
-  </entry>
-  <entry>
-    <id>tag:star-momentum,2026-12-10:1489890511</id>
-    <title>tiann/iDroid 新上榜（第 2 名）</title>
-    <link href="https://github.com/tiann/iDroid" />
-    <updated>2026-12-10T08:01:04.323Z</updated>
-    <summary>iDroid 讓未經修改的 iOS 固件用戶空間在 Android 上原生運行，直達 SpringBoard。程式碼直接在裝置的 arm64 CPU 執行，不模擬 CPU、不用 hypervisor，以 ikernel 代替 XNU 內核處理系統呼叫與 Mach IPC，每個 iOS 程序即一個 Linux 程序。它無需 root，但仍屬開發階段，要求 arm64、8GB 記憶體及 50GB 儲存，固件由 Apple 下載，且只可執行未加密的應用。（手機應用、桌面與系統，2630 stars，24 小時 +2630 stars）</summary>
-  </entry>
-  <entry>
-    <id>tag:star-momentum,2026-12-10:1490501084</id>
-    <title>51bodila/quant-trading-math 新上榜（第 4 名）</title>
-    <link href="https://github.com/51bodila/quant-trading-math" />
-    <updated>2026-12-10T08:01:04.323Z</updated>
-    <summary>quant-trading-math 把量化交易機械人背後的數學拆成 10 個層級、50 條公式，每條公式均配一句白話解釋、逐步計算的獲利場景、隱藏答案的面試題，以及可直接匯入交易系統的已測試函數。全部只依賴 numpy 和 scipy，148 個函數由 205 個單元測試驗證，各層級亦可作為 qm 子模組獨立匯入。項目屬教學材料，並非投資建議。（學習資源，1234 stars，24 小時 +1234 stars）</summary>
-  </entry>
-  <entry>
-    <id>tag:star-momentum,2026-12-10:1489850156</id>
-    <title>Misakago/langcore-live2d-studio 新上榜（第 5 名）</title>
-    <link href="https://github.com/Misakago/langcore-live2d-studio" />
-    <updated>2026-12-10T08:01:04.323Z</updated>
-    <summary>LangCore Live2D Studio 是浏览器原生的 WebGL2 Live2D 工作室，不依赖 Cubism SDK。它用 Nano Banana 3 将单张角色设定图拆成 47 个像素对齐的 RGBA 图层，以自制 4×4 三次贝塞尔 FFD、硬件模板遮罩及耦合摆动物理驱动。面部追踪由本地 MediaPipe ARKit 52 处理，支援隐藏原始画面的隐私模式；介面适配桌面与移动装置并提供五种语言，另附供 AI 编码代理沿用的 Agent Skill。（設計與多媒體、Web，868 stars，24 小時 +868 stars）</summary>
-  </entry>
-  <entry>
-    <id>tag:star-momentum,2026-12-10:1484743156</id>
-    <title>Covex-Code/covex-neuron 新上榜（第 13 名）</title>
-    <link href="https://github.com/Covex-Code/covex-neuron" />
-    <updated>2026-12-10T08:01:04.323Z</updated>
-    <summary>Covex Neuron 是 Covex 為 AWS Trainium 開發的 vllm-neuron 分支，以提升吞吐量為目標，只納入經驗證較原版快至少 5%、準確度相若的改動，其餘情況沿用原版。項目公布多組基準數據，涵蓋不同併發度及模型，例如 Qwen3-ASR-1.7B 的 P90 延遲改善約 34.9%。底層 vLLM Neuron plugin 仍屬 Beta，支援 Trn2 及 Trn3。（其他，2541 stars，24 小時 +1282 stars）</summary>
-  </entry>
-  <entry>
-    <id>tag:star-momentum,2026-12-10:1489654190</id>
-    <title>facebookresearch/universal-brain 新上榜（第 17 名）</title>
-    <link href="https://github.com/facebookresearch/universal-brain" />
-    <updated>2026-12-10T08:01:04.323Z</updated>
-    <summary>Universal Brain Model 以同一個基礎模型處理五種腦部錄像：EEG、MEG、iEEG、fMRI 及 fNIRS 各自經專用輸入層切成 token，再由單一模型讀取。模型以約 11.3 萬小時數據預訓練，透過還原被遮蓋的腦訊號，以及預測文字、語音、圖像等刺激來學習，在 NeuralBench 74 項任務中於各裝置類別均領先。現時釋出的 v0.1 權重僅以部分預訓練研究訓練，大型版本稍後推出。（AI，716 stars，24 小時 +716 stars）</summary>
-  </entry>
-  <entry>
-    <id>tag:star-momentum,2026-12-10:1489865387</id>
-    <title>marselnenaj/tachyon 新上榜（第 27 名）</title>
-    <link href="https://github.com/marselnenaj/tachyon" />
-    <updated>2026-12-10T08:01:04.323Z</updated>
-    <summary>Tachyon 是單一 Rust 二進位檔的世界地理編碼器，提供與 Photon 相容的 API，可替換現有客戶端。它把各國 OpenStreetMap 資料編譯成唯讀記憶體映射分片，全球資料約佔 9.57 GiB 磁碟，並可在 2 GB 記憶體上限內運作。輸入時即時處理錯字、縮寫與混合文字；惟版本仍屬 0.1.x 早期階段，更新須重建分片再熱替換。（資料，271 stars，24 小時 +271 stars）</summary>
-  </entry>
-  <entry>
-    <id>tag:star-momentum,2026-12-10:1456871094</id>
-    <title>Forward-Future/scarlet 新上榜（第 38 名）</title>
-    <link href="https://github.com/Forward-Future/scarlet" />
-    <updated>2026-12-10T08:01:04.323Z</updated>
-    <summary>Scarlet 是開源 AI 影片編輯器，提供 macOS、Windows 與 Linux 原生桌面應用程式。它讓 AI agent 修改剪輯清單，只重新渲染有改動的片段，其餘由快取拼接；用戶可用文字、語音或時間軸指定修改，並在 Needs review 檢視判斷。它在本機進行轉錄、音訊與畫面分析，需連接 Claude Code、Codex、Gemini 或 Ollama 等模型，原始素材不會被改動。（AI、設計與多媒體，1783 stars，24 小時 +326 stars）</summary>
   </entry>
 </feed>
