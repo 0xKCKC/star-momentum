@@ -12,6 +12,7 @@ import { addDeepSeekIntroductions, updateIntroCache, type IntroCache } from './d
 import { addGithubTrending, fetchTrendingNames } from './github-trending'
 import { addHackerNewsExposure } from './hacker-news'
 import { addEaseLabels } from './jev-ease'
+import { addPublisherProfiles } from './publisher'
 import { fetchReadmes } from './readme'
 import { writeTrendSummary } from './trend-summary'
 import { researchWithJev } from './jev-research'
@@ -96,6 +97,9 @@ async function run(): Promise<void> {
     const audit = audits.get(repository.id)
     return audit && !repository.research.starAudit ? applyStarAudit(repository, audit) : repository
   })
+  if (!useFixtures && process.env.PUBLISHER !== 'off') {
+    researched = await addPublisherProfiles(researched, { token: process.env.GITHUB_TOKEN, log })
+  }
   if (!useFixtures && process.env.HACKER_NEWS !== 'off') {
     researched = await addHackerNewsExposure(researched, { now, log })
   }

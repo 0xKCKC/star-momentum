@@ -6,7 +6,9 @@ import { chat, type ChatMessage } from './deepseek-client'
 // page without a summary; nothing here changes scores or ranks.
 
 const TOP = 20
-const MAX_TOKENS = 4000
+// Room for the model's thinking as well as the short answer. Half of new introductions came
+// back empty at 4,000 because thinking used the whole budget, wasting that call.
+const MAX_TOKENS = 12000
 const RETRY_MAX_TOKENS = 12000
 const MAX_CHARS = 320
 

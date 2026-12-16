@@ -16,8 +16,9 @@ const REUSE_DAYS = 14
 /** Cached introductions of repositories that left the chart are dropped after this long. */
 const CACHE_KEEP_DAYS = 30
 const MAX_INTRO_CHARS = 260
-/** Room for the model's thinking as well as the short answer. */
-const MAX_TOKENS = 4000
+// Room for the model's thinking as well as the short answer. Half of new introductions came
+// back empty at 4,000 because thinking used the whole budget, wasting that call.
+const MAX_TOKENS = 12000
 const RETRY_MAX_TOKENS = 12000
 /** Bump when the prompt changes so cached introductions are rewritten. */
 const PROMPT_VERSION = 3

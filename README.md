@@ -204,6 +204,14 @@ Top 50 的分類和風險提示交由 TypeSafe 的 [Jev](https://docs.typesafe.a
 - 需要 repository secret `STAR_AUDIT_TOKEN`：一個只讀公開資料的 fine-grained personal access token（Repository access 選「Public repositories」，不需任何權限）。Actions 自帶的 `GITHUB_TOKEN` 讀不到其他倉庫的 stargazers，而 GitHub 的 GraphQL 不讓 fine-grained token 讀 stargazers，所以用 REST。沒有這個 secret 時會略過抽樣。
 - 為免超出每小時 5,000 次的 API 上限，只為可能是新帳戶的加星者查詢個人資料：GitHub 帳戶 id 按建立先後遞增，先查幾個帳戶作基準，按 id 估算其餘帳戶的建立日期。超過 40,000 stars 的倉庫因 REST 分頁上限而略過。
 
+## 發佈者檢查
+
+每次更新會查詢 Top 50 每個項目的發佈帳戶（公開的 GitHub 用戶資料，每個帳戶一次 REST 請求），在「可核對資料」列出帳戶類型、註冊日期、公開項目數和追隨者數。
+
+- 帳戶在建立該項目前 30 日內才註冊，而項目被判斷為「下載即用」時，標示「新帳戶執行檔」並在「採用前注意」說明。歷史上被移出榜單的刷星惡意項目，絕大部分正是這個組合。
+- 這只是提示，不影響分數和排名：新開發者發佈自己的應用也會符合條件，所以用字是「請核實來源」而不是指控。
+- 查詢失敗或帳戶已刪除時略過。設 `PUBLISHER=off` 可停用。
+
 ## Hacker News 曝光
 
 外部曝光是 star 爆升的主因（例如 Fang 等人 ICSE 2022 估計每輪推文爆發約令 stars 增加 7%）。每次更新以免費的 HN Algolia API 查找過去 14 日連結到 Top 50 項目的 Hacker News 帖子，最高分的一則會以「HN 分數」標籤和研究摘要中的證據顯示，方便讀者知道升幅從哪裏來。只作參考，不影響排名；設 `HACKER_NEWS=off` 可停用。
@@ -211,6 +219,7 @@ Top 50 的分類和風險提示交由 TypeSafe 的 [Jev](https://docs.typesafe.a
 ## DeepSeek 中文介紹
 
 - 為 Top 50 每個項目各寫一段兩至三句的香港繁體中文介紹：DeepSeek 先讀 README（去掉圖片、連結和程式碼，最多約 12,000 字），再整理成介紹；一句話描述只作參考，原本是中文的項目也一樣重新整理。讀不到 README 就不寫。網站顯示中文介紹，原文簡介放在「研究摘要」內。
+- 每次請求預留 12,000 token 給模型的思考和回覆。之前預留 4,000 時，約一半新介紹因為思考用盡額度而回覆空白，要重試，白費了第一次請求。
 - 同一項目 14 日內、描述沒變就沿用舊介紹；介紹另存於 `data/intro-cache.json`，項目跌出榜再回來也不用重寫（30 日未上榜才刪除）。按過去 45 日的上榜紀錄推算，每日新寫的介紹由約 25 篇減至約 13 篇。
 - 每次更新會記錄 DeepSeek 回報的 token 用量（`deepseekUsage`），並累計當日所有更新的總數（`deepseekUsageToday`）。
 - 需要 repository secret `DEEPSEEK_API_KEY`；沒有就略過。可用 `DEEPSEEK_MODEL` 改模型（預設 `deepseek-flash`，即 DeepSeek-V4.1-Flash-1017），設 `DEEPSEEK=off` 可停用。只是說明文字，不影響分數和排名。

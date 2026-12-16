@@ -99,7 +99,7 @@ describe('addDeepSeekIntroductions', () => {
     expect(calls).toBe(2)
   })
 
-  it('asks again with a bigger budget when the reply is empty', async () => {
+  it('asks once more when the reply is empty', async () => {
     const budgets: number[] = []
     const { fetchImpl } = fakeFetch((body) => {
       const request = body as unknown as { max_tokens: number, messages: unknown[] }
@@ -111,7 +111,8 @@ describe('addDeepSeekIntroductions', () => {
     })
     const [result] = await addDeepSeekIntroductions([rankedRepository(1, 'Tool')], { apiKey: 'key', now, fetchImpl })
     expect(result.research.introduction?.text).toBe(intro)
-    expect(budgets[1]).toBeGreaterThan(budgets[0])
+    expect(budgets).toHaveLength(2)
+    expect(budgets[0]).toBeGreaterThanOrEqual(12000)
   })
 
   it('writes nothing when the README cannot be read', async () => {

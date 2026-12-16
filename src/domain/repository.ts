@@ -91,10 +91,19 @@ export interface RepositoryResearch {
   introduction?: RepositoryIntroduction
   /** How someone starts using it, judged by Jev from the README. */
   ease?: RepositoryEase
+  /** The account that owns the repository, from its public GitHub profile. */
+  publisher?: PublisherProfile
   /** This ranking's own memory of the repository, from the stored daily history. */
   chart?: ChartHistory
   /** Whether GitHub's own daily Trending page lists the repository, and who listed it first. */
   githubTrending?: GithubTrendingStatus
+}
+
+export interface PublisherProfile {
+  type: 'User' | 'Organization'
+  createdAt: string
+  publicRepos: number
+  followers: number
 }
 
 export interface ChartHistory {
@@ -251,7 +260,7 @@ export const categoryLabels: Record<RepositoryCategory, string> = {
 
 export const repositoryCategories = Object.keys(categoryLabels) as RepositoryCategory[]
 
-export type RiskFlag = 'piracy' | 'leaked' | 'adult' | 'crypto' | 'serviceAbuse' | 'misuse' | 'starInflation'
+export type RiskFlag = 'piracy' | 'leaked' | 'adult' | 'crypto' | 'serviceAbuse' | 'misuse' | 'starInflation' | 'newPublisherBinary'
 
 export interface StarAudit {
   sampled: number
@@ -294,7 +303,8 @@ export const riskLabels: Record<RiskFlag, string> = {
   crypto: '加密貨幣推廣',
   serviceAbuse: '繞過付費服務',
   misuse: '可被濫用',
-  starInflation: '疑似刷星'
+  starInflation: '疑似刷星',
+  newPublisherBinary: '新帳戶執行檔'
 }
 
 export const riskCautions: Record<RiskFlag, string> = {
@@ -304,5 +314,6 @@ export const riskCautions: Record<RiskFlag, string> = {
   crypto: '可能在推廣特定加密貨幣或代幣，留意投資和詐騙風險。',
   serviceAbuse: '可能透過共用帳號、逆向 API 等方式繞過付費服務，或會違反服務條款並導致封號。',
   misuse: '可能是惡意程式、攻擊工具或侵犯他人私隱的工具，只應在獲授權的情況下研究使用。',
-  starInflation: '近期加星帳戶中有不少資料空白的新帳戶，可能有刷星。'
+  starInflation: '近期加星帳戶中有不少資料空白的新帳戶，可能有刷星。',
+  newPublisherBinary: '發佈帳戶在項目建立前不久才註冊，而項目提供可直接下載執行的程式。這是惡意軟件常見的模式，下載前請核實來源。'
 }
