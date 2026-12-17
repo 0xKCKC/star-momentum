@@ -1,9 +1,7 @@
-import { useDeferredValue, useEffect, useMemo, useState } from 'react'
+import { useDeferredValue, useMemo, useState } from 'react'
 import type { EaseLevel, RepositoryCategory } from './domain/repository'
-import { useHistoryDates } from './hooks/useHistoryDates'
 import { usePeriodRanking } from './hooks/usePeriodRanking'
 import { useRankingData } from './hooks/useRankingData'
-import { DateNav } from './components/DateNav'
 import { ExcludedNote } from './components/ExcludedNote'
 import { FilterBar } from './components/FilterBar'
 import { Header } from './components/Header'
@@ -14,17 +12,9 @@ import { PeriodTabs, type ChartView } from './components/PeriodTabs'
 import { Podium } from './components/Podium'
 import { RankingList } from './components/RankingList'
 import { PageState } from './components/PageState'
-import { farmedIds } from './pipeline/star-exclusion'
-
-function dateFromUrl(): string | null {
-  const value = new URLSearchParams(window.location.search).get('date')
-  return value && /^\d{4}-\d{2}-\d{2}$/.test(value) ? value : null
-}
 
 export function App() {
-  const [date, setDate] = useState<string | null>(dateFromUrl)
-  const { data, loading, switching, error } = useRankingData(date)
-  const dates = useHistoryDates()
+  const { data, loading, error } = useRankingData()
   const [category, setCategory] = useState<RepositoryCategory | 'all'>('all')
   const [ease, setEase] = useState<EaseLevel | 'all'>('all')
   const [query, setQuery] = useState('')
@@ -34,26 +24,7 @@ export function App() {
 
   const deferredQuery = useDeferredValue(query)
 
-  // Keep the address shareable: ?date=YYYY-MM-DD for a past chart, nothing for today.
-  useEffect(() => {
-    const url = new URL(window.location.href)
-    if (date) url.searchParams.set('date', date)
-    else url.searchParams.delete('date')
-    window.history.replaceState(null, '', url)
-  }, [date])
-
-  // A date with no stored chart (a mistyped link) falls back to today instead of an error page.
-  useEffect(() => {
-    if (error && date) setDate(null)
-  }, [error, date])
-
-  // A past chart may hold repositories that were only later recognised as star-farmed.
-  const hidden = useMemo(
-    () => (date && data ? farmedIds([{ date: data.dataDate, excluded: data.excluded, repositories: data.repositories }]) : new Set<number>()),
-    [date, data]
-  )
-
-  const searchIndex = useMemo(() => (data?.repositories ?? []).filter(({ id }) => !hidden.has(id)).map((repository) => ({
+  const searchIndex = useMemo(() => (data?.repositories ?? []).map((repository) => ({
     repository,
     searchFields: [
       repository.fullName,
@@ -62,7 +33,7 @@ export function App() {
       repository.language ?? '',
       ...repository.topics
     ].map((value) => value.toLowerCase())
-  })), [data, hidden])
+  })), [data])
 
   const filteredRepositories = useMemo(() => {
     const normalizedQuery = deferredQuery.trim().toLowerCase()
@@ -107,21 +78,13 @@ export function App() {
         <HeroSummary document={data} />
         <section className="ranking-section" id="ranking" aria-labelledby="ranking-title">
           <div className="section-heading container">
-            <h2 id="ranking-title">
-              {date ? `${date} 排行` : view === 'today' ? '今日排行' : view === 'week' ? '7 日排行' : '30 日排行'}
-            </h2>
+            <h2 id="ranking-title">{view === 'today' ? '今日排行' : view === 'week' ? '7 日排行' : '30 日排行'}</h2>
             <p>
-              {date
-                ? '這是當日最後一次更新的榜單。'
-                : view === 'today'
-                  ? '排名來自 star 增長和開發活動。'
-                  : `按 ${view === 'week' ? 7 : 30} 日新增 stars 排名：絕對增長佔六成，相對期初規模的增幅佔四成。`}
-              {date && <button className="back-today" type="button" onClick={() => setDate(null)}>返回今日</button>}
+              {view === 'today'
+                ? '排名來自 star 增長和開發活動。'
+                : `按 ${view === 'week' ? 7 : 30} 日新增 stars 排名：絕對增長佔六成，相對期初規模的增幅佔四成。`}
             </p>
-            <div className="heading-controls">
-              {view === 'today' && <DateNav dates={dates} date={date} onDateChange={setDate} />}
-              {!date && <PeriodTabs view={view} onViewChange={setView} />}
-            </div>
+            <PeriodTabs view={view} onViewChange={setView} />
           </div>
           <FilterBar
             category={category}
@@ -132,7 +95,7 @@ export function App() {
             onQueryChange={setQuery}
             resultCount={view === 'today' ? filteredRepositories.length : filteredPeriod.length}
           />
-          <div className={switching ? 'container rankings-layout is-switching' : 'container rankings-layout'} aria-busy={switching}>
+          <div className="container rankings-layout">
             {view === 'today' ? (
               filteredRepositories.length > 0 ? (
                 <>
@@ -151,10 +114,7 @@ export function App() {
             ) : (
               <PageState type="empty" />
             )}
-            {view === 'today' && !date && <ExcludedNote excluded={data.excluded ?? []} />}
-            {date && hidden.size > 0 && (
-              <p className="period-note">這一日有 {hidden.size} 個項目因疑似刷星而隱藏。</p>
-            )}
+            {view === 'today' && <ExcludedNote excluded={data.excluded ?? []} />}
           </div>
         </section>
         <Methodology status={data.status} historyDays={data.stats.historyDays} />
