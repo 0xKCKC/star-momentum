@@ -87,3 +87,11 @@ export async function loadJsonFile<T>(root: string, ...path: string[]): Promise<
 export async function saveJsonFile(root: string, value: unknown, ...path: string[]): Promise<void> {
   await writeJsonAtomic(join(root, ...path), value)
 }
+
+/** Writes the list of dates that have a stored chart, for the archive navigation on the site. */
+export async function saveHistoryDates(root: string): Promise<string[]> {
+  const names = await readdir(join(root, 'public', 'data', 'history'))
+  const dates = names.filter((name) => /^\d{4}-\d{2}-\d{2}\.json$/.test(name)).map((name) => name.slice(0, 10)).sort()
+  await writeJsonAtomic(join(root, 'public', 'data', 'dates.json'), dates)
+  return dates
+}
