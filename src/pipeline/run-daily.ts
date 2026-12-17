@@ -20,7 +20,7 @@ import { buildMarkdownReport } from './report'
 import { applyStarAudit, auditTopStargazers } from './star-audit'
 import { excludeStarFarmed, farmedIds } from './star-exclusion'
 import { buildPeriodRanking } from './period-rankings'
-import { countSnapshots, loadCurrentRanking, loadJsonFile, loadSnapshotHistory, saveDailyOutputs, saveJsonFile, savePeriodRanking } from './storage'
+import { countSnapshots, loadCurrentRanking, loadJsonFile, loadSnapshotHistory, saveDailyOutputs, saveHistoryDates, saveJsonFile, savePeriodRanking } from './storage'
 
 async function run(): Promise<void> {
   const root = resolve(process.cwd())
@@ -178,6 +178,7 @@ async function run(): Promise<void> {
   }
 
   await saveDailyOutputs(root, document, snapshot, buildMarkdownReport(document))
+  await saveHistoryDates(root)
   if (!useFixtures) {
     await writeFile(join(root, 'public', 'data', 'feed.xml'), buildFeed(document, await loadFeedDays(root, dataDate)), 'utf8')
     const periodSnapshots = await loadSnapshotHistory(root, dataDate, 40)
