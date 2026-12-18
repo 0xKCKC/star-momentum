@@ -1,13 +1,13 @@
 // @vitest-environment node
 import { TypeSafeClient } from '@typesafe-ai/sdk'
 import { describe, expect, it } from 'vitest'
-import { addEaseLabels, easeFromAnswers, setupExcerpt } from './jev-ease'
+import { addEaseLabels, easeFromAnswers, flagsFromAnswers, setupExcerpt } from './jev-ease'
 import { rankedRepository } from './test-repository'
 
 const now = new Date('2026-11-06T08:00:00Z')
 const readme = '# Tool\nA desktop app that cleans up your TV.\n## Features\nMany.\n## Download\nGet the installer from Releases.\n## Build\nnpm run build'
 
-function clientChoosing(level: string, clickOnly = 0.9) {
+function clientChoosing(level: string, clickOnly = 0.9, noSource = 0.05, promo = 0.05) {
   const states: unknown[] = []
   const client = new TypeSafeClient({
     apiKey: 'test-key',
@@ -21,7 +21,9 @@ function clientChoosing(level: string, clickOnly = 0.9) {
         usage: { input_tokens: 100, output_tokens: 1 },
         answers: {
           ease: { type: 'choice', choice: level, confidence: 0.8, probabilities: { [level]: 0.8 } },
-          clickOnly: { type: 'noul', noul: clickOnly }
+          clickOnly: { type: 'noul', noul: clickOnly },
+          noSource: { type: 'noul', noul: noSource },
+          promo: { type: 'noul', noul: promo }
         }
       }), { status: 200, headers: { 'content-type': 'application/json' } })
     }
@@ -48,6 +50,15 @@ describe('easeFromAnswers', () => {
   })
 })
 
+describe('flagsFromAnswers', () => {
+  it('flags a missing source only when GitHub found no code either', () => {
+    const noCode = { ...rankedRepository(1, 'Teaser'), language: null }
+    expect(flagsFromAnswers(noCode, 0.9, 0.1)).toEqual(['noSource'])
+    expect(flagsFromAnswers(rankedRepository(1, 'Has code'), 0.9, 0.1)).toEqual([])
+    expect(flagsFromAnswers(rankedRepository(1, 'Course funnel'), 0.1, 0.8)).toEqual(['promo'])
+  })
+})
+
 describe('addEaseLabels', () => {
   it('labels repositories with a README and skips those without one', async () => {
     const { client, states } = clientChoosing('ready')
@@ -58,7 +69,7 @@ describe('addEaseLabels', () => {
       now
     })
 
-    expect(labelled.research.ease).toEqual({ level: 'ready', judgedAt: now.toISOString(), version: 2 })
+    expect(labelled.research.ease).toEqual({ level: 'ready', judgedAt: now.toISOString(), version: 3 })
     expect(skipped.research.ease).toBeUndefined()
     expect(JSON.stringify(states[0])).toContain('Get the installer from Releases.')
   })
@@ -67,7 +78,7 @@ describe('addEaseLabels', () => {
     const { client, states } = clientChoosing('code')
     const earlier = {
       ...rankedRepository(1, 'Same'),
-      research: { ...rankedRepository(1, 'Same').research, ease: { level: 'cli' as const, judgedAt: '2026-11-05T08:00:00Z', version: 2 } }
+      research: { ...rankedRepository(1, 'Same').research, ease: { level: 'cli' as const, judgedAt: '2026-11-05T08:00:00Z', version: 3 } }
     }
     const [result] = await addEaseLabels([rankedRepository(1, 'Same')], {
       client, readmes: new Map([[1, readme]]), now, previous: [earlier]
@@ -87,6 +98,20 @@ describe('addEaseLabels', () => {
     })
     expect(result.research.ease?.level).toBe('cli')
     expect(states).toHaveLength(1)
+  })
+
+  it('adds README warnings after existing risks, with their cautions in the same order', async () => {
+    const { client } = clientChoosing('reading', 0.1, 0.1, 0.9)
+    const repository = {
+      ...rankedRepository(1, 'Trading course'),
+      research: { ...rankedRepository(1, '').research, risks: ['crypto' as const], cautions: ['crypto caution', 'general caution'] }
+    }
+    const [result] = await addEaseLabels([repository], { client, readmes: new Map([[1, readme]]), now })
+    expect(result.research.risks).toEqual(['crypto', 'promo'])
+    expect(result.research.cautions[0]).toBe('crypto caution')
+    expect(result.research.cautions[1]).toContain('推廣')
+    expect(result.research.cautions[2]).toBe('general caution')
+    expect(result.research.ease?.flags).toEqual(['promo'])
   })
 
   it('ignores an unknown choice and skips without a key', async () => {

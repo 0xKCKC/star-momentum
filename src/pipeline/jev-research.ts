@@ -62,7 +62,7 @@ const alsoQuestions = Object.fromEntries(secondaryCategories.map((category) => [
 // One self-contained yes/no question per risk, asked in the same request as the categories.
 // Star inflation comes from the stargazer audit and the publisher check from the owner's
 // profile, not from Jev.
-type JevRiskFlag = Exclude<RiskFlag, 'starInflation' | 'newPublisherBinary'>
+type JevRiskFlag = Exclude<RiskFlag, 'starInflation' | 'newPublisherBinary' | 'noSource' | 'promo'>
 
 const riskQuestions: Record<JevRiskFlag, NoulQuestion> = {
   piracy: noul(
