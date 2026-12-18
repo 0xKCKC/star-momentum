@@ -1,6 +1,7 @@
 import { readFile, readdir } from 'node:fs/promises'
 import { join } from 'node:path'
-import { categoryLabels, riskLabels, type RankedRepository, type RankingDocument } from '../domain/repository'
+import { categoryLabels, easeLabels, riskLabels, type RankedRepository, type RankingDocument } from '../domain/repository'
+import { polishChinese } from '../domain/zh-style'
 import { farmedIds } from './star-exclusion'
 
 // Atom feed of repositories entering the chart for the first time, so a feed reader can follow
@@ -14,6 +15,21 @@ interface FeedDay {
   date: string
   generatedAt: string
   repositories: RankedRepository[]
+}
+
+const CATEGORY_SCHEME = `${SITE_URL}#category`
+const EASE_SCHEME = `${SITE_URL}#ease`
+const RISK_SCHEME = `${SITE_URL}#risk`
+
+/** Atom categories, so feed readers can filter or mute by field, ease of use or risk. */
+export function feedCategories(repository: RankedRepository): string[] {
+  const category = (scheme: string, term: string, label: string) =>
+    `    <category scheme="${escapeXml(scheme)}" term="${escapeXml(term)}" label="${escapeXml(label)}" />`
+  return [
+    ...repository.categories.map((item) => category(CATEGORY_SCHEME, item, categoryLabels[item])),
+    ...(repository.research.ease ? [category(EASE_SCHEME, repository.research.ease.level, easeLabels[repository.research.ease.level])] : []),
+    ...(repository.research.risks ?? []).map((risk) => category(RISK_SCHEME, risk, riskLabels[risk]))
+  ]
 }
 
 function escapeXml(value: string): string {
@@ -61,8 +77,8 @@ export function buildFeed(document: RankingDocument, earlierDays: FeedDay[]): st
       if (farmed.has(repository.id)) continue
       if (entries.length >= MAX_ENTRIES) continue
       const growth = repository.signals.stars24h === null ? '' : `，24 小時 +${repository.signals.stars24h} stars`
-      const categories = repository.categories.map((category) => categoryLabels[category]).join('、')
-      const text = repository.research.introduction?.text || repository.description || repository.research.summary
+      const introduction = repository.research.introduction?.text
+      const text = introduction ? polishChinese(introduction) : repository.description || repository.research.summary
       const risks = repository.research.risks?.length
         ? `⚠ ${repository.research.risks.map((risk) => riskLabels[risk]).join('、')}。`
         : ''
@@ -72,7 +88,8 @@ export function buildFeed(document: RankingDocument, earlierDays: FeedDay[]): st
         `    <title>${escapeXml(`${repository.fullName} 新上榜（第 ${repository.rank} 名）`)}</title>`,
         `    <link href="${escapeXml(repository.url)}" />`,
         `    <updated>${escapeXml(day.generatedAt)}</updated>`,
-        `    <summary>${escapeXml(`${risks}${text}（${categories}，${repository.stars} stars${growth}）`)}</summary>`,
+        ...feedCategories(repository),
+        `    <summary>${escapeXml(`${risks}${text}（${repository.stars} stars${growth}）`)}</summary>`,
         '  </entry>'
       ].join('\n'))
     }

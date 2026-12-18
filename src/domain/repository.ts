@@ -151,6 +151,8 @@ export interface RepositoryEase {
   judgedAt: string
   /** Question version the label was judged with; older versions are judged again. */
   version?: number
+  /** README warnings judged in the same request. */
+  flags?: ReadmeFlag[]
 }
 
 export interface TrendSummary {
@@ -260,7 +262,10 @@ export const categoryLabels: Record<RepositoryCategory, string> = {
 
 export const repositoryCategories = Object.keys(categoryLabels) as RepositoryCategory[]
 
-export type RiskFlag = 'piracy' | 'leaked' | 'adult' | 'crypto' | 'serviceAbuse' | 'misuse' | 'starInflation' | 'newPublisherBinary'
+export type RiskFlag = 'piracy' | 'leaked' | 'adult' | 'crypto' | 'serviceAbuse' | 'misuse' | 'starInflation' | 'newPublisherBinary' | 'noSource' | 'promo'
+
+/** Warnings judged by Jev from the README in the same request as the ease label. */
+export type ReadmeFlag = Extract<RiskFlag, 'noSource' | 'promo'>
 
 export interface StarAudit {
   sampled: number
@@ -304,7 +309,9 @@ export const riskLabels: Record<RiskFlag, string> = {
   serviceAbuse: '繞過付費服務',
   misuse: '可被濫用',
   starInflation: '疑似刷星',
-  newPublisherBinary: '新帳戶執行檔'
+  newPublisherBinary: '新帳戶執行檔',
+  noSource: '未見原始碼',
+  promo: '推廣性質'
 }
 
 export const riskCautions: Record<RiskFlag, string> = {
@@ -315,5 +322,7 @@ export const riskCautions: Record<RiskFlag, string> = {
   serviceAbuse: '可能透過共用帳號、逆向 API 等方式繞過付費服務，或會違反服務條款並導致封號。',
   misuse: '可能是惡意程式、攻擊工具或侵犯他人私隱的工具，只應在獲授權的情況下研究使用。',
   starInflation: '近期加星帳戶中有不少資料空白的新帳戶，可能有刷星。',
-  newPublisherBinary: '發佈帳戶在項目建立前不久才註冊，而項目提供可直接下載執行的程式。這是惡意軟件常見的模式，下載前請核實來源。'
+  newPublisherBinary: '發佈帳戶在項目建立前不久才註冊，而項目提供可直接下載執行的程式。這是惡意軟件常見的模式，下載前請核實來源。',
+  noSource: '倉庫暫時只有說明、公告或下載檔，未見實際原始碼，可能仍在預熱階段，熱度未必反映可用程度。',
+  promo: '內容主要用作推廣課程、付費產品、社群或推薦連結，本身的工具或資料價值有限。'
 }
