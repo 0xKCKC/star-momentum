@@ -91,7 +91,13 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public/data data reports
           git diff --cached --quiet || git commit -m "data: update daily ranking"
-          git push
+          # A code change merged while this run was working makes a plain push fail. Only this
+          # job writes the data files, so replaying the data commit on top is safe.
+          for attempt in 1 2 3; do
+            git push && exit 0
+            git pull --rebase origin main
+          done
+          exit 1
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v6
