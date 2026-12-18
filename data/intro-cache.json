@@ -17,7 +17,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1024554267": {
     "description": "The agent that grows with you",
@@ -28,6 +28,16 @@
       "version": 3
     },
     "lastSeen": "2026-12-16T08:07:00.438Z"
+  },
+  "1073224795": {
+    "description": "An agentic skills framework & software development methodology that works.",
+    "introduction": {
+      "text": "Superpowers 是一套為 coding agent 而設的軟件開發方法論，由可組合的 skill 自動觸發流程。先以 brainstorming 釐清意圖，制定實作計劃後以 subagent 逐項執行與審查，並強制實行 TDD 及程式碼審查。",
+      "writtenAt": "2026-12-18T06:44:13.667Z",
+      "source": "deepseek",
+      "version": 3
+    },
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1086419061": {
     "description": "Hindsight: Agent Memory That Learns",
@@ -47,7 +57,17 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
+  },
+  "1162099055": {
+    "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+    "introduction": {
+      "text": "Taste Skill 是一套設計 skill，讓編程代理按你提供的簡介與素材選定版面、撰寫文案，再用瀏覽器檢查成品。它涵蓋 56 種網站與 20 種儀表板風格方向，並附有分析圖片、字體與影片的離線設計工具。本機檢查需 Node 22+ 及 Chrome、Edge 或 Chromium。",
+      "writtenAt": "2026-12-18T06:44:13.667Z",
+      "source": "deepseek",
+      "version": 3
+    },
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1164477708": {
     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
@@ -57,7 +77,17 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
+  },
+  "1172963839": {
+    "description": "OpenAI Plugins",
+    "introduction": {
+      "text": "openai/plugins 是 Codex 外掛範例合集，每個外掛須有 plugin.json 清單，並可附 skills、agents 等輔助檔案。預設市集 marketplace.json 指向 plugins 目錄，收錄 figma、notion、expo、netlify 等範例。",
+      "writtenAt": "2026-12-18T06:44:13.667Z",
+      "source": "deepseek",
+      "version": 3
+    },
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1177402105": {
     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
@@ -67,7 +97,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1183888342": {
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
@@ -77,7 +107,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1191052193": {
     "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
@@ -107,7 +137,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1211139949": {
     "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
@@ -127,7 +157,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1333065091": {
     "description": "DeepSeek Harness: Everything is a Plugin.",
@@ -177,17 +207,17 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1409045630": {
     "description": "A fast, native Microsoft Teams chat client.",
     "introduction": {
-      "text": "Rusty Teams 是以 Rust 編寫的 Microsoft Teams 原生桌面客戶端，可跨 Windows、Linux 與 macOS 運行。它藉隱藏網頁登入並重用 Teams 的權杖呼叫 API，介面即時讀取本機 SQLite 快取，再經 Trouter 實時同步，涵蓋聊天、頻道、日曆及本地全文搜尋。項目屬非官方，所用網頁 API 隨時可能變動，通話功能仍不穩定。",
+      "text": "Rusty Teams 是以 Rust 編寫的 Microsoft Teams 原生桌面客戶端，可跨 Windows、Linux 與 macOS 運行。它藉隱藏網頁登入並重用 Teams 的權杖呼叫 API，介面即時讀取本機 SQLite 快取，再經 Trouter 即時同步，涵蓋聊天、頻道、日曆及本地全文搜尋。項目屬非官方，所用網頁 API 隨時可能變動，通話功能仍不穩定。",
       "writtenAt": "2026-12-17T00:01:05.671Z",
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1410961834": {
     "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
@@ -197,7 +227,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1413906275": {
     "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
@@ -207,7 +237,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-16T16:01:18.998Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1428347546": {
     "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA - style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
@@ -217,17 +247,17 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1451803034": {
     "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
     "introduction": {
-      "text": "unslop-anything 是一個供編碼代理使用的技能，可在手機應用程式、網頁應用程式及網站中找出並修正帶有 AI 生成痕跡的介面與體驗，優先處理用戶真正抱怨的問題。它內置 57 條規則，可直接讀取 SwiftUI、React Native 等程式碼，無需模型或網絡，並可用退出碼 2 配合 CI 把關；但它只能讀取程式碼，無法觀察應用程式實際運行，也不進行效能分析。",
+      "text": "unslop-anything 是一個供編碼代理使用的技能，可在手機應用程式、網頁應用程式及網站中找出並修正帶有 AI 生成痕跡的介面與體驗，優先處理用戶真正抱怨的問題。它內置 57 條規則，可直接讀取 SwiftUI、React Native 等程式碼，毋須模型或網絡，並可用退出碼 2 配合 CI 把關；但它只能讀取程式碼，無法觀察應用程式實際運行，也不進行效能分析。",
       "writtenAt": "2026-12-14T04:21:57.865Z",
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1455475201": {
     "description": "Clone your own voice on your own computer: speak any text in 70 languages and dub videos into another language in your voice. Fully local. Early version.",
@@ -327,7 +357,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1465096154": {
     "description": "",
@@ -339,6 +369,16 @@
     },
     "lastSeen": "2026-12-17T16:01:59.085Z"
   },
+  "1465531278": {
+    "description": "ply2d: zero-WebGL 2.5D pixel-art engine (6.9 KiB gzip), model importers, React components, engine adapters, and coding-agent skill.",
+    "introduction": {
+      "text": "ply2d 是零 WebGL 的 2.5D 像素引擎，在 2D canvas 上以 CPU 逐層掃描體素精靈堆疊，輸出假立體精靈。另附模型匯入器與 React、Godot 等轉接層，渲染器 gzip 僅 6.9 KiB，但不支援透視鏡頭等 3D 功能。",
+      "writtenAt": "2026-12-18T06:44:13.667Z",
+      "source": "deepseek",
+      "version": 3
+    },
+    "lastSeen": "2026-12-18T06:44:13.667Z"
+  },
   "1466635339": {
     "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
     "introduction": {
@@ -347,7 +387,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-14T04:26:33.662Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1467736489": {
     "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
@@ -367,17 +407,17 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1471167766": {
     "description": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
     "introduction": {
-      "text": "Unlimited-SVG 是基於 DeepSeek-OCR 的多模態模型，能把任意圖像重繪成結構化、可編輯的 SVG。它用 DeepEncoder 將 2048×2048 圖像壓縮成 1024 個視覺 token，並保留小字與細線等細節；解碼端採用混合專家架構，每個 token 僅激活約 0.5B 參數，使逾萬 token 的長序列生成仍可實時完成。推論須在 x86-64 Linux 上配合 uv、NVIDIA 驅動及支援 BF16 的 GPU 執行。",
+      "text": "Unlimited-SVG 是基於 DeepSeek-OCR 的多模態模型，能把任意圖像重繪成結構化、可編輯的 SVG。它用 DeepEncoder 將 2048×2048 圖像壓縮成 1024 個視覺 token，並保留小字與細線等細節；解碼端採用混合專家架構，每個 token 僅激活約 0.5B 參數，使逾萬 token 的長序列生成仍可即時完成。推論須在 x86-64 Linux 上配合 uv、NVIDIA 驅動及支援 BF16 的 GPU 執行。",
       "writtenAt": "2026-12-14T05:33:06.975Z",
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1471422729": {
     "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
@@ -387,7 +427,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1471593203": {
     "description": "Visual Studio Code, rebuilt in Rust",
@@ -397,7 +437,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1471654666": {
     "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows - with live port progress tracking built in.",
@@ -417,7 +457,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1474216799": {
     "description": "1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
@@ -437,7 +477,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1475466497": {
     "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
@@ -457,7 +497,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1480450111": {
     "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
@@ -467,17 +507,17 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-15T00:01:03.157Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1480643791": {
     "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
     "introduction": {
-      "text": "TailRemote 是開源遠端桌面主機，安裝在 macOS、Windows 或 Omarchy（Arch Linux、Hyprland）後，可經 Tailscale 或區域網絡點對點傳送畫面。它以自研純 C 的 WebRTC 引擎 TailRTC 取代 libwebrtc，支援硬件 HEVC 最高 120fps，主機安裝檔僅約 0.5 MB；檢視端用瀏覽器開啟連結或掃描 QR 碼即可，無須安裝應用程式。另備虛擬顯示器、遠端解鎖及 CLI，但目前只覆蓋上述平台，未支援 HDR 或遊戲控制器串流。",
+      "text": "TailRemote 是開源遠端桌面主機，安裝在 macOS、Windows 或 Omarchy（Arch Linux、Hyprland）後，可經 Tailscale 或區域網絡點對點傳送畫面。它以自研純 C 的 WebRTC 引擎 TailRTC 取代 libwebrtc，支援硬件 HEVC 最高 120fps，主機安裝檔僅約 0.5 MB；檢視端用瀏覽器開啟連結或掃描 QR 碼即可，毋須安裝應用程式。另備虛擬顯示器、遠端解鎖及 CLI，但目前只覆蓋上述平台，未支援 HDR 或遊戲控制器串流。",
       "writtenAt": "2026-12-15T00:01:03.157Z",
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1480724426": {
     "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
@@ -497,7 +537,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1481474922": {
     "description": "The Official Unofficial NVIDIA Windows Driver - 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
@@ -547,7 +587,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1485453993": {
     "description": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
@@ -577,17 +617,17 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1486230957": {
     "description": "VODKA - high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
     "introduction": {
-      "text": "VODKA是skuza開發、源自larp的Windows x64相容層，用以運行自備的Xbox Series遊戲，主打高幀率、VRAM穩定與簡易設定。它只支援NVIDIA RTX顯示卡，內建MFG-Unlocker可啟用DLSS Frame Generation。",
+      "text": "VODKA 是 skuza 開發、源自 larp 的 Windows x64 相容層，用以運行自備的 Xbox Series 遊戲，主打高幀率、VRAM 穩定與簡易設定。它只支援 NVIDIA RTX 顯示卡，內建 MFG-Unlocker 可啟用 DLSS Frame Generation。",
       "writtenAt": "2026-12-11T00:01:13.411Z",
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1486665636": {
     "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
@@ -602,12 +642,12 @@
   "1486826869": {
     "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
     "introduction": {
-      "text": "PixelPerch 是 Windows 11 的桌面增強工具，螢幕頂部有一個顯示時間的小膠囊，指向它便會展開，提供音樂控制、搜尋、剪貼板歷史、筆記、提醒、檔案暫存架及快速設定，並可選擇以玻璃 Dock 取代系統工作列，附即時視窗預覽。程式以 Rust 撰寫，單一安裝檔約 2MB，記憶體佔用低，無需帳戶且不追蹤，資料只留本機，玩遊戲或播放全螢幕影片時會自動隱藏。僅支援 Windows 11，轉換文件需另行安裝 Office 或 LibreOffice。",
+      "text": "PixelPerch 是 Windows 11 的桌面增強工具，螢幕頂部有一個顯示時間的小膠囊，指向它便會展開，提供音樂控制、搜尋、剪貼板歷史、筆記、提醒、檔案暫存架及快速設定，並可選擇以玻璃 Dock 取代系統工作列，附即時視窗預覽。程式以 Rust 撰寫，單一安裝檔約 2MB，記憶體佔用低，毋須帳戶且不追蹤，資料只留本機，玩遊戲或播放全螢幕影片時會自動隱藏。僅支援 Windows 11，轉換文件需另行安裝 Office 或 LibreOffice。",
       "writtenAt": "2026-12-12T00:01:02.844Z",
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1488346047": {
     "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
@@ -617,7 +657,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1488390077": {
     "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
@@ -627,7 +667,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1488556006": {
     "description": "",
@@ -662,12 +702,12 @@
   "1489890511": {
     "description": "Open an app. You're in iOS.",
     "introduction": {
-      "text": "iDroid 讓未經修改的 iOS 以普通應用程式形式在 Android 手機的 arm64 CPU 上原生運行，無需 root、刷機或 CPU 模擬。它以自家 ikernel 代替 Apple 的 XNU 內核，透過 seccomp 攔截系統呼叫，各 iOS 程序以 Linux 進程運行；圖形可經 Vulkan 硬件加速，並支援觸控、音效、網絡及安裝未加密的 .ipa。項目仍在開發階段，對裝置規格有要求，且不含 Apple 軟件，固件於設定時從 Apple 伺服器下載。",
+      "text": "iDroid 讓未經修改的 iOS 以普通應用程式形式在 Android 手機的 arm64 CPU 上原生運行，毋須 root、刷機或 CPU 模擬。它以自家 ikernel 代替 Apple 的 XNU 內核，透過 seccomp 攔截系統呼叫，各 iOS 程序以 Linux 進程運行；圖形可經 Vulkan 硬件加速，並支援觸控、音效、網絡及安裝未加密的 .ipa。項目仍在開發階段，對裝置規格有要求，且不含 Apple 軟件，固件於設定時從 Apple 伺服器下載。",
       "writtenAt": "2026-12-13T16:00:53.081Z",
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1490085785": {
     "description": "把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班",
@@ -697,7 +737,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1490952445": {
     "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
@@ -707,7 +747,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1491482026": {
     "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
@@ -727,7 +767,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1492178819": {
     "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
@@ -737,7 +777,17 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
+  },
+  "1492299338": {
+    "description": "Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.",
+    "introduction": {
+      "text": "awesome-muse-prompts 是一個開源精選合集，收錄 Muse Video 與 Muse Image 的 AI 提示詞，按時尚特寫、自拍 Vlog、復古、轉場換裝、電影敘事、舞蹈、紀錄片及東方美學等 9 個主題分類。每條提示詞附封面縮圖，可到網站觀看高清成品，並一鍵啟動生成。",
+      "writtenAt": "2026-12-18T06:44:13.667Z",
+      "source": "deepseek",
+      "version": 3
+    },
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1492916537": {
     "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
@@ -767,7 +817,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1493205784": {
     "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
@@ -837,7 +887,7 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1495844566": {
     "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
@@ -869,6 +919,16 @@
     },
     "lastSeen": "2026-12-18T00:01:05.296Z"
   },
+  "1496612577": {
+    "description": "🎬 Open-source Higgsfield & LibTV alternative - 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+    "introduction": {
+      "text": "OpenTV 是開源的本地優先工具，可製作短劇與動態漫畫；透過 MCP 連接本地 coding agent，驅動劇本拆解、關鍵格、對嘴與 FFmpeg 輸出。內置 210+ 個可改編模板，桌面版支援 macOS、Windows 及 Linux，部分功能仍在開發中。",
+      "writtenAt": "2026-12-18T06:44:13.667Z",
+      "source": "deepseek",
+      "version": 3
+    },
+    "lastSeen": "2026-12-18T06:44:13.667Z"
+  },
   "1496974666": {
     "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
     "introduction": {
@@ -877,17 +937,27 @@
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1497050842": {
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "introduction": {
-      "text": "Freefall 是 macOS 的語音與螢幕代理，可配合 OpenAI、Anthropic、Gemini 或本機模型運作。它持續傳送畫面變化與語音，邊聽邊規劃並逐行執行指令，簡單指令無需模型即可完成。需 macOS 14 或以上，Live 模式仍屬預覽。",
+      "text": "Freefall 是 macOS 的語音與螢幕代理，可配合 OpenAI、Anthropic、Gemini 或本機模型運作。它持續傳送畫面變化與語音，邊聽邊規劃並逐行執行指令，簡單指令毋須模型即可完成。需 macOS 14 或以上，Live 模式仍屬預覽。",
       "writtenAt": "2026-12-15T16:01:10.640Z",
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
+  },
+  "1497571407": {
+    "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+    "introduction": {
+      "text": "DeskDive 是開源的桌面操控代理，以 Rust 編譯成約 17 MB 的單一執行檔，毋須 Electron 或 Chromium。它在本地完成螢幕擷取與點擊，1080p 擷取低於 6 毫秒，可接入 DeepSeek、Gemini Live、Ollama 或任何 OpenAI 相容模型，並透過 stdio MCP 讓 Claude Code、Cursor 等代理操作桌面。另設實體滑鼠接管、連按兩次 Escape 停止及本機 Confirm 確認，配合 Ollama 與本地 Whisper 可完全離線運作。",
+      "writtenAt": "2026-12-18T06:44:13.667Z",
+      "source": "deepseek",
+      "version": 3
+    },
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1497743556": {
     "description": "Here is it what you need.",
@@ -898,6 +968,26 @@
       "version": 3
     },
     "lastSeen": "2026-12-16T16:01:18.998Z"
+  },
+  "1498030094": {
+    "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "introduction": {
+      "text": "Humanoit 是開源的瀏覽器 3D 角色編輯器，將身體與臉部雕塑、髮束梳理、2D 紙樣服裝設計、布料模擬及動畫整合於同一介面。須在桌面版 Chrome 或 Edge 運行，即使建立首個角色也須安裝 Humanoit Companion，在本機準備角色檔案及執行布料模擬等工具。",
+      "writtenAt": "2026-12-18T06:44:13.667Z",
+      "source": "deepseek",
+      "version": 3
+    },
+    "lastSeen": "2026-12-18T06:44:13.667Z"
+  },
+  "1498891528": {
+    "description": "【Mac外区伴侣 / MacOverseas】原生 macOS 跨区 Apple 生态体检与解锁启动台（Liquid Glass · 简体中文 / 日本語）",
+    "introduction": {
+      "text": "MacOverseas 是原生 macOS 工具，免密碼只讀體檢本機區碼與網絡出口純淨度，一鍵切換海外定位以解鎖 Apple News、國際版地圖等，多數毋須關閉 SIP。國行解鎖 Apple 智能與 ChatGPT 擴展僅限 Apple Silicon，須放開第三方內核擴展，並提供簡體中文與日本語介面。",
+      "writtenAt": "2026-12-18T06:44:13.667Z",
+      "source": "deepseek",
+      "version": 3
+    },
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1499238862": {
     "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
@@ -912,12 +1002,12 @@
   "1499319429": {
     "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
     "introduction": {
-      "text": "SirilLM/siri-llm 是一套可配合 Surge、Loon、Quantumult X、Stash 及 Shadowrocket 使用的代理腳本，把 Siri 的通用問答與畫圖改由自選大模型處理，無須服務器。它支援 Grok、Claude、GPT、Gemini、DeepSeek 及 OpenAI 兼容中轉，寫作工具的撰寫和視覺智能也可接管，各項可獨立開關，部分模型支援聯網搜索並附來源，或依相片改圖。使用前須開啟 MITM 並信任證書，Stash 版本未經真機測試。",
+      "text": "SirilLM/siri-llm 是一套可配合 Surge、Loon、Quantumult X、Stash 及 Shadowrocket 使用的代理腳本，把 Siri 的通用問答與畫圖改由自選大模型處理，毋須伺服器。它支援 Grok、Claude、GPT、Gemini、DeepSeek 及 OpenAI 兼容中轉，寫作工具的撰寫和視覺智能也可接管，各項可獨立開關，部分模型支援聯網搜尋並附來源，或依相片改圖。使用前須開啟 MITM 並信任證書，Stash 版本未經真機測試。",
       "writtenAt": "2026-12-17T16:01:59.085Z",
       "source": "deepseek",
       "version": 3
     },
-    "lastSeen": "2026-12-18T00:01:05.296Z"
+    "lastSeen": "2026-12-18T06:44:13.667Z"
   },
   "1499845223": {
     "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
