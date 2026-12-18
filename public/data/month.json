@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T06:44:13.667Z",
+  "generatedAt": "2026-12-18T08:01:05.685Z",
   "dataDate": "2026-12-18",
   "period": "month",
-  "candidateCount": 734,
+  "candidateCount": 737,
   "repositories": [
     {
       "rank": 1,
@@ -25,14 +25,14 @@
         "rust",
         "step"
       ],
-      "stars": 31587,
-      "forks": 2415,
+      "stars": 31652,
+      "forks": 2421,
       "categories": [
         "creative",
         "ai"
       ],
-      "gain": 31587,
-      "daysCovered": 15.5,
+      "gain": 31652,
+      "daysCovered": 15.6,
       "startStars": 0,
       "todayRank": 9,
       "introduction": "Sculta 是以純 Rust 編寫的無介面多面體建模引擎（headless），供 AI agent 透過 CLI、WASM 或 MCP server 驅動，體積約 1.7 MB。它以宣告式 Sculta-Pipe 語言配合語意選擇器建模，內建嚴格流形布林運算與零 GPU 渲染，可輸出 STEP、GLB 等格式。"
@@ -67,13 +67,13 @@
         "voice-control",
         "windows"
       ],
-      "stars": 27241,
-      "forks": 4793,
+      "stars": 27536,
+      "forks": 4837,
       "categories": [
         "ai",
         "desktop"
       ],
-      "gain": 27241,
+      "gain": 27536,
       "daysCovered": 3.3,
       "startStars": 0,
       "todayRank": 2,
@@ -94,13 +94,13 @@
         "ios",
         "ios-on-android"
       ],
-      "stars": 15755,
-      "forks": 1787,
+      "stars": 15804,
+      "forks": 1792,
       "categories": [
         "mobile"
       ],
-      "gain": 15755,
-      "daysCovered": 8.7,
+      "gain": 15804,
+      "daysCovered": 8.8,
       "startStars": 0,
       "todayRank": 1,
       "introduction": "iDroid 讓未經修改的 iOS 以普通應用程式形式在 Android 手機的 arm64 CPU 上原生運行，毋須 root、刷機或 CPU 模擬。它以自家 ikernel 代替 Apple 的 XNU 內核，透過 seccomp 攔截系統呼叫，各 iOS 程序以 Linux 進程運行；圖形可經 Vulkan 硬件加速，並支援觸控、音效、網絡及安裝未加密的 .ipa。項目仍在開發階段，對裝置規格有要求，且不含 Apple 軟件，固件於設定時從 Apple 伺服器下載。"
@@ -116,14 +116,14 @@
       "language": "HLSL",
       "license": "GPL-3.0",
       "topics": [],
-      "stars": 13476,
-      "forks": 1582,
+      "stars": 13522,
+      "forks": 1591,
       "categories": [
         "games",
         "desktop"
       ],
-      "gain": 13476,
-      "daysCovered": 11.4,
+      "gain": 13522,
+      "daysCovered": 11.5,
       "startStars": 0,
       "todayRank": 4,
       "introduction": "VODKA 是 skuza 開發、源自 larp 的 Windows x64 相容層，用以運行自備的 Xbox Series 遊戲，主打高幀率、VRAM 穩定與簡易設定。它只支援 NVIDIA RTX 顯示卡，內建 MFG-Unlocker 可啟用 DLSS Frame Generation。"
@@ -139,13 +139,13 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [],
-      "stars": 12958,
-      "forks": 764,
+      "stars": 13009,
+      "forks": 766,
       "categories": [
         "devtools",
         "desktop"
       ],
-      "gain": 12958,
+      "gain": 13009,
       "daysCovered": 22.9,
       "startStars": 0,
       "todayRank": 3,
@@ -176,14 +176,14 @@
         "webrtc",
         "windows"
       ],
-      "stars": 10541,
-      "forks": 890,
+      "stars": 10629,
+      "forks": 896,
       "categories": [
         "desktop",
         "infra"
       ],
-      "gain": 10541,
-      "daysCovered": 15.8,
+      "gain": 10629,
+      "daysCovered": 15.9,
       "startStars": 0,
       "todayRank": 8,
       "introduction": "TailRemote 是開源遠端桌面主機，安裝在 macOS、Windows 或 Omarchy（Arch Linux、Hyprland）後，可經 Tailscale 或區域網絡點對點傳送畫面。它以自研純 C 的 WebRTC 引擎 TailRTC 取代 libwebrtc，支援硬件 HEVC 最高 120fps，主機安裝檔僅約 0.5 MB；檢視端用瀏覽器開啟連結或掃描 QR 碼即可，毋須安裝應用程式。另備虛擬顯示器、遠端解鎖及 CLI，但目前只覆蓋上述平台，未支援 HDR 或遊戲控制器串流。"
@@ -214,13 +214,13 @@
         "privacy-tools",
         "python"
       ],
-      "stars": 10518,
-      "forks": 766,
+      "stars": 10528,
+      "forks": 768,
       "categories": [
         "security"
       ],
-      "gain": 10518,
-      "daysCovered": 21.5,
+      "gain": 10528,
+      "daysCovered": 21.6,
       "startStars": 0,
       "todayRank": 10,
       "introduction": "f*ck_data_brokers.py 是免費、無依賴的單一 Python 檔案，向數據中介商發出刪除及退出要求。它依用戶所在地法例撰寫法律函件，經電郵信箱發送，並解讀回覆及跟進未回覆者，兼作 MCP 伺服器供 AI 助理操作；須有 Python 3.8 或以上及電郵地址。"
@@ -245,15 +245,15 @@
         "rust",
         "vulkan"
       ],
-      "stars": 9367,
-      "forks": 1174,
+      "stars": 9377,
+      "forks": 1175,
       "categories": [
         "desktop"
       ],
-      "gain": 9367,
-      "daysCovered": 20.4,
+      "gain": 9377,
+      "daysCovered": 20.5,
       "startStars": 0,
-      "todayRank": 22,
+      "todayRank": 23,
       "introduction": "nvdriver 是開放原始碼的 Rust Linux 核心驅動，以 clean-room 方式開發，旨在取代 NVIDIA 專有核心驅動。它兼容未修改的 CUDA、NVML、Vulkan、OpenGL 與 DRM/KMS，涵蓋 Maxwell 至 Blackwell，僅限 Linux。"
     },
     {
@@ -282,16 +282,16 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 8875,
+      "stars": 8880,
       "forks": 1329,
       "categories": [
         "ai",
         "desktop"
       ],
-      "gain": 8875,
+      "gain": 8880,
       "daysCovered": 23,
       "startStars": 0,
-      "todayRank": 39,
+      "todayRank": 42,
       "introduction": "llm.asm 是以純 x86-64 匯編及手寫 Ampere SASS 寫成的裸機 AI 作業系統兼 GPU 推理引擎。它不經 Linux、CUDA、驅動或 libc，由 UEFI 直接啟動，在單張 RTX 3090 的 22GB 顯存上運行 Qwen4-35B-A3B（64K 上下文），並內置 Tiny C 編譯器，可即時編譯及熱載入 Ring-0 應用；裸機 GPU 部分目前對應 RTX 30 系 Ampere。"
     },
     {
@@ -316,16 +316,16 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 8262,
-      "forks": 793,
+      "stars": 8282,
+      "forks": 796,
       "categories": [
         "ai",
         "games"
       ],
-      "gain": 8262,
+      "gain": 8282,
       "daysCovered": 12.1,
       "startStars": 0,
-      "todayRank": 21,
+      "todayRank": 20,
       "introduction": "Game-Anything 是把學習主題轉化為互動瀏覽器遊戲的開源工具。用戶在 AI 編碼助手中描述學習目標，系統便生成以遊戲規則承載知識的遊戲，玩家透過決策、即時回饋與重玩掌握概念，並可經 ga harness 驗證後發佈至 GameHub。每款遊戲同時是 AI agent 的訓練環境，AGX 平台則讓 agent 參與對戰；使用前須安裝 Node 與 Python。"
     },
     {
@@ -339,13 +339,13 @@
       "language": "C++",
       "license": "Apache-2.0",
       "topics": [],
-      "stars": 7767,
+      "stars": 7783,
       "forks": 501,
       "categories": [
         "desktop"
       ],
-      "gain": 7767,
-      "daysCovered": 15.9,
+      "gain": 7783,
+      "daysCovered": 16,
       "startStars": 0,
       "todayRank": 38,
       "introduction": "WSM 讓 macOS 應用程式以獨立視窗在 Windows 桌面運行，做法類似 WSL。它會準備並啟動 macOS 執行環境，支援安裝 .dmg、.pkg 及 .app，並提供工作列整合、捷徑與剪貼簿共享。目前仍在開發階段，macOS 27 支援屬實驗性質。"
@@ -382,14 +382,14 @@
         "verification",
         "windsurf"
       ],
-      "stars": 7714,
-      "forks": 551,
+      "stars": 7726,
+      "forks": 552,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 7714,
-      "daysCovered": 24.8,
+      "gain": 7726,
+      "daysCovered": 24.9,
       "startStars": 0,
       "todayRank": 29,
       "introduction": "100x-engineer-skill 是開源技能，供 Claude Code、Cursor 等能載入 SKILL.md 的編碼代理使用。它把工作拆成小區塊，逐塊寫下狀態、前置與後置條件、不變量等性質，建立模型窮舉檢查，再核對區塊交接，並由第二個模型審查程式碼與截圖。驗證紀錄存於倉庫的 verify/ledger.tsv，程式碼一改動即失效，須重新核對；每次執行動輒數小時，不適合單行修正的小事。"
@@ -419,13 +419,13 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 7608,
-      "forks": 796,
+      "stars": 7662,
+      "forks": 803,
       "categories": [
         "ai",
         "infra"
       ],
-      "gain": 7608,
+      "gain": 7662,
       "daysCovered": 7.6,
       "startStars": 0,
       "todayRank": 5,
@@ -463,14 +463,14 @@
         "vibe-coding",
         "wechat-minigame"
       ],
-      "stars": 7160,
-      "forks": 1065,
+      "stars": 7168,
+      "forks": 1067,
       "categories": [
         "ai",
         "games"
       ],
-      "gain": 7160,
-      "daysCovered": 22.8,
+      "gain": 7168,
+      "daysCovered": 22.9,
       "startStars": 0,
       "todayRank": null
     },
@@ -485,18 +485,41 @@
       "language": "C",
       "license": null,
       "topics": [],
-      "stars": 6665,
+      "stars": 6669,
       "forks": 404,
       "categories": [
         "desktop"
       ],
-      "gain": 6665,
+      "gain": 6669,
       "daysCovered": 27.9,
       "startStars": 0,
       "todayRank": null
     },
     {
       "rank": 16,
+      "id": 1471167766,
+      "fullName": "baidu/Unlimited-SVG",
+      "owner": "baidu",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/13245940?v=4",
+      "url": "https://github.com/baidu/Unlimited-SVG",
+      "description": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "stars": 5648,
+      "forks": 456,
+      "categories": [
+        "ai",
+        "creative"
+      ],
+      "gain": 5648,
+      "daysCovered": 23.2,
+      "startStars": 0,
+      "todayRank": 34,
+      "introduction": "Unlimited-SVG 是基於 DeepSeek-OCR 的多模態模型，能把任意圖像重繪成結構化、可編輯的 SVG。它用 DeepEncoder 將 2048×2048 圖像壓縮成 1024 個視覺 token，並保留小字與細線等細節；解碼端採用混合專家架構，每個 token 僅激活約 0.5B 參數，使逾萬 token 的長序列生成仍可即時完成。推論須在 x86-64 Linux 上配合 uv、NVIDIA 驅動及支援 BF16 的 GPU 執行。"
+    },
+    {
+      "rank": 17,
       "id": 1460834967,
       "fullName": "RMvdesi/obsidian-prism",
       "owner": "RMvdesi",
@@ -516,39 +539,16 @@
         "ui-theme",
         "webgl2"
       ],
-      "stars": 5864,
+      "stars": 5871,
       "forks": 278,
       "categories": [
         "devtools",
         "desktop"
       ],
-      "gain": 5645,
+      "gain": 5642,
       "daysCovered": 30,
       "startStars": 0,
       "todayRank": null
-    },
-    {
-      "rank": 17,
-      "id": 1471167766,
-      "fullName": "baidu/Unlimited-SVG",
-      "owner": "baidu",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/13245940?v=4",
-      "url": "https://github.com/baidu/Unlimited-SVG",
-      "description": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
-      "language": "Python",
-      "license": "MIT",
-      "topics": [],
-      "stars": 5643,
-      "forks": 455,
-      "categories": [
-        "ai",
-        "creative"
-      ],
-      "gain": 5643,
-      "daysCovered": 23.1,
-      "startStars": 0,
-      "todayRank": 32,
-      "introduction": "Unlimited-SVG 是基於 DeepSeek-OCR 的多模態模型，能把任意圖像重繪成結構化、可編輯的 SVG。它用 DeepEncoder 將 2048×2048 圖像壓縮成 1024 個視覺 token，並保留小字與細線等細節；解碼端採用混合專家架構，每個 token 僅激活約 0.5B 參數，使逾萬 token 的長序列生成仍可即時完成。推論須在 x86-64 Linux 上配合 uv、NVIDIA 驅動及支援 BF16 的 GPU 執行。"
     },
     {
       "rank": 18,
@@ -561,12 +561,12 @@
       "language": "Swift",
       "license": "AGPL-3.0",
       "topics": [],
-      "stars": 5589,
-      "forks": 1665,
+      "stars": 5591,
+      "forks": 1666,
       "categories": [
         "mobile"
       ],
-      "gain": 5589,
+      "gain": 5591,
       "daysCovered": 22.6,
       "startStars": 0,
       "todayRank": null
@@ -603,14 +603,14 @@
         "sqlite",
         "typescript"
       ],
-      "stars": 45391,
-      "forks": 16319,
+      "stars": 45461,
+      "forks": 16343,
       "categories": [
         "ai",
         "security"
       ],
-      "gain": 32885,
-      "daysCovered": 27.9,
+      "gain": 32955,
+      "daysCovered": 28,
       "startStars": 12506,
       "todayRank": 7,
       "introduction": "ARTEX 是一套自託管的自主滲透測試平台，規劃代理拆解目標，工作代理以真實工具執行測試，並將結果寫入互相連結的資產圖與探索圖。每項發現均綁定請求與回應證據，自主操作受範圍規則、人工審批及預算約束，並可連接 Anthropic、OpenAI 相容端點或本機 Ollama。"
@@ -647,14 +647,14 @@
         "voice-control",
         "windows"
       ],
-      "stars": 5077,
-      "forks": 710,
+      "stars": 5127,
+      "forks": 719,
       "categories": [
         "ai",
         "desktop"
       ],
-      "gain": 5077,
-      "daysCovered": 3.3,
+      "gain": 5127,
+      "daysCovered": 3.4,
       "startStars": 0,
       "todayRank": 6,
       "introduction": "Opensky 是開源的 AI 桌面代理，支援 macOS、Windows 及 Linux，可用語音或文字指令開啟應用程式、捲動畫面及輸入文字。用戶可自選模型與連線方式：經 Codex 使用 ChatGPT、以 Gemini Live 串流畫面，或配搭 Ollama 與 Whisper 離線運行，並可在執行動作前逐次審批。部分桌面環境僅屬實驗支援。"
@@ -670,13 +670,13 @@
       "language": "JavaScript",
       "license": "MIT",
       "topics": [],
-      "stars": 4840,
-      "forks": 475,
+      "stars": 4844,
+      "forks": 476,
       "categories": [
         "ai",
         "games"
       ],
-      "gain": 4840,
+      "gain": 4844,
       "daysCovered": 27.3,
       "startStars": 0,
       "todayRank": null
@@ -713,16 +713,16 @@
         "worktrees",
         "yc-backed"
       ],
-      "stars": 192803,
-      "forks": 12463,
+      "stars": 193030,
+      "forks": 12476,
       "categories": [
         "ai",
-        "desktop"
+        "devtools"
       ],
-      "gain": 64586,
-      "daysCovered": 29.9,
+      "gain": 64813,
+      "daysCovered": 30,
       "startStars": 128217,
-      "todayRank": 17,
+      "todayRank": 18,
       "introduction": "Orca 是一個開源的 agent IDE，讓你以自己的 Claude Code 或 Codex 帳戶運行多個 bot。你可以在 Slack、Linear、GitHub 或手機上分派任務，完成後在同一處審閱已測試的 pull request。它提供桌面、手機及遠端主機版本，可把對話在聊天介面與命令列之間切換，並以並行 worktree 隔離多個 agent 的工作；凡能在終端運行的 CLI agent 皆可使用，手機 app 則需與桌面端配對。"
     },
     {
@@ -747,7 +747,7 @@
         "other"
       ],
       "gain": 4712,
-      "daysCovered": 23.5,
+      "daysCovered": 23.6,
       "startStars": 0,
       "todayRank": null
     },
@@ -765,13 +765,13 @@
         "algorithmic-trading",
         "claude"
       ],
-      "stars": 4701,
-      "forks": 701,
+      "stars": 4705,
+      "forks": 702,
       "categories": [
         "ai"
       ],
-      "gain": 4701,
-      "daysCovered": 9.8,
+      "gain": 4705,
+      "daysCovered": 9.9,
       "startStars": 0,
       "todayRank": null
     },
@@ -797,14 +797,14 @@
         "whpx",
         "windows"
       ],
-      "stars": 4665,
-      "forks": 390,
+      "stars": 4670,
+      "forks": 391,
       "categories": [
         "desktop",
         "infra"
       ],
-      "gain": 4665,
-      "daysCovered": 19.8,
+      "gain": 4670,
+      "daysCovered": 19.9,
       "startStars": 0,
       "todayRank": null
     },
@@ -829,14 +829,14 @@
         "text-to-music",
         "vllm"
       ],
-      "stars": 4205,
-      "forks": 272,
+      "stars": 4278,
+      "forks": 274,
       "categories": [
         "ai",
         "creative"
       ],
-      "gain": 4205,
-      "daysCovered": 7.1,
+      "gain": 4278,
+      "daysCovered": 7.2,
       "startStars": 0,
       "todayRank": 11,
       "introduction": "ACE Music V1 Flash 是 ACE Music v1 專為本地推理訓練的版本，輸入文字描述及可選歌詞，即可在自己的電腦生成長達十分鐘、48 kHz 立體聲的完整歌曲。它把 Qwen3.5 2B 改造成 looped transformer，串連 DiT 與音頻解碼器，在生成同時串流播放，並可先以 ABC 記譜寫出旋律與和弦再作修改。支援 Apple silicon、NVIDIA、AMD 及 CPU，最低 8 GB 顯示卡；macOS 版本暫未經簽名。"
@@ -859,12 +859,12 @@
         "quant-interview",
         "quantitative-finance"
       ],
-      "stars": 4075,
+      "stars": 4076,
       "forks": 889,
       "categories": [
         "learning"
       ],
-      "gain": 4075,
+      "gain": 4076,
       "daysCovered": 8.4,
       "startStars": 0,
       "todayRank": null
@@ -880,13 +880,13 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [],
-      "stars": 4064,
+      "stars": 4065,
       "forks": 229,
       "categories": [
         "ai"
       ],
-      "gain": 4064,
-      "daysCovered": 16.3,
+      "gain": 4065,
+      "daysCovered": 16.4,
       "startStars": 0,
       "todayRank": null
     },
@@ -922,14 +922,14 @@
         "video-to-markdown",
         "windows"
       ],
-      "stars": 4051,
+      "stars": 4064,
       "forks": 4795,
       "categories": [
         "ai",
         "desktop"
       ],
-      "gain": 4051,
-      "daysCovered": 25.6,
+      "gain": 4064,
+      "daysCovered": 25.7,
       "startStars": 0,
       "todayRank": null
     },
@@ -965,16 +965,16 @@
         "xiaohongshu",
         "youtube"
       ],
-      "stars": 3862,
-      "forks": 358,
+      "stars": 3900,
+      "forks": 360,
       "categories": [
         "ai",
         "creative"
       ],
-      "gain": 3862,
+      "gain": 3900,
       "daysCovered": 29,
       "startStars": 0,
-      "todayRank": 18,
+      "todayRank": 21,
       "introduction": "Popost 是開源 Skill，可安裝到 Codex、Claude Code 等 20 多個 AI agent。貼上 10 多個平台的連結，agent 便按參考的風格、結構與節奏重製成影片或圖文，輸出可再編輯的 HTML 專案。免費使用，但需 Node.js、FFmpeg，生成模型另收費。"
     },
     {
@@ -1001,16 +1001,16 @@
         "x86sim",
         "xcode"
       ],
-      "stars": 3647,
+      "stars": 3649,
       "forks": 339,
       "categories": [
         "mobile",
         "devtools"
       ],
-      "gain": 3647,
+      "gain": 3649,
       "daysCovered": 9.8,
       "startStars": 0,
-      "todayRank": 44,
+      "todayRank": 46,
       "introduction": "simbox 是開源的 Apple 運算編排控制平面，透過 simbox.toml 統一 Linux 零虛擬機模擬器 x86Sim、macOS 虛擬機與團隊自有 Mac 後端，並提供政策與硬件來源路由、預檢診斷及跨後端 CLI，以 Python 3.12+ 執行。惟 Apple 授權限制 Xcode 與 SDK 只可在 Apple 硬件上使用，亦禁止在非 Apple 主機運行 macOS。"
     },
     {
@@ -1043,13 +1043,13 @@
         "webgl2",
         "zero-sdk"
       ],
-      "stars": 3619,
-      "forks": 412,
+      "stars": 3625,
+      "forks": 414,
       "categories": [
         "ai",
         "creative"
       ],
-      "gain": 3619,
+      "gain": 3625,
       "daysCovered": 8.8,
       "startStars": 0,
       "todayRank": null
@@ -1086,16 +1086,16 @@
         "ux",
         "vibe-coding"
       ],
-      "stars": 4521,
+      "stars": 4523,
       "forks": 405,
       "categories": [
         "ai",
         "mobile"
       ],
-      "gain": 3527,
+      "gain": 3523,
       "daysCovered": 30,
       "startStars": 0,
-      "todayRank": 33,
+      "todayRank": 35,
       "introduction": "unslop-anything 是一個供編碼代理使用的技能，可在手機應用程式、網頁應用程式及網站中找出並修正帶有 AI 生成痕跡的介面與體驗，優先處理用戶真正抱怨的問題。它內置 57 條規則，可直接讀取 SwiftUI、React Native 等程式碼，毋須模型或網絡，並可用退出碼 2 配合 CI 把關；但它只能讀取程式碼，無法觀察應用程式實際運行，也不進行效能分析。"
     },
     {
@@ -1130,19 +1130,40 @@
         "typing-cat",
         "windows"
       ],
-      "stars": 3499,
-      "forks": 442,
+      "stars": 3500,
+      "forks": 444,
       "categories": [
         "desktop",
         "ai"
       ],
-      "gain": 3499,
-      "daysCovered": 26.6,
+      "gain": 3500,
+      "daysCovered": 26.7,
       "startStars": 0,
       "todayRank": null
     },
     {
       "rank": 35,
+      "id": 1488556006,
+      "fullName": "QwenLM/Qwen-SVG",
+      "owner": "QwenLM",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/141221163?v=4",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "description": "",
+      "language": null,
+      "license": null,
+      "topics": [],
+      "stars": 3484,
+      "forks": 147,
+      "categories": [
+        "ai"
+      ],
+      "gain": 3484,
+      "daysCovered": 9.7,
+      "startStars": 0,
+      "todayRank": null
+    },
+    {
+      "rank": 36,
       "id": 1477558518,
       "fullName": "ibelick/skills",
       "owner": "ibelick",
@@ -1155,33 +1176,12 @@
         "skills"
       ],
       "stars": 3479,
-      "forks": 155,
+      "forks": 156,
       "categories": [
         "ai"
       ],
       "gain": 3479,
-      "daysCovered": 17.9,
-      "startStars": 0,
-      "todayRank": null
-    },
-    {
-      "rank": 36,
-      "id": 1488556006,
-      "fullName": "QwenLM/Qwen-SVG",
-      "owner": "QwenLM",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/141221163?v=4",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "description": "",
-      "language": null,
-      "license": null,
-      "topics": [],
-      "stars": 3476,
-      "forks": 147,
-      "categories": [
-        "ai"
-      ],
-      "gain": 3476,
-      "daysCovered": 9.7,
+      "daysCovered": 18,
       "startStars": 0,
       "todayRank": null
     },
@@ -1201,14 +1201,14 @@
         "windows",
         "xbox"
       ],
-      "stars": 3471,
+      "stars": 3472,
       "forks": 308,
       "categories": [
         "desktop",
         "games"
       ],
-      "gain": 3471,
-      "daysCovered": 22.8,
+      "gain": 3472,
+      "daysCovered": 22.9,
       "startStars": 0,
       "todayRank": null
     },
@@ -1244,14 +1244,14 @@
         "workspace",
         "xlsx"
       ],
-      "stars": 3467,
+      "stars": 3472,
       "forks": 256,
       "categories": [
         "ai",
         "learning"
       ],
-      "gain": 3467,
-      "daysCovered": 15.7,
+      "gain": 3472,
+      "daysCovered": 15.8,
       "startStars": 0,
       "todayRank": null
     },
@@ -1286,38 +1286,6 @@
     },
     {
       "rank": 40,
-      "id": 1385896447,
-      "fullName": "Ebony-Vinyl/dsh-our-free-model",
-      "owner": "Ebony-Vinyl",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/245557608?v=4",
-      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-      "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型 - - 完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key - the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-      "language": "JavaScript",
-      "license": null,
-      "topics": [
-        "ai-agents",
-        "deepseek",
-        "deepseek-harness",
-        "developer-tools",
-        "dsh",
-        "dsh-plugin",
-        "free-model",
-        "llm",
-        "model-provider",
-        "openai-compatible"
-      ],
-      "stars": 99452,
-      "forks": 2888,
-      "categories": [
-        "ai"
-      ],
-      "gain": 20379,
-      "daysCovered": 29.9,
-      "startStars": 79073,
-      "todayRank": null
-    },
-    {
-      "rank": 41,
       "id": 1466635339,
       "fullName": "EL4CTEO/fast-anything",
       "owner": "EL4CTEO",
@@ -1348,41 +1316,20 @@
         "rust",
         "typescript"
       ],
-      "stars": 7811,
+      "stars": 7823,
       "forks": 622,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 6593,
-      "daysCovered": 25.6,
+      "gain": 6605,
+      "daysCovered": 25.7,
       "startStars": 1218,
-      "todayRank": 36,
+      "todayRank": 33,
       "introduction": "Fast Anything 是 Rust 開發的命令列工具，並提供 MCP server 及 coding agent 插件。輸入緩慢指令後，它會分析運行、在私人副本中測試改動，並展示 diff、節省時間與記憶體成本；可選原語言優化、移植或在同一負載比較。函數分析支援 15 種語言，量測不確定時標為 inconclusive，不可套用改動；需 Node 24.14 或以上及 Git，並以你的權限執行。"
     },
     {
-      "rank": 42,
-      "id": 1484365786,
-      "fullName": "MiniMax-AI/MFlashKV",
-      "owner": "MiniMax-AI",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/194880281?v=4",
-      "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "description": "",
-      "language": "C++",
-      "license": "MIT",
-      "topics": [],
-      "stars": 3324,
-      "forks": 359,
-      "categories": [
-        "other"
-      ],
-      "gain": 3324,
-      "daysCovered": 13,
-      "startStars": 0,
-      "todayRank": null
-    },
-    {
-      "rank": 43,
+      "rank": 41,
       "id": 1485695793,
       "fullName": "doorlessai/explainer-video",
       "owner": "doorlessai",
@@ -1413,17 +1360,70 @@
         "webgl",
         "youtube-automation"
       ],
-      "stars": 3309,
-      "forks": 506,
+      "stars": 3342,
+      "forks": 510,
       "categories": [
         "ai",
         "creative"
       ],
-      "gain": 3309,
-      "daysCovered": 11.8,
+      "gain": 3342,
+      "daysCovered": 11.9,
       "startStars": 0,
       "todayRank": 12,
       "introduction": "doorlessai/explainer-video 是 Claude Code 等編程代理的技能，內置 132 個 Three.js 與 Canvas 模板，重現逾百種 YouTube 解說風格。輸入提示後在本地渲染含配音、字幕及音效的 1080p MP4，毋須付費 API。"
+    },
+    {
+      "rank": 42,
+      "id": 1385896447,
+      "fullName": "Ebony-Vinyl/dsh-our-free-model",
+      "owner": "Ebony-Vinyl",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/245557608?v=4",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型 - - 完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key - the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+      "language": "JavaScript",
+      "license": null,
+      "topics": [
+        "ai-agents",
+        "deepseek",
+        "deepseek-harness",
+        "developer-tools",
+        "dsh",
+        "dsh-plugin",
+        "free-model",
+        "llm",
+        "model-provider",
+        "openai-compatible"
+      ],
+      "stars": 99479,
+      "forks": 2889,
+      "categories": [
+        "ai"
+      ],
+      "gain": 20406,
+      "daysCovered": 30,
+      "startStars": 79073,
+      "todayRank": null
+    },
+    {
+      "rank": 43,
+      "id": 1484365786,
+      "fullName": "MiniMax-AI/MFlashKV",
+      "owner": "MiniMax-AI",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/194880281?v=4",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "description": "",
+      "language": "C++",
+      "license": "MIT",
+      "topics": [],
+      "stars": 3324,
+      "forks": 359,
+      "categories": [
+        "other"
+      ],
+      "gain": 3324,
+      "daysCovered": 13.1,
+      "startStars": 0,
+      "todayRank": null
     },
     {
       "rank": 44,
@@ -1436,12 +1436,12 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [],
-      "stars": 3253,
-      "forks": 400,
+      "stars": 3255,
+      "forks": 401,
       "categories": [
         "ai"
       ],
-      "gain": 3253,
+      "gain": 3255,
       "daysCovered": 11,
       "startStars": 0,
       "todayRank": null
@@ -1478,14 +1478,14 @@
         "plugin",
         "token-optimization"
       ],
-      "stars": 5909,
+      "stars": 5916,
       "forks": 293,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 5494,
-      "daysCovered": 25.6,
+      "gain": 5501,
+      "daysCovered": 25.7,
       "startStars": 415,
       "todayRank": null
     },
@@ -1500,14 +1500,14 @@
       "language": "JavaScript",
       "license": "MIT",
       "topics": [],
-      "stars": 3169,
+      "stars": 3175,
       "forks": 244,
       "categories": [
         "ai",
         "games"
       ],
-      "gain": 3169,
-      "daysCovered": 14.2,
+      "gain": 3175,
+      "daysCovered": 14.3,
       "startStars": 0,
       "todayRank": null
     },
@@ -1525,13 +1525,13 @@
         "awesome-list",
         "free-llm-api"
       ],
-      "stars": 3164,
+      "stars": 3172,
       "forks": 378,
       "categories": [
         "learning"
       ],
-      "gain": 3164,
-      "daysCovered": 7.6,
+      "gain": 3172,
+      "daysCovered": 7.7,
       "startStars": 0,
       "todayRank": null
     },
@@ -1546,12 +1546,12 @@
       "language": "Swift",
       "license": "MIT",
       "topics": [],
-      "stars": 3119,
-      "forks": 269,
+      "stars": 3126,
+      "forks": 270,
       "categories": [
         "other"
       ],
-      "gain": 3119,
+      "gain": 3126,
       "daysCovered": 28,
       "startStars": 0,
       "todayRank": null
@@ -1582,12 +1582,12 @@
         "tui",
         "uploader"
       ],
-      "stars": 3024,
+      "stars": 3025,
       "forks": 64,
       "categories": [
         "devtools"
       ],
-      "gain": 3024,
+      "gain": 3025,
       "daysCovered": 21.6,
       "startStars": 0,
       "todayRank": null
@@ -1613,12 +1613,12 @@
         "youtube",
         "youtube-client"
       ],
-      "stars": 2979,
+      "stars": 2981,
       "forks": 315,
       "categories": [
         "desktop"
       ],
-      "gain": 2979,
+      "gain": 2981,
       "daysCovered": 25.5,
       "startStars": 0,
       "todayRank": null
