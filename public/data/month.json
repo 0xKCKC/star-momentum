@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T15:08:30.683Z",
-  "dataDate": "2026-12-24",
+  "generatedAt": "2026-12-24T16:01:06.541Z",
+  "dataDate": "2026-12-25",
   "period": "month",
   "candidateCount": 736,
   "repositories": [
@@ -35,14 +35,14 @@
         "voice-control",
         "windows"
       ],
-      "stars": 42392,
-      "forks": 7070,
+      "stars": 42439,
+      "forks": 7080,
       "categories": [
         "ai",
         "desktop"
       ],
-      "gain": 42392,
-      "daysCovered": 9.6,
+      "gain": 42439,
+      "daysCovered": 9.7,
       "startStars": 0,
       "todayRank": 5,
       "introduction": "Freefall 是 macOS 的語音與螢幕代理，可配合 OpenAI、Anthropic、Gemini 或本機模型運作。它持續傳送畫面變化與語音，邊聽邊規劃並逐行執行指令，簡單指令毋須模型即可完成。需 macOS 14 或以上，Live 模式仍屬預覽。"
@@ -67,16 +67,16 @@
         "rust",
         "step"
       ],
-      "stars": 37330,
-      "forks": 2863,
+      "stars": 37366,
+      "forks": 2868,
       "categories": [
         "creative",
         "ai"
       ],
-      "gain": 37330,
+      "gain": 37366,
       "daysCovered": 21.9,
       "startStars": 0,
-      "todayRank": 10,
+      "todayRank": 9,
       "introduction": "Sculta 是以純 Rust 編寫的無介面多面體建模引擎（headless），供 AI agent 透過 CLI、WASM 或 MCP server 驅動，體積約 1.7 MB。它以宣告式 Sculta-Pipe 語言配合語意選擇器建模，內建嚴格流形布林運算與零 GPU 渲染，可輸出 STEP、GLB 等格式。"
     },
     {
@@ -90,15 +90,15 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [],
-      "stars": 32799,
-      "forks": 2742,
+      "stars": 32820,
+      "forks": 2743,
       "categories": [
         "other"
       ],
-      "gain": 32799,
+      "gain": 32820,
       "daysCovered": 7,
       "startStars": 0,
-      "todayRank": 30,
+      "todayRank": 31,
       "introduction": "Rattle 是一門類 Rust 的依賴類型編程語言，以 AnTT 撰寫的 requires／ensures 合約標註函數，並把合約提升為 MIR 上的證明義務，再經已驗證的後端編譯成 x86-64 Linux 執行檔，目標是端到端驗證至可執行的機器碼。項目同時包含證明助理 AnTT 與 x86 及 Linux 的形式模型；目前屬研究預覽，未經安全審核、不再維護，只支援沒有 glibc 的 x86-64 Linux。"
     },
     {
@@ -112,15 +112,15 @@
       "language": null,
       "license": null,
       "topics": [],
-      "stars": 23948,
-      "forks": 672,
+      "stars": 23967,
+      "forks": 673,
       "categories": [
         "other"
       ],
-      "gain": 23948,
+      "gain": 23967,
       "daysCovered": 5.1,
       "startStars": 0,
-      "todayRank": 9,
+      "todayRank": 10,
       "introduction": "MITNC-1.0 是建基於 MIT 的原始碼可用授權，容許複製、修改、發佈及出售作品，但排除 Anthropic, PBC、其關聯方、人員、產品、爬蟲與訓練評估流程，並保留文字與資料探勘權利。此授權並非 OSI 開源授權，只可套用於持有版權或獲准重新授權的作品。"
     },
     {
@@ -143,12 +143,12 @@
         "tvos",
         "watchos"
       ],
-      "stars": 20459,
-      "forks": 2304,
+      "stars": 20490,
+      "forks": 2306,
       "categories": [
         "mobile"
       ],
-      "gain": 20459,
+      "gain": 20490,
       "daysCovered": 15.1,
       "startStars": 0,
       "todayRank": 3,
@@ -179,14 +179,14 @@
         "webrtc",
         "windows"
       ],
-      "stars": 15960,
-      "forks": 1344,
+      "stars": 16010,
+      "forks": 1346,
       "categories": [
         "desktop",
         "infra"
       ],
-      "gain": 15960,
-      "daysCovered": 22.1,
+      "gain": 16010,
+      "daysCovered": 22.2,
       "startStars": 0,
       "todayRank": 4,
       "introduction": "TailRemote 是約 0.5 MB 的原生遠端桌面主機，可裝於 macOS、Windows 或 Linux，在瀏覽器開連結或掃 QR 碼即可看到畫面。它採用自研純 C 的 WebRTC 引擎，支援硬件 HEVC、最高 120fps，經 Tailscale 或 LAN 點對點傳輸。"
@@ -202,16 +202,16 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [],
-      "stars": 15767,
-      "forks": 999,
+      "stars": 15784,
+      "forks": 1000,
       "categories": [
         "devtools",
         "desktop"
       ],
-      "gain": 15767,
+      "gain": 15784,
       "daysCovered": 29.2,
       "startStars": 0,
-      "todayRank": 6,
+      "todayRank": 8,
       "introduction": "RSCode 以 Rust 配合 GPUI 將 VS Code 1.150.0 重建成原生應用，工作台、編輯器及服務均用 Rust，擴充功能透過 Bun 上的 VS Code 擴充主機原樣執行，並非分支。它保留相同介面、快捷鍵與擴充 API，擴充功能來自 Open VSX，其基準測試顯示啟動及記憶體表現優於 VS Code。現有 macOS 與 Linux 版，Windows 仍在開發，Linux 版屬預覽，部分功能受限。"
     },
     {
@@ -225,13 +225,12 @@
       "language": "C",
       "license": "AGPL-3.0",
       "topics": [],
-      "stars": 11194,
-      "forks": 1487,
+      "stars": 11205,
+      "forks": 1490,
       "categories": [
-        "desktop",
-        "infra"
+        "desktop"
       ],
-      "gain": 11194,
+      "gain": 11205,
       "daysCovered": 7.3,
       "startStars": 0,
       "todayRank": 17,
@@ -257,12 +256,12 @@
         "rust",
         "vulkan"
       ],
-      "stars": 10202,
+      "stars": 10207,
       "forks": 1295,
       "categories": [
         "desktop"
       ],
-      "gain": 10202,
+      "gain": 10207,
       "daysCovered": 26.8,
       "startStars": 0,
       "todayRank": 38,
@@ -290,14 +289,14 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 9264,
+      "stars": 9267,
       "forks": 905,
       "categories": [
         "ai",
         "games"
       ],
-      "gain": 9264,
-      "daysCovered": 18.4,
+      "gain": 9267,
+      "daysCovered": 18.5,
       "startStars": 0,
       "todayRank": 29,
       "introduction": "Game-Anything 是把學習主題轉化為互動瀏覽器遊戲的開源工具。用戶在 AI 編碼助手中描述學習目標，系統便生成以遊戲規則承載知識的遊戲，玩家透過決策、即時回饋與重玩掌握概念，並可經 ga harness 驗證後發佈至 GameHub。每款遊戲同時是 AI agent 的訓練環境，AGX 平台則讓 agent 參與對戰；使用前須安裝 Node 與 Python。"
@@ -320,12 +319,12 @@
         "refinement-types",
         "systems-programming"
       ],
-      "stars": 8885,
-      "forks": 294,
+      "stars": 8993,
+      "forks": 301,
       "categories": [
         "devtools"
       ],
-      "gain": 8885,
+      "gain": 8993,
       "daysCovered": 12.6,
       "startStars": 0,
       "todayRank": 1,
@@ -356,13 +355,13 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 8587,
+      "stars": 8588,
       "forks": 962,
       "categories": [
         "ai"
       ],
-      "gain": 8587,
-      "daysCovered": 13.9,
+      "gain": 8588,
+      "daysCovered": 14,
       "startStars": 0,
       "todayRank": null
     },
@@ -377,13 +376,13 @@
       "language": "C++",
       "license": "Apache-2.0",
       "topics": [],
-      "stars": 8408,
-      "forks": 542,
+      "stars": 8413,
+      "forks": 541,
       "categories": [
         "desktop",
         "devtools"
       ],
-      "gain": 8408,
+      "gain": 8413,
       "daysCovered": 22.3,
       "startStars": 0,
       "todayRank": null
@@ -420,13 +419,13 @@
         "voice-control",
         "windows"
       ],
-      "stars": 8055,
-      "forks": 1198,
+      "stars": 8065,
+      "forks": 1202,
       "categories": [
         "ai",
         "desktop"
       ],
-      "gain": 8055,
+      "gain": 8065,
       "daysCovered": 9.7,
       "startStars": 0,
       "todayRank": 12,
@@ -443,12 +442,12 @@
       "language": "JavaScript",
       "license": "MIT",
       "topics": [],
-      "stars": 7463,
-      "forks": 1099,
+      "stars": 7482,
+      "forks": 1100,
       "categories": [
         "creative"
       ],
-      "gain": 7463,
+      "gain": 7482,
       "daysCovered": 9,
       "startStars": 0,
       "todayRank": 7,
@@ -465,14 +464,14 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [],
-      "stars": 6311,
-      "forks": 785,
+      "stars": 6322,
+      "forks": 787,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 6311,
-      "daysCovered": 17.3,
+      "gain": 6322,
+      "daysCovered": 17.4,
       "startStars": 0,
       "todayRank": 16,
       "introduction": "Zword 是反向工程引擎，讀取可執行檔、程式庫、韌體及應用程式封裝，定位函數、追蹤引用，並將機器碼反編譯成附類型的 C 程式碼。它提供終端工具 zword 與 MCP 伺服器 zword-mcp，讓多個 agent 共用工作階段，以單次呼叫取得函數、呼叫者、偽程式碼及原始位元組依據；每個函數標明完整或部分反編譯。桌面預覽屬可選元件，macOS 與 Linux 僅供原始碼建置。"
@@ -509,16 +508,16 @@
         "webgl",
         "youtube-automation"
       ],
-      "stars": 6071,
-      "forks": 963,
+      "stars": 6095,
+      "forks": 966,
       "categories": [
         "ai",
         "creative"
       ],
-      "gain": 6071,
+      "gain": 6095,
       "daysCovered": 18.2,
       "startStars": 0,
-      "todayRank": 8,
+      "todayRank": 6,
       "introduction": "doorlessai/explainer-video 是 Claude Code 等編程代理的技能，內置 132 個 Three.js 與 Canvas 模板，重現逾百種 YouTube 解說風格。輸入提示後在本地渲染含配音、字幕及音效的 1080p MP4，毋須付費 API。"
     },
     {
@@ -532,12 +531,12 @@
       "language": "Python",
       "license": "MIT",
       "topics": [],
-      "stars": 6070,
-      "forks": 504,
+      "stars": 6073,
+      "forks": 506,
       "categories": [
         "other"
       ],
-      "gain": 6070,
+      "gain": 6073,
       "daysCovered": 29.5,
       "startStars": 0,
       "todayRank": null
@@ -574,14 +573,14 @@
         "wayland",
         "windows"
       ],
-      "stars": 6045,
-      "forks": 682,
+      "stars": 6059,
+      "forks": 683,
       "categories": [
         "ai",
         "desktop"
       ],
-      "gain": 6045,
-      "daysCovered": 9.2,
+      "gain": 6059,
+      "daysCovered": 9.3,
       "startStars": 0,
       "todayRank": 11,
       "introduction": "DeskDive 是 Rust 原生的開源桌面控制工具，以單一約 10–14 MB 二進位檔支援 Linux、macOS 與 Windows，讓任何 AI 模型或 coding agent 低延遲觀察螢幕並操控滑鼠鍵盤，疊加層可點擊穿透，並提供 TUI、CLI 與 MCP 介面，毋須 Electron 或 CUDA。實體輸入或按鍵會立即暫停自動化，高風險動作須在本地桌面點擊 Confirm，MCP 客戶端不得代批；Wayland 無法驗證實體輸入來源時，確認卡回傳 Unavailable。"
@@ -613,15 +612,16 @@
         "privacy-tools",
         "python"
       ],
-      "stars": 11629,
+      "stars": 11635,
       "forks": 844,
       "categories": [
-        "security"
+        "security",
+        "devtools"
       ],
-      "gain": 11115,
+      "gain": 11121,
       "daysCovered": 27,
       "startStars": 514,
-      "todayRank": 40,
+      "todayRank": 42,
       "introduction": "f*ck_data_brokers.py 是免費、無依賴的單一 Python 檔案，向數據中介商發出刪除及退出要求。它依用戶所在地法例撰寫法律函件，經電郵信箱發送，並解讀回覆及跟進未回覆者，兼作 MCP 伺服器供 AI 助理操作；須有 Python 3.8 或以上及電郵地址。"
     },
     {
@@ -656,13 +656,13 @@
         "worktrees",
         "yc-backed"
       ],
-      "stars": 210105,
-      "forks": 13641,
+      "stars": 210205,
+      "forks": 13648,
       "categories": [
         "ai",
-        "mobile"
+        "devtools"
       ],
-      "gain": 74427,
+      "gain": 74437,
       "daysCovered": 30,
       "startStars": 134941,
       "todayRank": 18,
@@ -690,13 +690,13 @@
         "whpx",
         "windows"
       ],
-      "stars": 5399,
-      "forks": 441,
+      "stars": 5403,
+      "forks": 442,
       "categories": [
         "desktop",
         "infra"
       ],
-      "gain": 5399,
+      "gain": 5403,
       "daysCovered": 26.2,
       "startStars": 0,
       "todayRank": null
@@ -733,13 +733,13 @@
         "sqlite",
         "typescript"
       ],
-      "stars": 51372,
-      "forks": 18532,
+      "stars": 51397,
+      "forks": 18549,
       "categories": [
         "ai",
         "security"
       ],
-      "gain": 32867,
+      "gain": 32852,
       "daysCovered": 30,
       "startStars": 18180,
       "todayRank": 14,
@@ -827,13 +827,13 @@
         "workspace",
         "xlsx"
       ],
-      "stars": 4261,
+      "stars": 4268,
       "forks": 273,
       "categories": [
         "ai",
         "learning"
       ],
-      "gain": 4261,
+      "gain": 4268,
       "daysCovered": 22.1,
       "startStars": 0,
       "todayRank": null
@@ -861,6 +861,38 @@
     },
     {
       "rank": 28,
+      "id": 1490952445,
+      "fullName": "future-agi/omega",
+      "owner": "future-agi",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/147392366?v=4",
+      "url": "https://github.com/future-agi/omega",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "topics": [
+        "agent-framework",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp",
+        "multi-agent",
+        "open-source",
+        "python",
+        "typescript"
+      ],
+      "stars": 4195,
+      "forks": 112,
+      "categories": [
+        "ai",
+        "devtools"
+      ],
+      "gain": 4195,
+      "daysCovered": 14.4,
+      "startStars": 0,
+      "todayRank": 2,
+      "introduction": "future-agi/omega 是一套 TypeScript 開源代理框架，讓代理或團隊取得目標、工具與記憶體後，自行拆解任務並分工執行。代理可按排程及事件主動執行，透過持久化工作流程跨崩潰恢復，並依驗證結果自我改進。主要支援 macOS 及 Linux，Windows 僅部分支援。"
+    },
+    {
+      "rank": 29,
       "id": 1490501084,
       "fullName": "51bodila/quant-trading-math",
       "owner": "51bodila",
@@ -877,18 +909,18 @@
         "quant-interview",
         "quantitative-finance"
       ],
-      "stars": 4165,
+      "stars": 4167,
       "forks": 900,
       "categories": [
         "learning"
       ],
-      "gain": 4165,
+      "gain": 4167,
       "daysCovered": 14.7,
       "startStars": 0,
       "todayRank": null
     },
     {
-      "rank": 29,
+      "rank": 30,
       "id": 1471422729,
       "fullName": "alesha-pro/llm.asm",
       "owner": "alesha-pro",
@@ -913,18 +945,18 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 9470,
-      "forks": 1410,
+      "stars": 9473,
+      "forks": 1411,
       "categories": [
         "ai"
       ],
-      "gain": 8766,
+      "gain": 8769,
       "daysCovered": 28.3,
       "startStars": 704,
       "todayRank": null
     },
     {
-      "rank": 30,
+      "rank": 31,
       "id": 1505220364,
       "fullName": "21ar/open-ui",
       "owner": "21ar",
@@ -934,49 +966,17 @@
       "language": "Python",
       "license": null,
       "topics": [],
-      "stars": 4041,
-      "forks": 416,
+      "stars": 4068,
+      "forks": 417,
       "categories": [
         "learning",
         "creative"
       ],
-      "gain": 4041,
+      "gain": 4068,
       "daysCovered": 3.4,
       "startStars": 0,
       "todayRank": 15,
       "introduction": "21ar/open-ui 收錄逾 2,400 個 UI 互動，來自 500 多個應用程式，涵蓋應用互動、網站與動效等分類。可觀看介面如何回應點按、滑動或拖曳，按應用程式或標籤搜尋，並參考隨附的 DESIGN.md 指南套用模式，或取得 AI 提示。"
-    },
-    {
-      "rank": 31,
-      "id": 1490952445,
-      "fullName": "future-agi/omega",
-      "owner": "future-agi",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/147392366?v=4",
-      "url": "https://github.com/future-agi/omega",
-      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-      "language": "TypeScript",
-      "license": "Apache-2.0",
-      "topics": [
-        "agent-framework",
-        "ai-agents",
-        "autonomous-agents",
-        "mcp",
-        "multi-agent",
-        "open-source",
-        "python",
-        "typescript"
-      ],
-      "stars": 4037,
-      "forks": 112,
-      "categories": [
-        "ai",
-        "devtools"
-      ],
-      "gain": 4037,
-      "daysCovered": 14.3,
-      "startStars": 0,
-      "todayRank": 2,
-      "introduction": "future-agi/omega 是一套 TypeScript 開源代理框架，讓代理或團隊取得目標、工具與記憶體後，自行拆解任務並分工執行。代理可按排程及事件主動執行，透過持久化工作流程跨崩潰恢復，並依驗證結果自我改進。主要支援 macOS 及 Linux，Windows 僅部分支援。"
     },
     {
       "rank": 32,
@@ -1008,14 +1008,14 @@
         "webgl2",
         "zero-sdk"
       ],
-      "stars": 4013,
+      "stars": 4015,
       "forks": 464,
       "categories": [
         "ai",
         "creative"
       ],
-      "gain": 4013,
-      "daysCovered": 15.1,
+      "gain": 4015,
+      "daysCovered": 15.2,
       "startStars": 0,
       "todayRank": null
     },
@@ -1030,13 +1030,13 @@
       "language": null,
       "license": null,
       "topics": [],
-      "stars": 3900,
+      "stars": 3903,
       "forks": 197,
       "categories": [
         "ai"
       ],
-      "gain": 3900,
-      "daysCovered": 16,
+      "gain": 3903,
+      "daysCovered": 16.1,
       "startStars": 0,
       "todayRank": null
     },
@@ -1062,13 +1062,13 @@
         "rust",
         "web"
       ],
-      "stars": 8722,
+      "stars": 8724,
       "forks": 534,
       "categories": [
         "devtools",
         "web"
       ],
-      "gain": 7747,
+      "gain": 7740,
       "daysCovered": 30,
       "startStars": 898,
       "todayRank": null
@@ -1127,7 +1127,7 @@
         "desktop"
       ],
       "gain": 3775,
-      "daysCovered": 16.1,
+      "daysCovered": 16.2,
       "startStars": 0,
       "todayRank": null
     },
@@ -1153,13 +1153,13 @@
         "render",
         "rendering"
       ],
-      "stars": 3751,
-      "forks": 335,
+      "stars": 3760,
+      "forks": 337,
       "categories": [
         "ai",
         "creative"
       ],
-      "gain": 3751,
+      "gain": 3760,
       "daysCovered": 5.8,
       "startStars": 0,
       "todayRank": 23,
@@ -1224,16 +1224,16 @@
         "whisper",
         "windows"
       ],
-      "stars": 3698,
-      "forks": 596,
+      "stars": 3719,
+      "forks": 600,
       "categories": [
         "ai",
         "mobile"
       ],
-      "gain": 3698,
+      "gain": 3719,
       "daysCovered": 26.4,
       "startStars": 0,
-      "todayRank": 27,
+      "todayRank": 26,
       "introduction": "OpenUltron 是免費開源的語音助理，可在 Windows 電腦和 Android 手機以語音或文字操作；Pilot 模式會代為點擊、捲動及輸入，並在發佈、傳送或刪除前先詢問。它可選用免費金鑰、本機或手機上的模型，部分功能可離線運作。Android 版仍是測試版，尚未推出 iOS 版本。"
     },
     {
@@ -1247,16 +1247,16 @@
       "language": "C++",
       "license": null,
       "topics": [],
-      "stars": 3625,
-      "forks": 543,
+      "stars": 3631,
+      "forks": 544,
       "categories": [
         "desktop",
         "mobile"
       ],
-      "gain": 3625,
-      "daysCovered": 8,
+      "gain": 3631,
+      "daysCovered": 8.1,
       "startStars": 0,
-      "todayRank": 20,
+      "todayRank": 21,
       "introduction": "OPPO-Pad-Mini-macOS-Release 讓 OPPO Pad Mini（OPD2515）直接在硬件上運行原生 ARM64e macOS 27.3，有別於遠端桌面或模擬器。它提供 Liquid Glass 虛擬鍵盤、多點觸控與 OPPO Pencil 3 主動筆支援、60 至 144Hz 動態刷新、原生 AirDrop，以及保留 Android 的無損雙系統。受授權所限，倉庫只分發開源 EFI 引導器與隨行套件，系統映像須以本機固件及 Apple 官方 IPSW 自行構建。"
     },
     {
@@ -1270,13 +1270,13 @@
       "language": "JavaScript",
       "license": "MIT",
       "topics": [],
-      "stars": 3564,
+      "stars": 3566,
       "forks": 269,
       "categories": [
         "ai",
         "games"
       ],
-      "gain": 3564,
+      "gain": 3566,
       "daysCovered": 20.6,
       "startStars": 0,
       "todayRank": null
@@ -1327,7 +1327,7 @@
         "ai"
       ],
       "gain": 3444,
-      "daysCovered": 19,
+      "daysCovered": 19.1,
       "startStars": 0,
       "todayRank": null
     },
@@ -1346,13 +1346,13 @@
         "code-graphs",
         "spanner-graph"
       ],
-      "stars": 3430,
-      "forks": 171,
+      "stars": 3440,
+      "forks": 172,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 3430,
+      "gain": 3440,
       "daysCovered": 23.9,
       "startStars": 0,
       "todayRank": 25,
@@ -1372,12 +1372,12 @@
         "awesome-list",
         "free-llm-api"
       ],
-      "stars": 3375,
+      "stars": 3377,
       "forks": 407,
       "categories": [
         "learning"
       ],
-      "gain": 3375,
+      "gain": 3377,
       "daysCovered": 14,
       "startStars": 0,
       "todayRank": null
@@ -1420,7 +1420,7 @@
         "ai",
         "devtools"
       ],
-      "gain": 5402,
+      "gain": 5395,
       "daysCovered": 30,
       "startStars": 835,
       "todayRank": null
@@ -1446,13 +1446,13 @@
         "terminal-emulator",
         "terminal-multiplexer"
       ],
-      "stars": 3148,
-      "forks": 315,
+      "stars": 3152,
+      "forks": 317,
       "categories": [
         "devtools",
         "desktop"
       ],
-      "gain": 3148,
+      "gain": 3152,
       "daysCovered": 15.7,
       "startStars": 0,
       "todayRank": 33,
@@ -1490,13 +1490,13 @@
         "vibe-coding",
         "wechat-minigame"
       ],
-      "stars": 7604,
+      "stars": 7611,
       "forks": 1142,
       "categories": [
         "ai",
         "games"
       ],
-      "gain": 5710,
+      "gain": 5717,
       "daysCovered": 27,
       "startStars": 1894,
       "todayRank": null
@@ -1527,13 +1527,13 @@
         "tui",
         "uploader"
       ],
-      "stars": 3089,
+      "stars": 3090,
       "forks": 69,
       "categories": [
         "devtools"
       ],
-      "gain": 3089,
-      "daysCovered": 27.9,
+      "gain": 3090,
+      "daysCovered": 28,
       "startStars": 0,
       "todayRank": null
     },
@@ -1569,13 +1569,13 @@
         "touhou",
         "typescript"
       ],
-      "stars": 509618,
-      "forks": 121262,
+      "stars": 509659,
+      "forks": 121268,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 33193,
+      "gain": 33194,
       "daysCovered": 30,
       "startStars": 476096,
       "todayRank": 39,
