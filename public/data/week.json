@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T15:36:23.977Z",
-  "dataDate": "2026-12-30",
+  "generatedAt": "2026-12-30T16:01:36.842Z",
+  "dataDate": "2026-12-31",
   "period": "week",
-  "candidateCount": 696,
+  "candidateCount": 697,
   "repositories": [
     {
       "rank": 1,
@@ -16,12 +16,12 @@
       "language": "Rust",
       "license": "GPL-3.0",
       "topics": [],
-      "stars": 12937,
-      "forks": 1416,
+      "stars": 12948,
+      "forks": 1418,
       "categories": [
         "desktop"
       ],
-      "gain": 12937,
+      "gain": 12948,
       "daysCovered": 5.7,
       "startStars": 0,
       "todayRank": 10,
@@ -38,14 +38,14 @@
       "language": "Go",
       "license": "MIT",
       "topics": [],
-      "stars": 8234,
-      "forks": 1312,
+      "stars": 8238,
+      "forks": 1313,
       "categories": [
         "ai",
         "desktop"
       ],
-      "gain": 8234,
-      "daysCovered": 6.1,
+      "gain": 8238,
+      "daysCovered": 6.2,
       "startStars": 0,
       "todayRank": 20,
       "introduction": "Alma 是 agent harness 及 herdr 的圖形客戶端，跨桌面與流動平台。它把 Claude Code、Codex 及 pi agent 顯示為聊天，提示哪個需要你，並可隨時回覆；另有自家 agent，支援多個模型供應商、skills、MCP、內置瀏覽器與本地記憶。iPhone 版為 TestFlight 測試版。"
@@ -67,12 +67,12 @@
         "programming-language",
         "refinement-types"
       ],
-      "stars": 26891,
-      "forks": 1287,
+      "stars": 26991,
+      "forks": 1294,
       "categories": [
         "devtools"
       ],
-      "gain": 20865,
+      "gain": 20913,
       "daysCovered": 7,
       "startStars": 5982,
       "todayRank": 1,
@@ -89,12 +89,12 @@
       "language": "C",
       "license": "MIT",
       "topics": [],
-      "stars": 7432,
-      "forks": 437,
+      "stars": 7443,
+      "forks": 438,
       "categories": [
         "creative"
       ],
-      "gain": 7432,
+      "gain": 7443,
       "daysCovered": 4.7,
       "startStars": 0,
       "todayRank": 8,
@@ -122,13 +122,13 @@
         "selenium",
         "web-scraping"
       ],
-      "stars": 5325,
-      "forks": 409,
+      "stars": 5340,
+      "forks": 411,
       "categories": [
         "devtools",
         "data"
       ],
-      "gain": 5325,
+      "gain": 5340,
       "daysCovered": 4.7,
       "startStars": 0,
       "todayRank": 11,
@@ -156,13 +156,13 @@
         "rust",
         "webassembly"
       ],
-      "stars": 3354,
-      "forks": 384,
+      "stars": 3373,
+      "forks": 385,
       "categories": [
         "mobile",
         "desktop"
       ],
-      "gain": 3354,
+      "gain": 3373,
       "daysCovered": 2.5,
       "startStars": 0,
       "todayRank": 7,
@@ -170,38 +170,6 @@
     },
     {
       "rank": 7,
-      "id": 1508117110,
-      "fullName": "LiteLoaderCC/LiteloaderCC",
-      "owner": "LiteLoaderCC",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/373443172?v=4",
-      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-      "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-      "language": "JavaScript",
-      "license": null,
-      "topics": [
-        "anthropic",
-        "anthropic-claude",
-        "claude",
-        "claude-code",
-        "network",
-        "network-analysis",
-        "network-security",
-        "reverse-enginnering"
-      ],
-      "stars": 3304,
-      "forks": 320,
-      "categories": [
-        "ai",
-        "security"
-      ],
-      "gain": 3101,
-      "daysCovered": 7,
-      "startStars": 0,
-      "todayRank": 17,
-      "introduction": "LiteLoaderCC 是為 Claude Desktop 而設的開源插件框架。安裝器會修改本地應用程式檔案，讓用家在登入頁與設定面板中載入及管理插件；內置的 Anti Check 可列出裝置檢查項與本機取值，並關閉 Claude Code 部分遙測。項目屬非官方，插件擁有主進程權限，並不承諾防封。"
-    },
-    {
-      "rank": 8,
       "id": 1511970976,
       "fullName": "everettjf/PocketNT",
       "owner": "everettjf",
@@ -225,17 +193,49 @@
         "x64",
         "x86"
       ],
-      "stars": 3086,
-      "forks": 190,
+      "stars": 3110,
+      "forks": 192,
       "categories": [
         "mobile",
         "desktop"
       ],
-      "gain": 3086,
+      "gain": 3110,
       "daysCovered": 4.6,
       "startStars": 0,
       "todayRank": 14,
       "introduction": "PocketNT 是一個用戶模式的 NT 核心，讓未經修改的 Windows 程式在 Android 程序內載入微軟的 DLL 並執行，ARM64 程式碼直接跑在手機 CPU 上，x64 及 32 位元 x86 程式則經 Windows 11 的 Prism 轉譯器處理，毋須虛擬機。它自行回應系統呼叫，並經 Vulkan 用上手機 GPU 繪製 Direct3D 11；但目前只在 Pixel 10 Pro 上測試過，不少程式仍未能夠啟動。"
+    },
+    {
+      "rank": 8,
+      "id": 1508117110,
+      "fullName": "LiteLoaderCC/LiteloaderCC",
+      "owner": "LiteLoaderCC",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/373443172?v=4",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+      "language": "JavaScript",
+      "license": null,
+      "topics": [
+        "anthropic",
+        "anthropic-claude",
+        "claude",
+        "claude-code",
+        "network",
+        "network-analysis",
+        "network-security",
+        "reverse-enginnering"
+      ],
+      "stars": 3307,
+      "forks": 320,
+      "categories": [
+        "ai",
+        "security"
+      ],
+      "gain": 3096,
+      "daysCovered": 7,
+      "startStars": 0,
+      "todayRank": 18,
+      "introduction": "LiteLoaderCC 是為 Claude Desktop 而設的開源插件框架。安裝器會修改本地應用程式檔案，讓用家在登入頁與設定面板中載入及管理插件；內置的 Anti Check 可列出裝置檢查項與本機取值，並關閉 Claude Code 部分遙測。項目屬非官方，插件擁有主進程權限，並不承諾防封。"
     },
     {
       "rank": 9,
@@ -248,12 +248,12 @@
       "language": "Kotlin",
       "license": "AGPL-3.0",
       "topics": [],
-      "stars": 2429,
-      "forks": 225,
+      "stars": 2454,
+      "forks": 228,
       "categories": [
         "mobile"
       ],
-      "gain": 2429,
+      "gain": 2454,
       "daysCovered": 2.3,
       "startStars": 0,
       "todayRank": 12,
@@ -270,12 +270,12 @@
       "language": "Lean",
       "license": "Apache-2.0",
       "topics": [],
-      "stars": 2135,
-      "forks": 395,
+      "stars": 2152,
+      "forks": 403,
       "categories": [
         "other"
       ],
-      "gain": 2135,
+      "gain": 2152,
       "daysCovered": 1.4,
       "startStars": 0,
       "todayRank": 13,
@@ -292,15 +292,15 @@
       "language": "C++",
       "license": null,
       "topics": [],
-      "stars": 2119,
+      "stars": 2120,
       "forks": 135,
       "categories": [
         "devtools"
       ],
-      "gain": 2119,
+      "gain": 2120,
       "daysCovered": 5,
       "startStars": 0,
-      "todayRank": 42,
+      "todayRank": 43,
       "introduction": "FTLC 是 C23 與 C++23 編譯器，內置執行期及庫，零依賴，產生多平台靜態執行檔。預設最佳化，用所有核心直接產生機器碼，提供自動修正與 JSON 診斷；插件融入編譯器，以原生速度執行。二進位檔限 x86-64 Linux，arm64 Linux 與 macOS 屬實驗性，其餘自行建置。"
     },
     {
@@ -331,50 +331,18 @@
         "windows"
       ],
       "stars": 2118,
-      "forks": 57,
+      "forks": 58,
       "categories": [
         "ai",
         "desktop"
       ],
       "gain": 2118,
-      "daysCovered": 1.2,
+      "daysCovered": 1.3,
       "startStars": 0,
       "todayRank": null
     },
     {
       "rank": 13,
-      "id": 1490952445,
-      "fullName": "future-agi/omega",
-      "owner": "future-agi",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/147392366?v=4",
-      "url": "https://github.com/future-agi/omega",
-      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-      "language": "TypeScript",
-      "license": "Apache-2.0",
-      "topics": [
-        "agent-framework",
-        "ai-agents",
-        "autonomous-agents",
-        "mcp",
-        "multi-agent",
-        "open-source",
-        "python",
-        "typescript"
-      ],
-      "stars": 8007,
-      "forks": 175,
-      "categories": [
-        "ai",
-        "devtools"
-      ],
-      "gain": 5061,
-      "daysCovered": 7,
-      "startStars": 2935,
-      "todayRank": 21,
-      "introduction": "Omega 是開源 TypeScript 框架，用於建立長時間運行、主動執行及自我改進的 AI 代理團隊。代理按目標拆解任務、依排程與事件行動，以持久化工作流在崩潰後恢復，並以共享記憶體協作。需 Node.js 22.18 以上，支援 macOS 與 Linux。"
-    },
-    {
-      "rank": 14,
       "id": 1509944576,
       "fullName": "canaone-ca/canada-one",
       "owner": "canaone-ca",
@@ -410,6 +378,38 @@
       "todayRank": null
     },
     {
+      "rank": 14,
+      "id": 1490952445,
+      "fullName": "future-agi/omega",
+      "owner": "future-agi",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/147392366?v=4",
+      "url": "https://github.com/future-agi/omega",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "topics": [
+        "agent-framework",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp",
+        "multi-agent",
+        "open-source",
+        "python",
+        "typescript"
+      ],
+      "stars": 8024,
+      "forks": 175,
+      "categories": [
+        "ai",
+        "devtools"
+      ],
+      "gain": 5066,
+      "daysCovered": 7,
+      "startStars": 2935,
+      "todayRank": 21,
+      "introduction": "Omega 是開源 TypeScript 框架，用於建立長時間運行、主動執行及自我改進的 AI 代理團隊。代理按目標拆解任務、依排程與事件行動，以持久化工作流在崩潰後恢復，並以共享記憶體協作。需 Node.js 22.18 以上，支援 macOS 與 Linux。"
+    },
+    {
       "rank": 15,
       "id": 1510867633,
       "fullName": "brocketdesign/cat-cursor",
@@ -426,12 +426,12 @@
         "menubar-app",
         "swift"
       ],
-      "stars": 1723,
+      "stars": 1724,
       "forks": 309,
       "categories": [
         "desktop"
       ],
-      "gain": 1723,
+      "gain": 1724,
       "daysCovered": 5.5,
       "startStars": 0,
       "todayRank": null
@@ -448,15 +448,15 @@
       "license": "MIT",
       "topics": [],
       "stars": 1686,
-      "forks": 298,
+      "forks": 299,
       "categories": [
         "creative",
         "mobile"
       ],
-      "gain": 1652,
+      "gain": 1648,
       "daysCovered": 7,
       "startStars": 0,
-      "todayRank": 43,
+      "todayRank": 44,
       "introduction": "TalktoFit 3D Exercises 提供 680 個 3D 健身動作，分別在男、女身體模型上示範，並附網頁、iPhone 及 Android 播放器。它沒有影片，每個動作只是約 160 KB 的動作檔，即時繪製，可旋轉模型、放慢速度、單獨顯示某塊肌肉，或在正確姿勢與常見錯誤之間切換。動作由關鍵姿勢計算而成，並非真人錄製，肌肉顏色只表示大約的用力程度。"
     },
     {
@@ -484,13 +484,13 @@
         "pentest",
         "pentesting"
       ],
-      "stars": 31543,
-      "forks": 5536,
+      "stars": 31575,
+      "forks": 5542,
       "categories": [
         "ai",
         "security"
       ],
-      "gain": 8573,
+      "gain": 8584,
       "daysCovered": 7,
       "startStars": 22952,
       "todayRank": 16,
@@ -528,13 +528,13 @@
         "worktrees",
         "yc-backed"
       ],
-      "stars": 225289,
-      "forks": 14720,
+      "stars": 225339,
+      "forks": 14723,
       "categories": [
         "ai",
-        "mobile"
+        "devtools"
       ],
-      "gain": 18060,
+      "gain": 18065,
       "daysCovered": 7,
       "startStars": 207191,
       "todayRank": 23,
@@ -572,13 +572,13 @@
         "sqlite",
         "typescript"
       ],
-      "stars": 59289,
-      "forks": 21310,
+      "stars": 59314,
+      "forks": 21323,
       "categories": [
         "ai",
         "security"
       ],
-      "gain": 8776,
+      "gain": 8779,
       "daysCovered": 7,
       "startStars": 50495,
       "todayRank": 4,
@@ -605,12 +605,12 @@
         "python",
         "webhook"
       ],
-      "stars": 24434,
+      "stars": 24440,
       "forks": 3151,
       "categories": [
         "ai"
       ],
-      "gain": 7790,
+      "gain": 7796,
       "daysCovered": 6,
       "startStars": 16644,
       "todayRank": null
@@ -626,12 +626,12 @@
       "language": "Python",
       "license": "MIT",
       "topics": [],
-      "stars": 15873,
-      "forks": 1479,
+      "stars": 15888,
+      "forks": 1480,
       "categories": [
         "ai"
       ],
-      "gain": 6381,
+      "gain": 6396,
       "daysCovered": 6,
       "startStars": 9492,
       "todayRank": null
@@ -661,16 +661,16 @@
         "webrtc",
         "windows"
       ],
-      "stars": 20392,
-      "forks": 1681,
+      "stars": 20404,
+      "forks": 1682,
       "categories": [
         "desktop",
         "infra"
       ],
-      "gain": 6135,
+      "gain": 6132,
       "daysCovered": 7,
       "startStars": 14244,
-      "todayRank": 25,
+      "todayRank": 26,
       "introduction": "TailRemote 是約 0.5 MB 的原生遠端桌面主機，可裝於 macOS、Windows 或 Linux，在瀏覽器開連結或掃 QR 碼即可看到畫面。它採用自研純 C 的 WebRTC 引擎，支援硬件 HEVC、最高 120fps，經 Tailscale 或 LAN 點對點傳輸。"
     },
     {
@@ -693,13 +693,13 @@
         "code",
         "vibe-coding"
       ],
-      "stars": 117974,
-      "forks": 19208,
+      "stars": 118008,
+      "forks": 19213,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 8448,
+      "gain": 8461,
       "daysCovered": 7,
       "startStars": 109508,
       "todayRank": 28,
@@ -722,16 +722,16 @@
         "coding-agents",
         "software-factory"
       ],
-      "stars": 1297,
+      "stars": 1300,
       "forks": 172,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 1297,
+      "gain": 1300,
       "daysCovered": 6,
       "startStars": 0,
-      "todayRank": 34,
+      "todayRank": 33,
       "introduction": "OpenFactory 是 AI 工廠的開放標準，並附帶終端工具，可將 Claude Code、Codex、Grok 等多個已付費的帳戶接入同一畫面，集中查看各方案用量與上限，並由一個 AI 建構、另一個審查。它以純檔案定義角色、流程、檢查與權限，設定時只新增檔案，不會讀取密碼或另設帳戶。使用前需具備 Git 與 Node 18 以上；除 Claude Code 與 Codex 外，其餘 CLI 的登入、以及拉取請求與 CI 合併流程均未經實測。"
     },
     {
@@ -764,20 +764,54 @@
         "voice-control",
         "windows"
       ],
-      "stars": 47496,
-      "forks": 7757,
+      "stars": 47515,
+      "forks": 7758,
       "categories": [
         "ai",
         "desktop"
       ],
-      "gain": 6236,
+      "gain": 6239,
       "daysCovered": 7,
       "startStars": 41247,
-      "todayRank": 6,
+      "todayRank": 5,
       "introduction": "Freefall 是跨平台的語音與螢幕操作代理，會串流螢幕和語音，邊說邊執行，並以快速模型處理即時判斷，大型模型只負責規劃。它可連接 OpenAI、Gemini 或本機模型。macOS 版需 macOS 14 及 Apple 晶片，Windows 與 Linux 屬預覽。"
     },
     {
       "rank": 26,
+      "id": 1511521243,
+      "fullName": "AliSharjeell/BUADive",
+      "owner": "AliSharjeell",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/141981610?v=4",
+      "url": "https://github.com/AliSharjeell/BUADive",
+      "description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [
+        "ai-agent",
+        "computer-use",
+        "computer-vision",
+        "desktop-automation",
+        "local-first",
+        "rust",
+        "speech-recognition",
+        "ui-automation",
+        "voice-control",
+        "windows"
+      ],
+      "stars": 1234,
+      "forks": 186,
+      "categories": [
+        "ai",
+        "desktop"
+      ],
+      "gain": 1234,
+      "daysCovered": 5,
+      "startStars": 0,
+      "todayRank": 39,
+      "introduction": "BUA Dive 是以 Rust 開發的電腦操作代理，支援 Windows、macOS 及 Linux，可邊執行邊用語音下指令，中途更改要求或中斷並處理其他任務。它結合本地語音辨識、UI Automation 與像素變化偵測，由 Rust 負責座標解析及等待條件，減少模型呼叫；並可連接 ChatGPT via Codex、Claude Code 等現有 CLI 訂閱或 API key，毋須另購方案，惟供應商的配額與收費仍適用。"
+    },
+    {
+      "rank": 27,
       "id": 1393935935,
       "fullName": "Leonxlnx/cinetic",
       "owner": "Leonxlnx",
@@ -794,20 +828,20 @@
         "motion-design",
         "remotion"
       ],
-      "stars": 16218,
+      "stars": 16230,
       "forks": 1045,
       "categories": [
         "ai",
         "creative"
       ],
-      "gain": 4994,
+      "gain": 4993,
       "daysCovered": 7,
       "startStars": 11214,
-      "todayRank": 35,
+      "todayRank": 36,
       "introduction": "Leonxlnx/cinetic 是編碼代理的動態設計技能，能依簡報寫腳本、製作動畫、按音樂剪輯及檢查輸出，交付影片與可修改程式碼。提供發佈方向、字體與合成效果、本地試聽及節奏檢視，預設 1080p60；本地渲染需 Python 3.10+ 與 FFmpeg。"
     },
     {
-      "rank": 27,
+      "rank": 28,
       "id": 1512082345,
       "fullName": "andrewtdiz/anime-pilot",
       "owner": "andrewtdiz",
@@ -828,7 +862,7 @@
       "todayRank": null
     },
     {
-      "rank": 28,
+      "rank": 29,
       "id": 1106996539,
       "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
       "owner": "nextlevelbuilder",
@@ -858,50 +892,16 @@
         "uikit",
         "windsurf-ai"
       ],
-      "stars": 176391,
+      "stars": 176414,
       "forks": 18227,
       "categories": [
         "ai",
         "web"
       ],
-      "gain": 8264,
+      "gain": 8266,
       "daysCovered": 7,
       "startStars": 168110,
       "todayRank": null
-    },
-    {
-      "rank": 29,
-      "id": 1511521243,
-      "fullName": "AliSharjeell/BUADive",
-      "owner": "AliSharjeell",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/141981610?v=4",
-      "url": "https://github.com/AliSharjeell/BUADive",
-      "description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
-      "language": "Rust",
-      "license": "MIT",
-      "topics": [
-        "ai-agent",
-        "computer-use",
-        "computer-vision",
-        "desktop-automation",
-        "local-first",
-        "rust",
-        "speech-recognition",
-        "ui-automation",
-        "voice-control",
-        "windows"
-      ],
-      "stars": 1223,
-      "forks": 186,
-      "categories": [
-        "ai",
-        "desktop"
-      ],
-      "gain": 1223,
-      "daysCovered": 5,
-      "startStars": 0,
-      "todayRank": 39,
-      "introduction": "BUA Dive 是以 Rust 開發的電腦操作代理，支援 Windows、macOS 及 Linux，可邊執行邊用語音下指令，中途更改要求或中斷並處理其他任務。它結合本地語音辨識、UI Automation 與像素變化偵測，由 Rust 負責座標解析及等待條件，減少模型呼叫；並可連接 ChatGPT via Codex、Claude Code 等現有 CLI 訂閱或 API key，毋須另購方案，惟供應商的配額與收費仍適用。"
     },
     {
       "rank": 30,
@@ -932,13 +932,13 @@
         "xiaohongshu",
         "youtube-transcript"
       ],
-      "stars": 131082,
-      "forks": 11753,
+      "stars": 131088,
+      "forks": 11754,
       "categories": [
         "ai",
         "data"
       ],
-      "gain": 7915,
+      "gain": 7902,
       "daysCovered": 7,
       "startStars": 123150,
       "todayRank": 41,
@@ -964,13 +964,13 @@
         "rust",
         "step"
       ],
-      "stars": 42339,
+      "stars": 42354,
       "forks": 3248,
       "categories": [
         "creative",
         "ai"
       ],
-      "gain": 5699,
+      "gain": 5700,
       "daysCovered": 7,
       "startStars": 36628,
       "todayRank": 15,
@@ -987,16 +987,16 @@
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [],
-      "stars": 14852,
+      "stars": 14860,
       "forks": 1344,
       "categories": [
         "ai",
         "desktop"
       ],
-      "gain": 4385,
+      "gain": 4382,
       "daysCovered": 7,
       "startStars": 10458,
-      "todayRank": 33,
+      "todayRank": 34,
       "introduction": "NVIDIA NOCA 是一套實驗性工具包，供研究人員探討 AI 代理在桌面應用、瀏覽器及終端上的安全電腦操作。它透過命令列工具建立目標虛擬機與 NVIDIA OpenShell 沙箱，代理在沙箱內經 HTTPS 操控目標機器的螢幕、瀏覽器與終端，並向所設定的模型端點查詢下一步，供應商憑證則由路由器隔離於沙箱之外。研究人員可調整規劃與執行所用的模型，並檢視工具審批、錄製的動作及任務結果。"
     },
     {
@@ -1010,12 +1010,12 @@
       "language": "Objective-C",
       "license": "GPL-3.0",
       "topics": [],
-      "stars": 1162,
+      "stars": 1163,
       "forks": 395,
       "categories": [
         "other"
       ],
-      "gain": 1162,
+      "gain": 1163,
       "daysCovered": 4.7,
       "startStars": 0,
       "todayRank": null
@@ -1067,12 +1067,12 @@
         "tvos",
         "watchos"
       ],
-      "stars": 23928,
+      "stars": 23946,
       "forks": 2630,
       "categories": [
         "mobile"
       ],
-      "gain": 4268,
+      "gain": 4275,
       "daysCovered": 7,
       "startStars": 19651,
       "todayRank": 2,
@@ -1089,16 +1089,16 @@
       "language": "Python",
       "license": "MIT",
       "topics": [],
-      "stars": 6552,
+      "stars": 6558,
       "forks": 743,
       "categories": [
         "learning",
         "creative"
       ],
-      "gain": 3229,
+      "gain": 3227,
       "daysCovered": 7,
       "startStars": 3316,
-      "todayRank": 19,
+      "todayRank": 17,
       "introduction": "21ar/open-ui 收錄逾 2,400 個 UI 互動，來自 500 多個應用程式，涵蓋應用互動、網站與動效等分類。可觀看介面如何回應點按、滑動或拖曳，按應用程式或標籤搜尋，並參考隨附的 DESIGN.md 指南套用模式，或取得 AI 提示。"
     },
     {
@@ -1113,7 +1113,7 @@
       "license": null,
       "topics": [],
       "stars": 1144,
-      "forks": 108,
+      "forks": 109,
       "categories": [
         "other"
       ],
@@ -1148,52 +1148,19 @@
         "webgpu",
         "wgsl"
       ],
-      "stars": 1089,
+      "stars": 1096,
       "forks": 181,
       "categories": [
         "creative",
         "ai"
       ],
-      "gain": 1089,
+      "gain": 1096,
       "daysCovered": 2.8,
       "startStars": 0,
       "todayRank": null
     },
     {
       "rank": 39,
-      "id": 1483717271,
-      "fullName": "NVlabs/nanolize",
-      "owner": "NVlabs",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/2695301?v=4",
-      "url": "https://github.com/NVlabs/nanolize",
-      "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
-      "language": "Python",
-      "license": "Apache-2.0",
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "code2video",
-        "codex",
-        "coding-agents",
-        "harness-engineering",
-        "llm",
-        "mcp",
-        "token-efficiency"
-      ],
-      "stars": 4604,
-      "forks": 376,
-      "categories": [
-        "ai",
-        "creative"
-      ],
-      "gain": 2634,
-      "daysCovered": 7,
-      "startStars": 1964,
-      "todayRank": 32,
-      "introduction": "nanolize 是 NVlabs 的工具集，包含協助代理撰寫精簡程式碼的 nano-coding、以 Blender 建立 3D 場景並渲染影片的 nano-code2video，以及在 Slurm 叢集上協調多個代理製作影片的 harness。nanolize 本身可把現有程式碼庫改寫精簡，在隔離的 worktree 中進行並驗證指定行為，須 Python 3.11+ 與 Git。"
-    },
-    {
-      "rank": 40,
       "id": 1209966933,
       "fullName": "morluto/rea",
       "owner": "morluto",
@@ -1224,17 +1191,50 @@
         "touhou",
         "typescript"
       ],
-      "stars": 516772,
-      "forks": 122197,
+      "stars": 516806,
+      "forks": 122201,
       "categories": [
         "ai",
-        "devtools"
+        "security"
       ],
-      "gain": 8146,
+      "gain": 8159,
       "daysCovered": 7,
       "startStars": 508609,
       "todayRank": 30,
       "introduction": "REA 讓編碼代理在本機檢查軟件，可經 MCP 或終端使用。代理會分析你手上的建置成品或錄影，涵蓋原生二進位檔、Electron 應用、網站、.NET 組件、Android 應用及韌體，回傳函數、模組關係與網絡請求等證據，並列明分析範圍的限制；原生反編譯需配合 Hopper、Ghidra、IDA 或 Kuna 等引擎。"
+    },
+    {
+      "rank": 40,
+      "id": 1483717271,
+      "fullName": "NVlabs/nanolize",
+      "owner": "NVlabs",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/2695301?v=4",
+      "url": "https://github.com/NVlabs/nanolize",
+      "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "code2video",
+        "codex",
+        "coding-agents",
+        "harness-engineering",
+        "llm",
+        "mcp",
+        "token-efficiency"
+      ],
+      "stars": 4609,
+      "forks": 376,
+      "categories": [
+        "ai",
+        "creative"
+      ],
+      "gain": 2633,
+      "daysCovered": 7,
+      "startStars": 1964,
+      "todayRank": 32,
+      "introduction": "nanolize 是 NVlabs 的工具集，包含協助代理撰寫精簡程式碼的 nano-coding、以 Blender 建立 3D 場景並渲染影片的 nano-code2video，以及在 Slurm 叢集上協調多個代理製作影片的 harness。nanolize 本身可把現有程式碼庫改寫精簡，在隔離的 worktree 中進行並驗證指定行為，須 Python 3.11+ 與 Git。"
     },
     {
       "rank": 41,
@@ -1254,13 +1254,13 @@
         "networking",
         "timeline-analysis"
       ],
-      "stars": 1073,
+      "stars": 1074,
       "forks": 33,
       "categories": [
         "infra"
       ],
-      "gain": 1073,
-      "daysCovered": 6.9,
+      "gain": 1074,
+      "daysCovered": 7,
       "startStars": 0,
       "todayRank": null
     },
@@ -1280,57 +1280,13 @@
       "categories": [
         "ai"
       ],
-      "gain": 2243,
+      "gain": 2238,
       "daysCovered": 7,
       "startStars": 885,
       "todayRank": null
     },
     {
       "rank": 43,
-      "id": 1498042957,
-      "fullName": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
-      "owner": "jasersandi",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/355620041?v=4",
-      "url": "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator",
-      "description": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn",
-      "language": null,
-      "license": null,
-      "topics": [
-        "9anime",
-        "ai-futa-generator",
-        "ai-girfriend-call",
-        "ai-waifu",
-        "aigirl",
-        "anime-app",
-        "anime-streaming",
-        "anime-tv",
-        "crunchyroll-api",
-        "hentai2read",
-        "janitor-ai",
-        "manga-downloader",
-        "sextoys",
-        "toonily",
-        "twist-moe",
-        "uncensored-ai-image-video-generator",
-        "uncensored-llm-2026",
-        "undres",
-        "virtual-girlfriend",
-        "wan-nsfw"
-      ],
-      "stars": 4086,
-      "forks": 11,
-      "categories": [
-        "ai",
-        "creative"
-      ],
-      "gain": 2409,
-      "daysCovered": 7,
-      "startStars": 1672,
-      "todayRank": 47,
-      "introduction": "AI-Girlfriend-Photo-Video-Generator 是一篇 2026 年評測，將八款 AI 伴侶應用按創意自由度與性價比排序，分析平台的相片及影片生成、角色外貌一致性及訂閱與代幣收費。文章提醒多數平台僅文字聊天無限，媒體按量計費，平台均為 18+，並談及私隱。"
-    },
-    {
-      "rank": 44,
       "id": 1503764845,
       "fullName": "PycKamil/skyfall",
       "owner": "PycKamil",
@@ -1351,19 +1307,19 @@
         "swift",
         "voice-control"
       ],
-      "stars": 3386,
+      "stars": 3388,
       "forks": 268,
       "categories": [
         "desktop",
         "ai"
       ],
-      "gain": 2229,
+      "gain": 2226,
       "daysCovered": 7,
       "startStars": 1152,
       "todayRank": null
     },
     {
-      "rank": 45,
+      "rank": 44,
       "id": 1509498801,
       "fullName": "perfree/deskglaze",
       "owner": "perfree",
@@ -1387,13 +1343,35 @@
         "windows-10",
         "windows-11"
       ],
-      "stars": 992,
+      "stars": 993,
       "forks": 90,
       "categories": [
         "desktop"
       ],
-      "gain": 992,
+      "gain": 993,
       "daysCovered": 6.6,
+      "startStars": 0,
+      "todayRank": null
+    },
+    {
+      "rank": 45,
+      "id": 1514856878,
+      "fullName": "WindySha/WinDroid",
+      "owner": "WindySha",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/5637479?v=4",
+      "url": "https://github.com/WindySha/WinDroid",
+      "description": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
+      "language": "C++",
+      "license": "GPL-3.0",
+      "topics": [],
+      "stars": 937,
+      "forks": 51,
+      "categories": [
+        "infra",
+        "mobile"
+      ],
+      "gain": 937,
+      "daysCovered": 2.3,
       "startStars": 0,
       "todayRank": null
     },
@@ -1408,15 +1386,15 @@
       "language": null,
       "license": null,
       "topics": [],
-      "stars": 26271,
+      "stars": 26274,
       "forks": 758,
       "categories": [
         "other"
       ],
-      "gain": 3097,
+      "gain": 3093,
       "daysCovered": 7,
       "startStars": 23167,
-      "todayRank": 38,
+      "todayRank": 35,
       "introduction": "the-shop/mitnc 是 MIT 式授權變體 MITNC-1.1，非排除對象可商用、分叉與轉售；但若以公開作品訓練模型，卻限制公眾研究或將前沿模型只開放特選群體，即屬排除對象。停止行為 30 日後權利自動恢復，此授權屬原始碼可用，並非 OSI 開源。"
     },
     {
@@ -1430,16 +1408,16 @@
       "language": "Shell",
       "license": "MIT",
       "topics": [],
-      "stars": 361951,
-      "forks": 30607,
+      "stars": 361986,
+      "forks": 30612,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 5969,
+      "gain": 5989,
       "daysCovered": 7,
       "startStars": 355969,
-      "todayRank": 37,
+      "todayRank": 38,
       "introduction": "mattpocock/skills 是一套供編碼代理使用的工程技能，強調小型、可組合及容易調整，可配合任何模型。安裝後須在每個儲存庫設定議題追蹤工具與標籤；技能涵蓋需求訪談、測試驅動開發、除錯及架構改善，分為用戶主動呼叫與代理按情況自動採用兩類，部分安裝方式需手動更新。"
     },
     {
@@ -1474,16 +1452,16 @@
         "video-editor",
         "video-generation"
       ],
-      "stars": 116826,
+      "stars": 116842,
       "forks": 11350,
       "categories": [
         "ai",
         "creative"
       ],
-      "gain": 4147,
+      "gain": 4153,
       "daysCovered": 7,
       "startStars": 112670,
-      "todayRank": 44,
+      "todayRank": 42,
       "introduction": "HyperFrames 是 HeyGen 免費開源的 AI 影片編輯器及框架（Apache 2.0），把 HTML、CSS、JavaScript、媒體與可定位動畫渲染成確定性 MP4，毋須 React。它提供瀏覽器版 Studio、桌面應用、CLI，以及 Claude Code、Codex 等編碼代理技能，可用描述、自備素材或重製影片來製作並逐格修改。手動使用 CLI 須安裝 Node.js 22.19+ 與 FFmpeg，瀏覽器版則須登入 HeyGen 帳戶。"
     },
     {
@@ -1510,13 +1488,13 @@
         "python",
         "self-hosted"
       ],
-      "stars": 2046,
+      "stars": 2052,
       "forks": 151,
       "categories": [
         "ai",
         "devtools"
       ],
-      "gain": 1658,
+      "gain": 1659,
       "daysCovered": 7,
       "startStars": 385,
       "todayRank": 3,
@@ -1524,25 +1502,47 @@
     },
     {
       "rank": 50,
-      "id": 1514856878,
-      "fullName": "WindySha/WinDroid",
-      "owner": "WindySha",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/5637479?v=4",
-      "url": "https://github.com/WindySha/WinDroid",
-      "description": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
-      "language": "C++",
-      "license": "GPL-3.0",
-      "topics": [],
-      "stars": 922,
-      "forks": 51,
-      "categories": [
-        "infra",
-        "mobile"
+      "id": 1485695793,
+      "fullName": "doorlessai/explainer-video",
+      "owner": "doorlessai",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/368850227?v=4",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code - $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "language": "HTML",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "code-animation",
+        "codex",
+        "codex-skill",
+        "cursor",
+        "data-visualization",
+        "explainer-video",
+        "faceless-youtube",
+        "google-antigravity",
+        "manim",
+        "mcp-server",
+        "motion-graphics",
+        "product-launch",
+        "remotion",
+        "threejs",
+        "video-generation",
+        "webgl",
+        "youtube-automation"
       ],
-      "gain": 922,
-      "daysCovered": 2.3,
-      "startStars": 0,
-      "todayRank": null
+      "stars": 7907,
+      "forks": 1271,
+      "categories": [
+        "ai",
+        "creative"
+      ],
+      "gain": 2221,
+      "daysCovered": 7,
+      "startStars": 5676,
+      "todayRank": 29,
+      "introduction": "Explainer Video 是編程代理技能，內置 133 個 Three.js 及 Canvas 模板，重現逾百個解說頻道風格。一句提示選定風格，毋須付費金鑰，即可在本機輸出 1080p 影片。"
     }
   ]
 }
