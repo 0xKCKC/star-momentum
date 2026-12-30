@@ -44,6 +44,18 @@ pnpm build
 
 若預設分支禁止 Actions bot 直接 push，請允許 `github-actions[bot]` 寫入資料，或把保存歷史步驟改為建立 pull request。
 
+## 搜尋引擎與 AI 可讀的靜態頁面
+
+網站本身由 JavaScript 載入資料，不執行 JavaScript 的爬蟲（多數 AI 爬蟲）只會看到空白。所以 `pnpm build` 在 `vite build` 之後會執行 `src/pipeline/prerender.ts`，在 `dist/` 產生：
+
+- `index.html` 內的靜態快照：今日 Top 50、今日趨勢和一句帶日期的摘要。網站啟動後會被正常介面取代，訪客看到的不變。另加 canonical、`og:image` 和 JSON-LD（`WebSite` 與 `ItemList`）。
+- `repo/<owner>/<name>/`：每個曾經上榜而且有中文介紹的項目一頁（被判定刷星而移出的不建立），附 `SoftwareSourceCode` JSON-LD。今日榜上每個有介紹的項目，在「研究摘要」內都有連結指向這一頁。
+- `about/`：資料來源、計分方法、回測結果、AI 的角色和防止刷星，方便引用。
+- `sitemap.xml`、`llms.txt`（給 AI 讀的純文字摘要）。
+- `og/<日期>.png`：1200×630 的分享預覽圖（今日 Top 5），用 resvg 和 `assets/fonts` 內裁剪過的 Noto Sans TC（SIL Open Font License，見 `assets/fonts/OFL.txt`）繪製。字型只包含固定的中文字，改動圖中中文字時要同時更新 `FONT_CHARACTERS` 並重新裁剪字型；測試會檢查。圖片產生失敗不會阻止部署，只是頁面沒有預覽圖。
+
+網站位於 `github.io` 的子路徑，無法放 `robots.txt`，sitemap 要在 Google Search Console 和 Bing Webmaster Tools 手動提交：`https://0xkckc.github.io/star-momentum/sitemap.xml`。
+
 ## 需要的 repository secrets
 
 | Secret | 用途 | 沒有時 |
