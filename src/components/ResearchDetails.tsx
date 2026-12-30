@@ -1,4 +1,5 @@
 import { CaretDown, CheckCircle, Warning } from '@phosphor-icons/react'
+import { projectPath } from '../domain/paths'
 import { categoryLabels, type RankedRepository } from '../domain/repository'
 
 interface ResearchDetailsProps {
@@ -30,6 +31,11 @@ export function ResearchDetails({ repository }: ResearchDetailsProps) {
             </p>
           ))}
         </div>
+        {repository.research.introduction && (
+          <p className="research-page-link">
+            <a href={`./${projectPath(repository.fullName)}`}>{repository.fullName} 項目頁面</a>
+          </p>
+        )}
         <div className="score-breakdown" aria-label="分數拆解">
           <span>star 動能 <strong>{repository.scoreBreakdown.starMomentum.toFixed(1)}</strong></span>
           {repository.scoreBreakdown.sustained !== undefined && (
