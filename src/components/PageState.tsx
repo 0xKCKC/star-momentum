@@ -3,9 +3,11 @@ import { MagnifyingGlass, WarningCircle } from '@phosphor-icons/react'
 interface PageStateProps {
   type: 'loading' | 'error' | 'empty'
   message?: string
+  /** Clears every filter; shown on the empty state. */
+  onReset?: () => void
 }
 
-export function PageState({ type, message }: PageStateProps) {
+export function PageState({ type, message, onReset }: PageStateProps) {
   if (type === 'loading') {
     return (
       <main className="page-state loading-state" aria-busy="true" aria-label="正在載入排行榜">
@@ -25,6 +27,7 @@ export function PageState({ type, message }: PageStateProps) {
         <MagnifyingGlass size={32} aria-hidden="true" />
         <h3>沒有符合條件的 repo</h3>
         <p>試試另一個分類，或縮短搜尋字詞。</p>
+        {onReset && <button type="button" onClick={onReset}>清除所有篩選</button>}
       </div>
     )
   }

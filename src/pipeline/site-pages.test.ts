@@ -2,7 +2,7 @@
 import { describe, expect, it } from 'vitest'
 import type { RankedRepository, RankingDocument } from '../domain/repository'
 import {
-  collectProjects, hongKongDateTime, llmsTxt, prerenderHome, projectPage, projectPath, sitemap,
+  collectProjects, hongKongDateTime, llmsTxt, prerenderHome, projectPage, projectPath, relatedProjects, sitemap,
   type HistoryDay
 } from './site-pages'
 import { rankedRepository } from './test-repository'
@@ -103,6 +103,30 @@ describe('projectPage', () => {
     expect(page).toContain('href="../../../about/"')
     const data = JSON.parse(page.match(/<script type="application\/ld\+json">(.*?)<\/script>/)![1])
     expect(data['@graph'][0]).toMatchObject({ '@type': 'SoftwareSourceCode', codeRepository: 'https://github.com/owner/repo1' })
+  })
+})
+
+describe('relatedProjects', () => {
+  it('recommends unflagged projects of the same kind on the chart today, main category first', () => {
+    const project = (id: number, rank: number, categories: RankedRepository['categories'], risky = false) => {
+      const repository = { ...repo(id, rank, '介紹'), categories }
+      if (risky) repository.research.risks = ['misuse']
+      return repository
+    }
+    const gone = project(9, 1, ['ai'])
+    const today = document([
+      project(1, 1, ['games']), project(2, 2, ['devtools', 'ai']), project(3, 3, ['ai'], true), project(4, 4, ['ai']), project(5, 5, ['ai', 'web'])
+    ])
+    const projects = collectProjects([day('2026-12-20', [gone])], today)
+    const ids = (id: number) => relatedProjects(projects.find(({ repository }) => repository.id === id)!, projects, today.dataDate)
+      .map(({ repository }) => repository.id)
+
+    expect(ids(9)).toEqual([4, 5, 2])
+    expect(ids(4)).toEqual([5, 2])
+    expect(ids(1)).toEqual([])
+    const record = projects.find(({ repository }) => repository.id === 9)!
+    expect(projectPage(record, null, relatedProjects(record, projects, today.dataDate)))
+      .toContain('<a href="../../../repo/owner/repo4/">owner/repo4</a>（今日第 4 名）：介紹')
   })
 })
 

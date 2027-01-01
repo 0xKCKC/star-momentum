@@ -10,6 +10,10 @@ interface FilterBarProps {
   newCount?: number
   newOnly?: boolean
   onNewOnlyChange?: (newOnly: boolean) => void
+  /** Saved repositories; the toggle is hidden when there are none. */
+  favoriteCount?: number
+  favoritesOnly?: boolean
+  onFavoritesOnlyChange?: (favoritesOnly: boolean) => void
   query: string
   onQueryChange: (query: string) => void
   resultCount: number
@@ -26,11 +30,15 @@ export function FilterBar({
   newCount = 0,
   newOnly = false,
   onNewOnlyChange,
+  favoriteCount = 0,
+  favoritesOnly = false,
+  onFavoritesOnlyChange,
   query,
   onQueryChange,
   resultCount
 }: FilterBarProps) {
   const showNewToggle = Boolean(onNewOnlyChange) && (newCount > 0 || newOnly)
+  const showFavoritesToggle = Boolean(onFavoritesOnlyChange) && favoriteCount > 0
 
   return (
     <div className="filter-shell">
@@ -59,8 +67,19 @@ export function FilterBar({
           <span className="result-count">{resultCount}</span>
         </label>
       </div>
-      {(onEaseChange || showNewToggle) && (
+      {(onEaseChange || showNewToggle || showFavoritesToggle) && (
         <div className="container ease-row">
+          {showFavoritesToggle && (
+            <button
+              className={favoritesOnly ? 'ease-tab new-toggle is-active' : 'ease-tab new-toggle'}
+              onClick={() => onFavoritesOnlyChange!(!favoritesOnly)}
+              type="button"
+              aria-pressed={favoritesOnly}
+              title="只看你收藏的項目"
+            >
+              收藏 {favoriteCount}
+            </button>
+          )}
           {showNewToggle && (
             <button
               className={newOnly ? 'ease-tab new-toggle is-active' : 'ease-tab new-toggle'}

@@ -3,7 +3,7 @@ import { dirname, join, resolve } from 'node:path'
 import type { RankingDocument } from '../domain/repository'
 import { ogImageSvg, renderOgImage } from './og-image'
 import {
-  aboutPage, collectProjects, llmsTxt, prerenderHome, projectPage, projectPath, sitemap,
+  aboutPage, collectProjects, llmsTxt, prerenderHome, projectPage, projectPath, relatedProjects, sitemap,
   type HistoryDay
 } from './site-pages'
 
@@ -51,7 +51,7 @@ async function run(): Promise<void> {
   await write(indexPath, prerenderHome(await readFile(indexPath, 'utf8'), document, pages, ogImage))
   await write(join(dist, 'about', 'index.html'), aboutPage(document, ogImage))
   for (const record of projects) {
-    await write(join(dist, projectPath(record.repository.fullName), 'index.html'), projectPage(record, ogImage))
+    await write(join(dist, projectPath(record.repository.fullName), 'index.html'), projectPage(record, ogImage, relatedProjects(record, projects, document.dataDate)))
   }
   await write(join(dist, 'sitemap.xml'), sitemap(document, projects))
   await write(join(dist, 'llms.txt'), llmsTxt(document, pages))

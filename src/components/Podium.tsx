@@ -21,7 +21,7 @@ export function Podium({ repositories }: PodiumProps) {
             <span className="rank-number">#{repository.rank}</span>
             <span className="score-number">{repository.score.toFixed(1)} 分</span>
           </div>
-          <RepositoryHeader repository={repository} />
+          <RepositoryHeader repository={repository} introduction={repository.research.introduction?.text} />
           <RepositoryDescription repository={repository} />
           <CategoryChips categories={repository.categories} />
           <RepositoryMeta repository={repository} />
