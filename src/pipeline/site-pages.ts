@@ -102,6 +102,22 @@ export function collectProjects(days: HistoryDay[], today: RankingDocument): Pro
     .sort((left, right) => right.lastSeen.localeCompare(left.lastSeen) || left.bestRank - right.bestRank)
 }
 
+/**
+ * Projects on today's chart to read next: same main category first, then any shared one, best
+ * rank first. Projects with a risk warning are not recommended.
+ */
+export function relatedProjects(record: ProjectRecord, projects: ProjectRecord[], today: string, limit = 5): ProjectRecord[] {
+  const own = new Set<string>(record.repository.categories.filter((category) => category !== 'other'))
+  const main = record.repository.categories[0]
+  return projects
+    .filter(({ repository, lastSeen }) => lastSeen === today && repository.id !== record.repository.id &&
+      !repository.research.risks?.length && repository.categories.some((category) => own.has(category)))
+    .sort((left, right) =>
+      Number(right.repository.categories[0] === main) - Number(left.repository.categories[0] === main) ||
+      left.repository.rank - right.repository.rank)
+    .slice(0, limit)
+}
+
 function labels(repository: RankedRepository): string {
   return [
     repository.categories.map((category) => categoryLabels[category]).join('、'),
@@ -260,7 +276,7 @@ ${options.body}
 `
 }
 
-export function projectPage(record: ProjectRecord, ogImage: string | null): string {
+export function projectPage(record: ProjectRecord, ogImage: string | null, related: ProjectRecord[] = []): string {
   const { repository } = record
   const path = projectPath(repository.fullName)
   const risks = repository.research.risks ?? []
@@ -286,6 +302,9 @@ export function projectPage(record: ProjectRecord, ogImage: string | null): stri
       `<li>${escapeHtml(riskLabels[risk])}：${escapeHtml(riskCautions[risk])}</li>`).join('')}</ul></div>` : '',
     `      <div class="card"><dl>${facts.map(([term, value]) => `<dt>${escapeHtml(term)}</dt><dd>${escapeHtml(value)}</dd>`).join('')}</dl></div>`,
     `      <a class="button" href="${escapeHtml(repository.url)}" rel="noopener">在 GitHub 查看 ${escapeHtml(repository.fullName)}</a>`,
+    related.length ? `      <h2>今日同類上升項目</h2>\n      <ul>${related.map(({ repository: other, introduction }) =>
+      `<li><a href="../../../${projectPath(other.fullName)}">${escapeHtml(other.fullName)}</a>（今日第 ${other.rank} 名）：` +
+      `${escapeHtml(shortText(introduction, 70))}</li>`).join('')}</ul>` : '',
     '      <p><a href="../../../">看今日完整排行</a> · <a href="../../../about/">排名方法</a></p>'
   ].filter(Boolean).join('\n')
   return pageShell({

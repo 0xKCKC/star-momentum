@@ -1,12 +1,14 @@
 import { ArrowSquareOut } from '@phosphor-icons/react'
 import { useState } from 'react'
 import type { RankedRepository } from '../domain/repository'
+import { FavoriteButton } from './FavoriteButton'
 
 interface RepositoryHeaderProps {
-  repository: Pick<RankedRepository, 'owner' | 'ownerAvatarUrl' | 'url' | 'fullName' | 'language' | 'license'>
+  repository: Pick<RankedRepository, 'id' | 'description' | 'owner' | 'ownerAvatarUrl' | 'url' | 'fullName' | 'language' | 'license'>
+  introduction?: string
 }
 
-export function RepositoryHeader({ repository }: RepositoryHeaderProps) {
+export function RepositoryHeader({ repository, introduction }: RepositoryHeaderProps) {
   const [avatarFailed, setAvatarFailed] = useState(!repository.ownerAvatarUrl)
 
   return (
@@ -30,6 +32,14 @@ export function RepositoryHeader({ repository }: RepositoryHeaderProps) {
         </a>
         <p>{repository.language ?? '未識別語言'} {repository.license ? `/ ${repository.license}` : '/ 未標示授權'}</p>
       </div>
+      <FavoriteButton
+        favorite={{
+          id: repository.id,
+          fullName: repository.fullName,
+          url: repository.url,
+          text: introduction || repository.description
+        }}
+      />
     </div>
   )
 }

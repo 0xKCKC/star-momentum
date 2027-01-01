@@ -27,7 +27,7 @@ export function PeriodList({ period, repositories }: PeriodListProps) {
               <strong>#{repository.rank}</strong>
             </div>
             <div className="row-main">
-              <RepositoryHeader repository={repository} />
+              <RepositoryHeader repository={repository} introduction={repository.introduction} />
               {(repository.introduction || repository.description) && (
                 <p
                   className={repository.introduction ? 'repository-description is-introduction' : 'repository-description'}

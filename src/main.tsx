@@ -5,9 +5,12 @@ import './styles/tokens.css'
 import './styles/layout.css'
 import './styles/components.css'
 import { App } from './App'
+import { FavoritesProvider } from './hooks/useFavorites'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <App />
+    <FavoritesProvider>
+      <App />
+    </FavoritesProvider>
   </StrictMode>
 )

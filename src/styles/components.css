@@ -131,7 +131,8 @@
 
 .primary-action,
 .secondary-action,
-.error-state button {
+.error-state button,
+.empty-state button {
   min-height: 44px;
   padding: 10px 16px;
   border: 1px solid var(--border-strong);
@@ -344,7 +345,7 @@
 
 .repository-heading {
   display: grid;
-  grid-template-columns: 40px minmax(0, 1fr);
+  grid-template-columns: 40px minmax(0, 1fr) auto;
   align-items: center;
   gap: 12px;
   min-width: 0;
@@ -1171,4 +1172,70 @@
 .research-page-link a {
   color: var(--accent-strong);
   font-weight: 650;
+}
+
+/* Favorites, kept in this browser. */
+.favorite-button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--text-faint);
+  cursor: pointer;
+}
+
+.favorite-button:hover {
+  background: var(--surface-subtle);
+  color: var(--text);
+}
+
+.favorite-button.is-saved {
+  color: var(--accent-strong);
+}
+
+.saved-elsewhere h3 {
+  margin: 0 0 4px;
+  font-size: 1rem;
+}
+
+.saved-elsewhere ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.saved-elsewhere li {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.saved-elsewhere a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text);
+  font-family: var(--mono);
+  font-size: 0.88rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.saved-elsewhere a svg {
+  flex: 0 0 auto;
+}
+
+.saved-elsewhere p {
+  max-width: 80ch;
+  margin: 6px 0 0;
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  line-height: 1.6;
 }

@@ -21,7 +21,7 @@ export function RankingList({ repositories }: RankingListProps) {
             <span>{repository.score.toFixed(1)}</span>
           </div>
           <div className="row-main">
-            <RepositoryHeader repository={repository} />
+            <RepositoryHeader repository={repository} introduction={repository.research.introduction?.text} />
             <RepositoryDescription repository={repository} />
           </div>
           <div className="row-side">
